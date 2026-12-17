@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15142A" media="(prefers-color-scheme: dark)">
+<title>导出失败排查：编码、磁盘、权限 · TVCN</title>
+<meta name="description" content="导出失败先查编码、磁盘空间、权限；三样都排除，再重建项目。">
+
+<meta name="author" content="TVCN 工具组">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="canonical" href="https://learn.tvcn.org/article/export-fail-fix/">
+<link rel="alternate" hreflang="zh-CN" href="https://learn.tvcn.org/article/export-fail-fix/">
+<link rel="alternate" hreflang="en" href="https://learn.tvcn.org/en/article/export-fail-fix/">
+<link rel="alternate" hreflang="x-default" href="https://learn.tvcn.org/article/export-fail-fix/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="导出失败排查：编码、磁盘、权限 · TVCN">
+<meta property="og:description" content="导出失败先查编码、磁盘空间、权限；三样都排除，再重建项目。">
+<meta property="og:url" content="https://learn.tvcn.org/article/export-fail-fix/">
+<meta property="og:image" content="https://learn.tvcn.org/section/tools/">
+<meta property="og:image:alt" content="导出失败排查：编码、磁盘、权限">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="导出失败排查：编码、磁盘、权限 · TVCN">
+<meta name="twitter:description" content="导出失败先查编码、磁盘空间、权限；三样都排除，再重建项目。">
+<meta name="twitter:image" content="https://learn.tvcn.org/section/tools/">
+<meta name="twitter:image:alt" content="导出失败排查：编码、磁盘、权限">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"导出失败排查：编码、磁盘、权限","description":"导出失败先查编码、磁盘空间、权限；三样都排除，再重建项目。","image":[{"@type":"ImageObject","url":"https://learn.tvcn.org/section/tools/","contentUrl":"https://learn.tvcn.org/section/tools/","width":1200,"height":630,"caption":"导出失败排查：编码、磁盘、权限","creditText":"TVCN","creator":{"@type":"Organization","name":"TVCN"},"license":"https://creativecommons.org/licenses/by-sa/4.0/","acquireLicensePage":"https://tvcn.org/image-credits/"}],"inLanguage":"zh-CN","url":"https://learn.tvcn.org/article/export-fail-fix/","publisher":{"@type":"Organization","@id":"https://learn.tvcn.org/section/tools/#organization","name":"TVCN","url":"https://learn.tvcn.org/section/tools/","logo":{"@type":"ImageObject","url":"https://learn.tvcn.org/section/tools/"}},"headline":"导出失败排查：编码、磁盘、权限","author":{"@type":"Organization","name":"TVCN 工具组","url":"https://learn.tvcn.org/section/tools/#desk-tools"},"mainEntityOfPage":"https://learn.tvcn.org/article/export-fail-fix/","datePublished":"2026-11-20","dateModified":"2026-11-20"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://learn.tvcn.org/section/tools/"},{"@type":"ListItem","position":2,"name":"工具","item":"https://learn.tvcn.org/section/tools/"},{"@type":"ListItem","position":3,"name":"导出失败排查：编码、磁盘、权限","item":"https://learn.tvcn.org/article/export-fail-fix/"}]}]}</script>
+
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="stylesheet" href="../../assets/tokens.css?v=f94e6500">
+<link rel="stylesheet" href="../../assets/article.css?v=f94e6500">
+<link rel="stylesheet" href="../../assets/reading.css?v=f94e6500">
+<script>try{var t=localStorage.getItem('tvcn.theme')||'auto';var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/v5.css">
+</head>
+<body class="static-page v5-page v5-site-learn">
+<a class="skip-link" href="#main">跳到正文</a>
+<div class="reading-progress" aria-hidden="true"><span></span></div>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="https://learn.tvcn.org/section/tools/" aria-label="TVCN 学视频 首页">
+      <span class="v5-brand-badge" aria-hidden="true">🎓</span>
+      <span class="v5-brand-text">学视频<small>TVCN · 从第一条片到专业交付的完整视频课</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="全站导航"><a class="v5-nav-link" href="https://watch.tvcn.org/"><span aria-hidden="true">📺</span>看视频</a><a class="v5-nav-link" href="https://learn.tvcn.org/" aria-current="page"><span aria-hidden="true">🎓</span>学视频</a><a class="v5-nav-link" href="https://ai.tvcn.org/"><span aria-hidden="true">🤖</span>AI 做视频</a><a class="v5-nav-link" href="https://his.tvcn.org/"><span aria-hidden="true">🏛️</span>影像史</a><a class="v5-nav-link" href="https://res.tvcn.org/"><span aria-hidden="true">🧩</span>素材</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/search/" aria-label="搜索全站"><span aria-hidden="true">🔍</span><span class="v5-pill-label">搜索</span></a>
+      <a class="v5-pill-btn lang-btn" href="../../en/article/export-fail-fix/" hreflang="en" aria-label="English version">EN</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="切换明暗"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">明暗</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" class="static-main" tabindex="-1">
+<div class="wrap" data-content-v2="1">
+<div class="breadcrumbs"><a href="https://learn.tvcn.org/section/tools/">首页</a><span>/</span><a href="https://learn.tvcn.org/section/tools/">工具</a><span>/</span><span>导出失败排查：编码、磁盘、权限</span></div>
+<div class="v5-lesson-bar" data-v5-lesson>
+  <a href="https://learn.tvcn.org/section/tools/">← 🧰 工具与模板</a>
+  <span class="v5-tag">进阶</span>
+  <span class="v5-small v5-muted">来自旧站「工具」内容重组</span>
+  <span class="v5-lesson-tools"><a href="https://learn.tvcn.org/article/tool-card-ai-kit/">🧰 AI 工作流</a><a href="https://learn.tvcn.org/article/method-ai-consistency/">🧰 AI 角色与镜头一致性</a><a href="https://his.tvcn.org/article/tool-release-check/">🧰 发布前版权与授权自检表：12 项逐条过</a></span>
+</div>
+<header class="article-hero"><p class="eyebrow">工具 / 指南</p><h1>导出失败排查：编码、磁盘、权限</h1><p class="article-deck">导出失败先查编码、磁盘空间、权限；三样都排除，再重建项目。</p><div class="article-meta"><span>工具 · field-note · 入门</span><span>TVCN 工具组</span><span>最后核对 2026-11-20</span></div></header><nav class="article-toc" aria-label="本文目录" data-collapsed="false"><div class="toc-head"><span class="toc-label">本文目录</span><div class="toc-tools" role="group" aria-label="阅读设置"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="缩小字号">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="默认字号">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="放大字号">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">收起目录</button></div></div><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">可复用产出</a></li><li><a href="#section-9">验收</a></li><li><a href="#section-10">延伸</a></li><li><a href="#section-11">深读</a></li><li><a href="#section-12">参考与延伸阅读</a></li></ol></nav>
+
+<article class="article-body"><p>按顺序排查：时间线是否有坏帧/离线素材、磁盘是否满、编码器是否支持、文件名是否有特殊字符、是否开了硬件加速。每次只改一项，记录结果。</p>
+<!-- DIAGRAM_START -->
+<h2 id="section-1">图解</h2>
+<figure data-media-id="export-fail-fix-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/export-fail-fix.svg" alt="导出失败排查：编码、磁盘、权限的结构示意图。" loading="lazy" decoding="async" width="1280" height="720">
+  <figcaption>看“读报错原文，记录失败的时间点和百分比”和“开始时失败查编码、路径和权限；固定点失败查素材和字体”两处，判断这个参数能不能对应到一个具体的拍摄问题。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+<!-- DIAGRAM_END -->
+
+<h2 id="section-2">先看结论</h2>
+<p>任务：导出成功不等于文件正确</p>
+<p>结论：导出失败先查编码、磁盘空间、权限；三样都排除，再重建项目。</p>
+<h2 id="section-3">适用条件</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">输入/条件</th>
+<th scope="col">从哪里确认</th>
+<th scope="col">不适用或常见错误</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>核心用途</td>
+<td>摘要与现场说明：查编码器、磁盘空间、权限、字体；换输出路径，重建项目，逐项排除</td>
+<td>导出成功不等于文件正确。打开成片抽三个点回放，检查黑帧、静帧、断音和字幕；只看“进度条走完”不够</td>
+</tr>
+<tr>
+<td>现场条件</td>
+<td>现场做法：读报错原文，记录失败的时间点和百分比</td>
+<td>别一失败就重装软件；先定位变量</td>
+</tr>
+<tr>
+<td>来源边界</td>
+<td>文末来源块与原始链接</td>
+<td>经验说明只覆盖所列条件，不替代实测</td>
+</tr>
+</tbody>
+</table></div>
+<p>导出成功不等于文件正确。打开成片抽三个点回放，检查黑帧、静帧、断音和字幕；只看“进度条走完”不够。</p>
+
+<h2 id="section-4">怎么做</h2>
+<p>查编码器、磁盘空间、权限、字体；换输出路径，重建项目，逐项排除。</p>
+
+<p>导出失败先分类：编码、磁盘、权限、素材、资源；一次只改一项。</p>
+<ol><li>读报错原文，记录失败的时间点和百分比。</li><li>开始时失败查编码、路径和权限；固定点失败查素材和字体。</li><li>换短英文路径、留两倍空间，再分段导出。</li></ol>
+
+<h2 id="section-5">完整例子</h2>
+<p>条件：TVCN 编写的复合演练，不是客户案例或实测。1 个导出失败的项目，按编码、磁盘、权限、素材、字体 5 类排查，一次只改 1 项；记录失败时间点与百分比。</p>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">步骤</th>
+<th scope="col">输入与动作</th>
+<th scope="col">可观察结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>读报错原文，记下失败时间点和百分比 2 项</td>
+<td>报错原文与 2 项定位信息被记录</td>
+</tr>
+<tr>
+<td>2</td>
+<td>开始时失败查编码、路径、权限 3 项；固定点失败查素材、字体 2 项</td>
+<td>5 类各查 1 遍，归类有 1 个结论</td>
+</tr>
+<tr>
+<td>3</td>
+<td>换 1 条短英文路径，留 2 倍空间，再分段导出</td>
+<td>路径、空间、分段 3 项都试过</td>
+</tr>
+<tr>
+<td>4</td>
+<td>一次只改 1 项，每项导出 1 次验证</td>
+<td>每项有 1 个通过或未通过记录</td>
+</tr>
+<tr>
+<td>5</td>
+<td>5 类都排除后重建 1 次项目再导出</td>
+<td>重建后成功，或定位到 1 个具体原因</td>
+</tr>
+</tbody>
+</table></div>
+<p>失败对照：第 2 步若同时改了路径和编码 2 项后成功，无法归因是哪 1 项修好；退回只保留原状，一次改 1 项重导 1 次，直到定位到单一原因，不要把"全试了一遍"当结论。</p>
+<p>最终决定：导出成功不等于文件正确——按 5 类逐项排除、一次改 1 项，定位到单一原因才算修复；5 类都排除才重建项目。</p>
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 1、5、1、1、2、2 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
+
+<h2 id="section-6">决策表</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">现场情况</th>
+<th scope="col">优先动作</th>
+<th scope="col">替代动作</th>
+<th scope="col">验证方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>导出成功不等于文件正确</td>
+<td>读报错原文，记录失败的时间点和百分比。</td>
+<td>开始时失败查编码、路径和权限；固定点失败查素材和字体。</td>
+<td>报错原文和失败时间点记录下来了。</td>
+</tr>
+<tr>
+<td>别一失败就重装软件；先定位变量。</td>
+<td>换短英文路径、留两倍空间，再分段导出。</td>
+<td>只做到“报错原文和失败时间点记录下来了”的形式</td>
+<td>按编码、路径、权限、素材和字体分类排查过。</td>
+</tr>
+<tr>
+<td>导出失败先查编码、磁盘空间、权限；</td>
+<td>导出成功不等于文件正确</td>
+<td>把工程复制一份，换一个短文件名和本地磁盘导出</td>
+<td>短英文路径、两倍空间和分段导出都试过。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-7">失败与修复</h2>
+<p>别一失败就重装软件；先定位变量。</p>
+
+<p>把工程复制一份，换一个短文件名和本地磁盘导出；能过，说明是路径或权限问题，不是工程坏了。</p>
+
+<p>下面任一条出现，先停，不要靠后期补：</p>
+<ul><li><strong>1.</strong> 只做到“报错原文和失败时间点记录下来了”的形式，换一个机位或场景就重现不了。</li><li><strong>2.</strong> 把“按编码、路径、权限、素材和字体分类排查过”留到后期或口头解释，现场没有留下能复查的记录。</li><li><strong>3.</strong> 别一失败就重装软件；先定位变量。</li></ul>
+
+<h2 id="section-8">可复用产出</h2>
+<p><a href="../../assets/templates/export-fail-fix-record.zh.md" download>下载导出失败排查：编码、磁盘、权限工作记录模板（Markdown）</a></p>
+<p>模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。</p>
+<h2 id="section-9">验收</h2>
+<p>这一页的判断只看三条可观察的验收，不靠口号：</p>
+<ul><li><strong>1.</strong> 报错原文和失败时间点记录下来了。</li><li><strong>2.</strong> 按编码、路径、权限、素材和字体分类排查过。</li><li><strong>3.</strong> 短英文路径、两倍空间和分段导出都试过。</li></ul>
+
+<ul><li>报错原文和失败时间点记录下来了。</li><li>按编码、路径、权限、素材和字体分类排查过。</li><li>短英文路径、两倍空间和分段导出都试过。</li></ul>
+
+<h2 id="section-10">延伸</h2>
+<p><strong>10 分钟练习：</strong>用现有器材做 60 秒测试，只测“读报错原文，记录失败的时间点和百分比”；记下两个数字：一个是你需要的，一个是器材实际给出的。</p>
+
+<!-- DEEP_DIVE_START -->
+<h2 id="section-11">深读</h2>
+<p><strong>约 7 分钟。</strong> 导出失败不是软件坏了，是某一个变量对不上。先分类，再逐项排除；重装软件永远是最后一步。</p>
+<h3>先分类：编码、磁盘、权限、素材、资源</h3>
+<p>把报错截图先读完，不要只看“导出失败”四个字。编码器不支持、磁盘空间不足、路径没有写权限、某个素材损坏、内存或显卡耗尽，五类的修法完全不同。先判断它是在“开始导出”时失败，还是在“某个时间点”失败。</p>
+<p>开始时失败，多半是编码设置、输出路径或权限；到固定时间点失败，多半是某一帧素材、某个转场、某个字体；进度到 99% 失败，多半是磁盘空间、文件大小限制或封装问题。记录失败时间点，比反复点重试有用。</p>
+<h3>编码与素材：先转成能剪的</h3>
+<p>手机拍的变帧率素材、屏幕录制、带 Alpha 的动画、HDR 片段，都会让导出在某一帧崩。先转成恒定帧率的 ProRes 或 DNxHR 中间文件，再替换时间线里的原素材；不要在原素材上反复调设置。</p>
+<p>如果只有一段素材有问题，把它单独导出或单独预览，确认是不是它。确认后，转码、重新链接、或者用相邻的替代镜头。不要因为一个三秒镜头，重跑整条二十分钟的片子。</p>
+<h3>磁盘、路径、文件名</h3>
+<p>检查输出磁盘剩余空间，至少留出成片体积的两倍；4K 长片不要写到 FAT32 盘，单文件 4GB 上限会在最后崩。输出路径不要有特殊符号、表情、超长中文名；先在桌面建一个纯英文短路径测试，成功后再换到目标盘。</p>
+<p>云同步目录也会锁文件：OneDrive、iCloud、Dropbox 在后台同步时，导出可能写到一半被占用。先把输出目录暂停同步，或者直接写到本地非同步盘。权限问题同理：不要写到系统盘根目录，也不要用没有写权限的公司共享盘。</p>
+<h3>字体、插件、缓存、显卡</h3>
+<p>缺少字体不会总在开头报错，常常在渲染到字幕那一段才崩。把字体转成轮廓，或者安装同名字体；不要用“替换字体”碰运气。插件版本和软件版本不匹配，也会在某个效果处失败；先禁用该效果，导出成功后再逐段开启。</p>
+<p>缓存和显卡是另一类：清理媒体缓存、关闭 GPU 加速、换软件自带的编码器，往往能过。不要同时改五项；一次只改一项，成功后再加回。你要找到的是“哪一个变量”，不是“哪一套玄学设置”。</p>
+<h3>分段导出与替代路径</h3>
+<p>如果整条导不出，把时间线切成三段，分别导出，再无损拼接；这不是偷懒，是定位问题。哪一段失败，问题就在那一段里。分段还能保住已完成的部分，避免每次从零开始。</p>
+<p>换一条路径：先导出 ProRes 母版，再用 Media Encoder 或 ffmpeg 转 H.264；或者导出 XML/AAF，换一台机器、换一个软件渲染。绕路不是失败，是在确认问题属于项目、软件还是硬件。能交付的片子，比“按原路线导出”的执念重要。</p>
+<h3>记录与预防：让下一次不再失败</h3>
+<p>每次失败记四行：报错原文、失败时间点、改了哪一项、结果如何。下次遇到同类问题，先翻记录，不要从零试。把最终能过的设置存成预设，写进项目 README；换机器时直接调用。</p>
+<p>预防比修复便宜：开机先导十秒测试片，确认编码、路径、字体、声音；长片分卷输出；交付前留半天处理导出。导出失败最贵的不是重跑，是截稿前两小时才发现。</p>
+<h3>导出失败，十项检查</h3>
+<ul><li>先读完整报错原文</li><li>记录失败时间点</li><li>开始时失败先查编码和路径</li><li>固定时间点失败先查素材和字体</li><li>99% 失败先查磁盘和文件上限</li><li>变帧率素材转恒定帧率</li><li>输出盘留两倍空间</li><li>路径用短英文并暂停云同步</li><li>一次只改一项设置</li><li>分段导出定位问题段</li></ul>
+<p>导出失败排查的终点，不是“这次过了”，是“我知道下次为什么会过”。</p>
+<figure data-media-id="export-fail-fix-checks" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/export-fail-fix-checks.svg" width="1280" height="720" alt="导出失败排查示意图：读日志、查环境、换参数重试三步。" loading="lazy" decoding="async">
+  <figcaption>导出失败的三步排查：读报错日志、查磁盘权限与缓存、用更低参数或另一编码重试，再决定是否重装。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+
+<!-- DEEP_DIVE_END -->
+
+<figure class="article-photo" data-media-id="photo-tools-susana-crew-at-the-2025-sundance-film-festival" data-image-nature="licensed-photo" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-susana-crew-at-the-2025-sundance-film-festival-400.webp 640w, /assets/media/derived/photo-tools-susana-crew-at-the-2025-sundance-film-festival-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-susana-crew-at-the-2025-sundance-film-festival-800.webp" alt="导出失败排查：编码、磁盘、权限 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：导出失败排查：编码、磁盘、权限。 <span class="media-credit">摄影：Everwest · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span> <span class="fig-nature">授权照片，仅作场景说明，不是本页实测。</span><span class="media-credit">摄影：Everwest · CC BY 4.0 · Wikimedia Commons · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC-BY-4.0</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-standard-front-discharge-mixer-of-hollingshead-m" data-image-nature="licensed-photo" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-standard-front-discharge-mixer-of-hollingshead-m-400.webp 640w, /assets/media/derived/photo-tools-standard-front-discharge-mixer-of-hollingshead-m-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-standard-front-discharge-mixer-of-hollingshead-m-800.webp" alt="导出失败排查：编码、磁盘、权限 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：导出失败排查：编码、磁盘、权限。 <span class="media-credit">摄影：Oleg Yunakov · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span> <span class="fig-nature">授权照片，仅作场景说明，不是本页实测。</span><span class="media-credit">摄影：Oleg Yunakov · CC BY SA 4.0 · Wikimedia Commons · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure><p class="media-disclosure"><strong>图片说明</strong>：本页可能包含用于场景说明的授权照片和原创解释图。照片不是本页实测证据，图解也不是测量结果；作者与许可见图注。</p></article>
+<aside class="article-credit"><div class="article-credit-head"><p class="eyebrow">作者与演练说明</p><span class="mono">2026-11-29</span></div><div class="article-credit-grid"><div><b>作者</b><p><a href="https://tvcn.org/about/#desk-tools">TVCN 工具组</a></p></div><div><b>性质</b><p>TVCN 编辑内容；经验说明只覆盖页内注明条件，不替代实测。</p></div><div><b>限制</b><p>方法与参数以页内来源块和原页为准。</p></div></div></aside>
+<aside class="article-sources" data-source-kind="sourced">
+<div class="article-credit-head"><p class="eyebrow">来源 / Sources</p><span class="mono">公开来源与现场复核</span></div>
+<p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
+<p>上游读 <a href="https://his.tvcn.org/article/data-security/">素材安全：客户隐私与泄露</a>，下游读 <a href="https://learn.tvcn.org/article/live-encoding/">直播编码：码率、推流、备份</a>，横向读 <a href="https://learn.tvcn.org/article/audio-noise-fix/">底噪排查：从房间开始</a>。</p>
+<h2 id="section-12">参考与延伸阅读</h2>
+<ul>
+<li>[S65] <a href="https://www.itu.int/rec/T-REC-H.264/en">ITU-T H.264</a> — 2026-11-26 访问。用于核对「导出失败先看“哪一步”，不要重装软件」一节的术语/方法/规则（H.264 编码标准，不是平台上传规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · <a href="https://web.archive.org/web/20261119000642/https://www.itu.int/rec/T-REC-H.264/en">存档快照</a></li>
+<li>[S29] <a href="https://support.google.com/youtube/answer/1722171?hl=en">YouTube：上传编码建议</a> — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · <a href="https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171">存档快照</a></li>
+</ul></aside>
+<div class="related"><a href="https://learn.tvcn.org/article/export-h264/">H.264 导出：码率与兼容</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg><a href="https://learn.tvcn.org/article/export-prores/">ProRes 导出：归档与交付</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg><a href="https://learn.tvcn.org/article/axis-line/">轴线记录表：先锁左右，再决定跨轴</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></div>
+</div><nav class="article-pager" aria-label="上一篇下一篇">
+    <a href="../../article/crew-management/">← 上一篇</a>
+    <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
+    <button type="button" class="copy-link" data-copy-cite>复制引用</button>
+    <a class="report-link" href="https://github.com/tvcn/video-site-kit/issues" rel="noopener" target="_blank">发现错误？反馈</a>
+    <a href="../../article/jelly-fix/">下一篇 →</a>
+  </nav>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🎓</span><span>学视频 · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">从第一条片到专业交付的完整视频课</p>
+      <p class="v5-small v5-muted" style="margin:0">小光陪你从「想看」走到「会拍、会做、会判断」。</p>
+    </div>
+    <div><h3>全站分站</h3><ul><li><a href="https://tvcn.org/">首页</a></li><li><a href="https://watch.tvcn.org/">看视频</a></li><li><a href="https://learn.tvcn.org/">学视频</a></li><li><a href="https://ai.tvcn.org/">AI 做视频</a></li><li><a href="https://his.tvcn.org/">影像史</a></li><li><a href="https://res.tvcn.org/">素材</a></li></ul></div>
+    <div><h3>学习与工具</h3><ul>
+      <li><a href="https://learn.tvcn.org/articles/">全部视频课</a></li>
+      <li><a href="https://learn.tvcn.org/paths/">学习路径</a></li>
+      <li><a href="https://learn.tvcn.org/section/tools/">工具与模板</a></li>
+      <li><a href="https://ai.tvcn.org/">AI 做视频工作库</a></li>
+    </ul></div>
+    <div><h3>关于与帮助</h3><ul>
+      <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
+      <li><a href="https://tvcn.org/search/">全站搜索</a></li>
+      <li><a href="https://tvcn.org/image-credits/">图片与版权说明</a></li>
+      <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>开源内容仓</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 课程（学视频 + AI 做视频）</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ 影像史知识</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 免费视频资源与数据</a>
+    <span class="v5-small v5-muted">不用打开网站，也能在 GitHub 阅读、引用与提 PR。</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>内容与目录 CC BY-SA 4.0（三个开源内容仓）· 网站代码 MIT · 直播与短剧仅导航至官方来源</span>
+    <span>更新 2026-12-17 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab is-active" href="https://learn.tvcn.org/" aria-current="page"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab" href="https://ai.tvcn.org/"><b aria-hidden="true">🤖</b><span>AI 做视频</span></a><button class="v5-tab" type="button" data-v5-more aria-controls="v5-more-sheet" aria-expanded="false"><b aria-hidden="true">⋯</b><span>更多</span></button></nav>
+<div id="v5-more-sheet" class="v5-more-sheet" hidden>
+  <div class="v5-more-panel" role="dialog" aria-modal="true" aria-label="更多入口">
+    <div class="v5-more-head"><strong>更多好去处</strong><button class="v5-more-close" type="button" aria-label="关闭">×</button></div>
+    <div class="v5-more-grid">
+      <a class="v5-more-item" href="https://his.tvcn.org/"><b aria-hidden="true">🏛️</b>影像史</a>
+      <a class="v5-more-item" href="https://res.tvcn.org/"><b aria-hidden="true">🧩</b>素材库</a>
+      <a class="v5-more-item" href="https://tvcn.org/search/"><b aria-hidden="true">🔍</b>全站搜索</a>
+      <a class="v5-more-item" href="https://tvcn.org/about/"><b aria-hidden="true">📖</b>关于本站</a>
+    </div>
+  </div>
+</div>
+<button class="back-to-top" type="button" data-back-to-top aria-label="回到顶部">↑</button>
+<script src="../../assets/static-ui.zh.js?v=f94e6500" defer></script>
+<script src="../../assets/v5.js" defer></script>
+</body>
+</html>

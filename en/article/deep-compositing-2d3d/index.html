@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15142A" media="(prefers-color-scheme: dark)">
+<title>2D/3D compositing: depth, edge and motion · TVCN</title>
+<meta name="description" content="Compositing is not layering; depth, edge and motion must agree on the same space.">
+
+<meta name="author" content="TVCN Animation Desk">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="canonical" href="https://learn.tvcn.org/en/article/deep-compositing-2d3d/">
+<link rel="alternate" hreflang="zh-CN" href="https://learn.tvcn.org/article/deep-compositing-2d3d/">
+<link rel="alternate" hreflang="en" href="https://learn.tvcn.org/en/article/deep-compositing-2d3d/">
+<link rel="alternate" hreflang="x-default" href="https://learn.tvcn.org/article/deep-compositing-2d3d/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="2D/3D compositing: depth, edge and motion · TVCN">
+<meta property="og:description" content="Compositing is not layering; depth, edge and motion must agree on the same space.">
+<meta property="og:url" content="https://learn.tvcn.org/en/article/deep-compositing-2d3d/">
+<meta property="og:image" content="https://learn.tvcn.org/section/animation/">
+<meta property="og:image:alt" content="2D/3D compositing: depth, edge and motion">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="2D/3D compositing: depth, edge and motion · TVCN">
+<meta name="twitter:description" content="Compositing is not layering; depth, edge and motion must agree on the same space.">
+<meta name="twitter:image" content="https://learn.tvcn.org/section/animation/">
+<meta name="twitter:image:alt" content="2D/3D compositing: depth, edge and motion">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"2D/3D compositing: depth, edge and motion","description":"Compositing is not layering; depth, edge and motion must agree on the same space.","image":[{"@type":"ImageObject","url":"https://learn.tvcn.org/section/animation/","contentUrl":"https://learn.tvcn.org/section/animation/","width":1200,"height":630,"caption":"2D/3D compositing: depth, edge and motion","creditText":"TVCN","creator":{"@type":"Organization","name":"TVCN"},"license":"https://creativecommons.org/licenses/by-sa/4.0/","acquireLicensePage":"https://tvcn.org/en/image-credits/"}],"inLanguage":"en","url":"https://learn.tvcn.org/en/article/deep-compositing-2d3d/","publisher":{"@type":"Organization","@id":"https://learn.tvcn.org/section/animation/#organization","name":"TVCN","url":"https://learn.tvcn.org/section/animation/","logo":{"@type":"ImageObject","url":"https://learn.tvcn.org/section/animation/"}},"headline":"2D/3D compositing: depth, edge and motion","author":{"@type":"Organization","name":"TVCN Animation Desk","url":"https://learn.tvcn.org/section/animation/#desk-animation"},"mainEntityOfPage":"https://learn.tvcn.org/en/article/deep-compositing-2d3d/","datePublished":"2026-11-20","dateModified":"2026-11-28"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://learn.tvcn.org/section/animation/"},{"@type":"ListItem","position":2,"name":"Animation","item":"https://learn.tvcn.org/section/animation/"},{"@type":"ListItem","position":3,"name":"2D/3D compositing: depth, edge and motion","item":"https://learn.tvcn.org/en/article/deep-compositing-2d3d/"}]}]}</script>
+
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="stylesheet" href="../../../assets/tokens.css?v=f94e6500">
+<link rel="stylesheet" href="../../../assets/article.css?v=f94e6500">
+<link rel="stylesheet" href="../../../assets/reading.css?v=f94e6500">
+<script>try{var t=localStorage.getItem('tvcn.theme')||'auto';var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;}catch(e){}</script>
+<link rel="stylesheet" href="../../../assets/v5.css">
+</head>
+<body class="static-page v5-page v5-site-learn">
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="reading-progress" aria-hidden="true"><span></span></div>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="https://learn.tvcn.org/section/animation/" aria-label="Learn Video home">
+      <span class="v5-brand-badge" aria-hidden="true">🎓</span>
+      <span class="v5-brand-text">Learn Video<small>TVCN · Video knowledge for everyone</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="Site navigation"><a class="v5-nav-link" href="https://watch.tvcn.org/"><span aria-hidden="true">📺</span>Watch</a><a class="v5-nav-link" href="https://learn.tvcn.org/" aria-current="page"><span aria-hidden="true">🎓</span>Learn</a><a class="v5-nav-link" href="https://ai.tvcn.org/"><span aria-hidden="true">🤖</span>AI Video</a><a class="v5-nav-link" href="https://his.tvcn.org/"><span aria-hidden="true">🏛️</span>History</a><a class="v5-nav-link" href="https://res.tvcn.org/"><span aria-hidden="true">🧩</span>Resources</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/search/" aria-label="Search"><span aria-hidden="true">🔍</span><span class="v5-pill-label">Search</span></a>
+      <a class="v5-pill-btn lang-btn" href="../../../article/deep-compositing-2d3d/" hreflang="zh-CN" aria-label="中文版">中</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle theme"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">Theme</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" class="static-main" tabindex="-1">
+<div class="wrap" data-content-v2="1">
+<div class="breadcrumbs"><a href="https://learn.tvcn.org/section/animation/">Home</a><span>/</span><a href="https://learn.tvcn.org/section/animation/">Animation</a><span>/</span><span>2D/3D compositing: depth, edge and motion</span></div>
+<header class="article-hero"><p class="eyebrow">Animation / Guide</p><h1>2D/3D compositing: depth, edge and motion</h1><p class="article-deck">Compositing is not layering; depth, edge and motion must agree on the same space.</p><div class="article-meta"><span>Animation · deep-guide · intermediate</span><span><a href="https://tvcn.org/en/about/#desk-animation">TVCN Animation Desk</a></span><span>Edited 2026-12</span></div></header><nav class="article-toc" aria-label="On this page" data-collapsed="false"><div class="toc-head"><span class="toc-label">On this page</span><div class="toc-tools" role="group" aria-label="Reading controls"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="Smaller text">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="Default text size">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="Larger text">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">Hide contents</button></div></div><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">How to do it</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Acceptance checklist</a></li><li><a href="#section-9">Reusable output</a></li><li><a href="#section-10">Boundaries</a></li><li><a href="#section-11">References and further reading</a></li></ol></nav>
+
+<article class="article-body"><p>Compositing is not layering; depth, edge and motion must agree on the same space. This page joins 2D Compositing: Separate Background, Character, Light, Render: Samples and Noise and Motion Graphics Transition: Shape to Shape into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
+<!-- DEEP_DIVE_START -->
+<!-- DIAGRAM_START -->
+<h2 id="section-1">Diagram</h2>
+<figure class="article-diagram" data-media-id="deep-compositing-2d3d-core" data-image-nature="editorial-illustration">
+  <img src="../../../assets/notes/deep-compositing-2d3d-en.svg" width="1280" height="720" alt="Decision map for 2D/3D compositing: depth, edge and motion: conditions, three gates, same-condition comparison and acceptance." loading="lazy" decoding="async">
+  <figcaption>Read from 2D Compositing: Separate Background, Character, Light on the left: set the input with Background, character, foreground, and light are separate layers with clear structure, act with Shadows live on their own layer, not baked into the character, and accept with Changing an action moves only the character layer; background and light stay. Return to the single page when a gate fails. Original TVCN diagram, not a photograph. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+
+<figure class="article-diagram" data-media-id="deep-motion-graphics-core" data-image-nature="editorial-illustration">
+  <img src="../../../assets/notes/deep-motion-graphics-en.svg" width="1280" height="720" alt="Comparison diagram of 2D/3D compositing: depth, edge and motion and Motion Graphics Systems: From One Line to a Grammar." loading="lazy" decoding="async">
+  <figcaption>Compare <a href="https://learn.tvcn.org/en/article/deep-motion-graphics/">Motion Graphics Systems: From One Line to a Grammar</a>: check whether Four layers of motion grammar Structure diagram: follow the orde, then verify Compositing is not layering here; if the two do not match, return to the source record. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+<!-- DIAGRAM_END -->
+
+<h2 id="section-2">Start with the answer</h2>
+<p>Task: connect layered compositing, noise location and shape transitions in one session, and deliver a sheet with a 4-layer list, a sampling verdict and transition edges.</p>
+<p>Conclusion: keep background, character, foreground and light in 4 layers; put the shadow on its own layer so 1 character move needs no repaint; locate noise on a 50% low-sample image; after removing the white flash, the 2 sides of a transition must still align. Every claim must point to a file or a frame.</p>
+<h2 id="section-3">Conditions</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">Input or condition</th>
+<th scope="col">Where to confirm</th>
+<th scope="col">Not applicable / common error</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Input for 2D Compositing: Separate Background, Character, Light</td>
+<td>Single page, material list and on-site record</td>
+<td>Do not draw everything on one layer; one change forces a full repaint.</td>
+</tr>
+<tr>
+<td>Intermediate result of Render: Samples and Noise</td>
+<td>Single page, sample or project file</td>
+<td>Do not brute-force noise with total samples; without the source, render time is spent in the wrong place.</td>
+</tr>
+<tr>
+<td>Hand-off gate of Motion Graphics Transition: Shape to Shape</td>
+<td>Single page and a third review</td>
+<td>Do not use white flashes and pushes as universal transitions; if the shapes do not meet, the cut breaks.</td>
+</tr>
+<tr>
+<td>Record and playback</td>
+<td>Same record sheet, same conditions</td>
+<td>Recording only conclusions makes the result irreproducible</td>
+</tr>
+<tr>
+<td>Time and equipment</td>
+<td>Call sheet, equipment list or project version</td>
+<td>Changing two things at once prevents attribution</td>
+</tr>
+</tbody>
+</table></div>
+<p>This page is for creators who know the three single pages and need to join them inside a fixed time. It is not a substitute for formal training and does not present one tool workflow as the only answer.</p>
+<h2 id="section-4">How to do it</h2>
+<ol>
+<li>Split into 4 layers and hide each once, naming what disappears.</li>
+<li>Put the shadow on its own layer, shift the character 1 body width over 2 frames and inspect the old position.</li>
+<li>Render 1 image at 50% sampling and look at light and material noise separately.</li>
+<li>Adjust material sampling once while total samples stay fixed, then compare 2 images.</li>
+<li>Pick 1 alignable shape on each side of the cut, remove the white flash and check 1 edge.</li>
+<li>Attach layer names, sampling values and 1 failed-version screenshot; ask for a rebuild from files.</li>
+</ol>
+<h2 id="section-5">Worked example</h2>
+<p>Conditions: TVCN-written drill, not a client case or a field test. Each of 4 layers is hidden once, sampling is fixed at 50%, and 1 transition edge is checked without the white flash.</p>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">Step</th>
+<th scope="col">Input and action</th>
+<th scope="col">Observable result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Split into 4 layers and hide each once</td>
+<td>All 4 names spoken; no full image disappears</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Shadow on its own layer; shift the character 1 body width over 2 frames</td>
+<td>0 shadows remain at the old position; 0 repaints on the light layer</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Render 1 image at 50% sampling; inspect light and material separately</td>
+<td>Noise is traced to 1 source, not an even field of grain</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Adjust material sampling once; total samples stay fixed; compare 2 images</td>
+<td>Noise change is attributed to material, not a doubled sample count</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Pick 1 shape on each side; remove white flash; inspect 1 edge</td>
+<td>Each edge can be named; the transition does not rely on a flash</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Attach layer names, sampling values and 1 failed version; ask for a rebuild</td>
+<td>The next person names the first and last moving layers without notes</td>
+</tr>
+</tbody>
+</table></div>
+<p>Failure contrast: if only 3 layers remain at step 2 because the shadow is baked into the character, the old position keeps a residual shadow; split the shadow and re-run the 1-body-width shift. Do not hide a broken shape match with a white flash: if 1 edge does not align once the flash is gone, the transition is unfinished.</p>
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 4, 50, 1, 1, 4, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+<h2 id="section-6">Decision table</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">Situation</th>
+<th scope="col">Preferred action</th>
+<th scope="col">Alternative</th>
+<th scope="col">Verification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Background, character, foreground and light are painted on one layer</td>
+<td>Split them into four layers and check the file structure</td>
+<td>Hide only the light layer and check the character still reads</td>
+<td>Hiding any layer names what is missing; the whole frame does not vanish</td>
+</tr>
+<tr>
+<td>Shadows are baked into the character and a new pose leaves a mark</td>
+<td>Put the shadow on its own layer and drive it from the character</td>
+<td>Move the character layer alone and watch the shadow</td>
+<td>No shadow remains at the old position after the move</td>
+</tr>
+<tr>
+<td>Noise is crushed with total samples and the source is still unknown</td>
+<td>Make a 50 percent sample pass and inspect light and material separately</td>
+<td>Adjust material samples once as a control</td>
+<td>The low-sample pass shows whether noise sits on the light or the material</td>
+</tr>
+<tr>
+<td>A white flash hides two shapes that do not meet</td>
+<td>Pick one alignable shape from each side of the cut</td>
+<td>Return to a hard cut and check the boundaries</td>
+<td>With the flash removed, each edge can still be matched to its partner</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-7">Failure and fix</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">Symptom</th>
+<th scope="col">Real cause</th>
+<th scope="col">Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>One pose change forces repainting of the background and light</td>
+<td>Layers are merged and light and shadow have no separate layer</td>
+<td>Split light and shadow, then redo the pose</td>
+</tr>
+<tr>
+<td>A shadow stays behind when the character moves</td>
+<td>Shadow was baked into the character layer</td>
+<td>Move the shadow to its own layer and retest the offset</td>
+</tr>
+<tr>
+<td>Total samples double but noise stays in the shadows</td>
+<td>Light samples and material samples were never separated</td>
+<td>Use a 50 percent pass to locate the source and adjust only that sampler</td>
+</tr>
+<tr>
+<td>Removing the flash reveals two shapes that do not meet</td>
+<td>The transition relied on the flash to hide a broken edge</td>
+<td>Pick a matching pair of edges and rebuild the transition, then check again</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-8">Acceptance checklist</h2>
+<ul>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>4 layers are separate; hiding any 1 layer names what is missing</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Shadow is its own layer; a 1-body-width shift leaves 0 residual shadows</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>1 image at 50% sampling traces noise to 1 source</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Material sampling is adjusted once at fixed total samples and 2 images differ as expected</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>With white flash removed, 1 transition edge still aligns</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Layer names, sampling values and failed version are archived; the next person rebuilds from files.</span></label></li>
+</ul>
+<h2 id="section-9">Reusable output</h2>
+<p><a href="../../../assets/templates/deep-compositing-2d3d-record.en.md" download>Download the 2D/3D compositing record template (Markdown)</a> Page-specific fields: 4-layer list with hiding test, separate shadow and 1-body-width shift, 50% low-sample noise source, 1 material-sampling adjustment, 1 aligned transition edge, and the failed-version screenshot. Record only observable facts, not "natural" or "wrong".</p>
+<h2 id="section-10">Boundaries</h2>
+<ul>
+<li>This is a TVCN composite exercise with no named client, measurement sample or success rate. Every result is a judgement criterion, not measured data.</li>
+<li>Sources support terminology and general rules only; they do not verify the condition mix, time values or acceptance gates on this page.</li>
+<li>Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.</li>
+</ul>
+<figure class="article-photo" data-media-id="photo-animation-production-costs-and-revenues-of-walt-disney-studios" data-image-nature="licensed-photo" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-production-costs-and-revenues-of-walt-disney-studios-400.webp 640w, /assets/media/derived/photo-animation-production-costs-and-revenues-of-walt-disney-studios-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-production-costs-and-revenues-of-walt-disney-studios-800.webp" alt="Licensed stock context photo related to 2D/3D compositing: depth, edge and motion (not a test of this page)" width="1280" height="1034" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: 2D/3D compositing: depth, edge and motion. <span class="media-credit">Photo: Myzers00 · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span> <span class="fig-nature">Licensed photograph for scene context, not a test performed here.</span><span class="media-credit">Photo: Myzers00 · CC BY SA 4.0 · Wikimedia Commons · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-animation-stop-motion-val-ncia-38" data-image-nature="licensed-photo" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-38-400.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-38-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-38-800.webp" alt="Licensed stock context photo related to 2D/3D compositing: depth, edge and motion (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: 2D/3D compositing: depth, edge and motion. <span class="media-credit">Photo: User:Coentor · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span> <span class="fig-nature">Licensed photograph for scene context, not a test performed here.</span><span class="media-credit">Photo: User:Coentor · CC BY SA 3.0 · Wikimedia Commons · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC-BY-SA-3.0</a></span></figcaption>
+</figure><p class="media-disclosure"><strong>Image note.</strong> This page may contain licensed photographs for scene context and original explanatory diagrams. Photographs are not evidence of a test performed here, and diagrams are not measured results. Credits and licenses appear in the captions.</p></article>
+<aside class="article-credit"><div class="article-credit-head"><p class="eyebrow">Author and exercise note</p><span class="mono">2026-11-28</span></div><div class="article-credit-grid"><div><b>Author</b><p><a href="https://tvcn.org/en/about/#desk-animation">TVCN Animation Desk</a></p></div><div><b>Nature</b><p>TVCN editorial content; experience notes cover only the stated conditions and do not replace field testing.</p></div><div><b>Limits</b><p>Methods and values follow the page source block and original references.</p></div></div></aside>
+<aside class="article-sources" data-source-kind="sourced">
+<div class="article-credit-head"><p class="eyebrow">Sources / 来源</p><span class="mono">Public references and field review</span></div>
+<p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
+<p>Read <a href="https://his.tvcn.org/en/article/animation-history/">Animation History: From Cels to 3D</a> upstream, <a href="https://learn.tvcn.org/en/article/cg-integration/">CG Integration: Match Light, Shadow, Atmosphere</a> downstream and <a href="https://learn.tvcn.org/en/article/deep-loop-cycle-design/">Loop design: walk, run and breathing</a> sideways.</p>
+<h2 id="section-11">References and further reading</h2>
+<ul>
+<li>[S63] <a href="https://docs.toonboom.com/">Toon Boom: Documentation</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against Toon Boom documentation, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)</li>
+<li>[S62] <a href="https://docs.blender.org/manual/en/latest/">Blender: Official Manual</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · <a href="https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/">Archived snapshot</a></li>
+<li>[S59] <a href="https://helpx.adobe.com/after-effects/user-guide.html">Adobe: After Effects Guide</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Method" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · <a href="https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html">Archived snapshot</a></li>
+</ul></aside>
+<div class="related"><a href="https://learn.tvcn.org/en/article/deep-loop-cycle-design/">Loop design: walk, run and breathing</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg><a href="https://learn.tvcn.org/en/article/deep-render-budget/">Render budget: count before you render</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg><a href="https://learn.tvcn.org/en/article/brand-film/">Brand Film: Make Them Believe One Sentence</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></div>
+</div><nav class="article-pager" aria-label="Article navigation">
+    <a href="../../../en/article/deep-blockout-to-animatic/">← Previous</a>
+    <button type="button" class="copy-link" data-copy-link>Copy link</button>
+    <button type="button" class="copy-link" data-copy-cite>Copy citation</button>
+    <a class="report-link" href="https://github.com/tvcn/video-site-kit/issues" rel="noopener" target="_blank">Report an issue</a>
+    <a href="../../../en/article/deep-loop-cycle-design/">Next →</a>
+  </nav>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🎓</span><span>Learn Video · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">One friendly place to watch, learn, make and understand video.</p>
+      <p class="v5-small v5-muted" style="margin:0">Xiaoguang guides you from watching to making and understanding.</p>
+    </div>
+    <div><h3>Sites</h3><ul><li><a href="https://tvcn.org/">Home</a></li><li><a href="https://watch.tvcn.org/">Watch</a></li><li><a href="https://learn.tvcn.org/">Learn</a></li><li><a href="https://ai.tvcn.org/">AI Video</a></li><li><a href="https://his.tvcn.org/">History</a></li><li><a href="https://res.tvcn.org/">Resources</a></li></ul></div>
+    <div><h3>Learn & Tools</h3><ul>
+      <li><a href="https://learn.tvcn.org/articles/">All lessons</a></li>
+      <li><a href="https://learn.tvcn.org/paths/">Learning paths</a></li>
+      <li><a href="https://learn.tvcn.org/section/tools/">Tools & templates</a></li>
+      <li><a href="https://ai.tvcn.org/">AI video library</a></li>
+    </ul></div>
+    <div><h3>About & Help</h3><ul>
+      <li><a href="https://tvcn.org/about/">About & standards</a></li>
+      <li><a href="https://tvcn.org/search/">Site search</a></li>
+      <li><a href="https://tvcn.org/image-credits/">Image credits</a></li>
+      <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">Feedback</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>Open content repos</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 Course (Learn + AI Video)</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ Visual media history</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 Free video resources & data</a>
+    <span class="v5-small v5-muted">Read, cite and contribute on GitHub without opening the site.</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>Content & catalogs CC BY-SA 4.0 (three open repos) · site code MIT · live & drama links point to official sources</span>
+    <span>Updated 2026-12-17 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="Bottom navigation"><a class="v5-tab" href="https://tvcn.org/"><b aria-hidden="true">☀</b><span>Home</span></a><a class="v5-tab" href="https://watch.tvcn.org/"><b aria-hidden="true">📺</b><span>Watch</span></a><a class="v5-tab is-active" href="https://learn.tvcn.org/" aria-current="page"><b aria-hidden="true">🎓</b><span>Learn</span></a><a class="v5-tab" href="https://ai.tvcn.org/"><b aria-hidden="true">🤖</b><span>AI Video</span></a><button class="v5-tab" type="button" data-v5-more aria-controls="v5-more-sheet" aria-expanded="false"><b aria-hidden="true">⋯</b><span>More</span></button></nav>
+<div id="v5-more-sheet" class="v5-more-sheet" hidden>
+  <div class="v5-more-panel" role="dialog" aria-modal="true" aria-label="More">
+    <div class="v5-more-head"><strong>More places</strong><button class="v5-more-close" type="button" aria-label="Close">×</button></div>
+    <div class="v5-more-grid">
+      <a class="v5-more-item" href="https://his.tvcn.org/"><b aria-hidden="true">🏛️</b>History</a>
+      <a class="v5-more-item" href="https://res.tvcn.org/"><b aria-hidden="true">🧩</b>Resources</a>
+      <a class="v5-more-item" href="https://tvcn.org/search/"><b aria-hidden="true">🔍</b>Search</a>
+      <a class="v5-more-item" href="https://tvcn.org/about/"><b aria-hidden="true">📖</b>About</a>
+    </div>
+  </div>
+</div>
+<button class="back-to-top" type="button" data-back-to-top aria-label="Back to top">↑</button>
+<script src="../../../assets/static-ui.en.js?v=f94e6500" defer></script>
+<script src="../../../assets/v5.js" defer></script>
+</body>
+</html>

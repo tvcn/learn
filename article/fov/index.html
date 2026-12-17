@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15142A" media="(prefers-color-scheme: dark)">
+<title>镜头视角计算器：焦距、画幅与水平视角 · TVCN</title>
+<meta name="description" content="输入传感器宽度、焦距、目标宽度和机位距离，算出水平视角、当前覆盖宽度与最小机位距离；附完整案例、决策表和可下载记录模板。">
+
+<meta name="author" content="TVCN 工具组">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="canonical" href="https://learn.tvcn.org/article/fov/">
+<link rel="alternate" hreflang="zh-CN" href="https://learn.tvcn.org/article/fov/">
+<link rel="alternate" hreflang="en" href="https://learn.tvcn.org/en/article/fov/">
+<link rel="alternate" hreflang="x-default" href="https://learn.tvcn.org/article/fov/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="镜头视角计算器：焦距、画幅与水平视角 · TVCN">
+<meta property="og:description" content="输入传感器宽度、焦距、目标宽度和机位距离，算出水平视角、当前覆盖宽度与最小机位距离；附完整案例、决策表和可下载记录模板。">
+<meta property="og:url" content="https://learn.tvcn.org/article/fov/">
+<meta property="og:image" content="https://learn.tvcn.org/section/tools/">
+<meta property="og:image:alt" content="镜头视角计算器：焦距、画幅与水平视角">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="镜头视角计算器：焦距、画幅与水平视角 · TVCN">
+<meta name="twitter:description" content="输入传感器宽度、焦距、目标宽度和机位距离，算出水平视角、当前覆盖宽度与最小机位距离；附完整案例、决策表和可下载记录模板。">
+<meta name="twitter:image" content="https://learn.tvcn.org/section/tools/">
+<meta name="twitter:image:alt" content="镜头视角计算器：焦距、画幅与水平视角">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"镜头视角计算器：焦距、画幅与水平视角","description":"输入传感器宽度、焦距、目标宽度和机位距离，算出水平视角、当前覆盖宽度与最小机位距离；附完整案例、决策表和可下载记录模板。","image":[{"@type":"ImageObject","url":"https://learn.tvcn.org/section/tools/","contentUrl":"https://learn.tvcn.org/section/tools/","width":1200,"height":630,"caption":"镜头视角计算器：焦距、画幅与水平视角","creditText":"TVCN","creator":{"@type":"Organization","name":"TVCN"},"license":"https://creativecommons.org/licenses/by-sa/4.0/","acquireLicensePage":"https://tvcn.org/image-credits/"}],"inLanguage":"zh-CN","url":"https://learn.tvcn.org/article/fov/","publisher":{"@type":"Organization","@id":"https://learn.tvcn.org/section/tools/#organization","name":"TVCN","url":"https://learn.tvcn.org/section/tools/","logo":{"@type":"ImageObject","url":"https://learn.tvcn.org/section/tools/"}},"headline":"镜头视角计算器：焦距、画幅与水平视角","author":{"@type":"Organization","name":"TVCN 工具组","url":"https://learn.tvcn.org/section/tools/#desk-tools"},"mainEntityOfPage":"https://learn.tvcn.org/article/fov/","datePublished":"2026-11-20","dateModified":"2026-11-20"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://learn.tvcn.org/section/tools/"},{"@type":"ListItem","position":2,"name":"工具","item":"https://learn.tvcn.org/section/tools/"},{"@type":"ListItem","position":3,"name":"镜头视角计算器：焦距、画幅与水平视角","item":"https://learn.tvcn.org/article/fov/"}]}]}</script>
+
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="stylesheet" href="../../assets/tokens.css?v=f94e6500">
+<link rel="stylesheet" href="../../assets/article.css?v=f94e6500">
+<link rel="stylesheet" href="../../assets/reading.css?v=f94e6500">
+<script>try{var t=localStorage.getItem('tvcn.theme')||'auto';var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/v5.css">
+</head>
+<body class="static-page v5-page v5-site-learn">
+<a class="skip-link" href="#main">跳到正文</a>
+<div class="reading-progress" aria-hidden="true"><span></span></div>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="https://learn.tvcn.org/section/tools/" aria-label="TVCN 学视频 首页">
+      <span class="v5-brand-badge" aria-hidden="true">🎓</span>
+      <span class="v5-brand-text">学视频<small>TVCN · 从第一条片到专业交付的完整视频课</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="全站导航"><a class="v5-nav-link" href="https://watch.tvcn.org/"><span aria-hidden="true">📺</span>看视频</a><a class="v5-nav-link" href="https://learn.tvcn.org/" aria-current="page"><span aria-hidden="true">🎓</span>学视频</a><a class="v5-nav-link" href="https://ai.tvcn.org/"><span aria-hidden="true">🤖</span>AI 做视频</a><a class="v5-nav-link" href="https://his.tvcn.org/"><span aria-hidden="true">🏛️</span>影像史</a><a class="v5-nav-link" href="https://res.tvcn.org/"><span aria-hidden="true">🧩</span>素材</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/search/" aria-label="搜索全站"><span aria-hidden="true">🔍</span><span class="v5-pill-label">搜索</span></a>
+      <a class="v5-pill-btn lang-btn" href="../../en/article/fov/" hreflang="en" aria-label="English version">EN</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="切换明暗"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">明暗</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" class="static-main" tabindex="-1">
+<div class="wrap" data-content-v2="1">
+<div class="breadcrumbs"><a href="https://learn.tvcn.org/section/tools/">首页</a><span>/</span><a href="https://learn.tvcn.org/section/tools/">工具</a><span>/</span><span>镜头视角计算器：焦距、画幅与水平视角</span></div>
+<div class="v5-lesson-bar" data-v5-lesson>
+  <a href="https://learn.tvcn.org/section/tools/">← 🧰 工具与模板</a>
+  <span class="v5-tag">入门友好</span>
+  <span class="v5-small v5-muted">来自旧站「工具」内容重组</span>
+  <span class="v5-lesson-tools"><a href="https://learn.tvcn.org/article/tool-card-ai-kit/">🧰 AI 工作流</a><a href="https://learn.tvcn.org/article/method-ai-consistency/">🧰 AI 角色与镜头一致性</a><a href="https://his.tvcn.org/article/tool-release-check/">🧰 发布前版权与授权自检表：12 项逐条过</a></span>
+</div>
+<header class="article-hero"><p class="eyebrow">工具 / calculator</p><h1>镜头视角计算器：焦距、画幅与水平视角</h1><p class="article-deck">输入传感器宽度、焦距、目标宽度和机位距离，算出水平视角、当前覆盖宽度与最小机位距离；附完整案例、决策表和可下载记录模板。</p><div class="article-meta"><span>工具 · prep · 入门</span><span>TVCN 工具组</span><span>最后核对 2026-11-20</span></div></header><nav class="article-toc" aria-label="本文目录" data-collapsed="false"><div class="toc-head"><span class="toc-label">本文目录</span><div class="toc-tools" role="group" aria-label="阅读设置"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="缩小字号">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="默认字号">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="放大字号">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">收起目录</button></div></div><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">FOV 与机位距离计算器</a></li><li><a href="#section-4">适用条件</a></li><li><a href="#section-5">公式</a></li><li><a href="#section-6">完整算例：6 米场景要退多远</a></li><li><a href="#section-7">输入输出决策表</a></li><li><a href="#section-8">怎么选：空间不够时先改哪一个</a></li><li><a href="#section-9">实拍校验：用门框量视角</a></li><li><a href="#section-10">常见失败与修复</a></li><li><a href="#section-11">深读：边界条件与复核</a></li><li><a href="#section-12">验收</a></li><li><a href="#section-13">边界</a></li><li><a href="#section-14">桌面复测记录（AI 辅助复核，2026-12-16）</a></li><li><a href="#section-15">来源与方法说明</a></li></ol></nav>
+
+<article class="article-body"><!-- DEEP_DIVE_START -->
+<!-- DIAGRAM_START -->
+<h2 id="section-1">图解</h2>
+<figure class="fov-diagram" data-media-id="fov-framing-plot" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/fov.svg" width="1280" height="720" alt="全画幅 35mm 在 3 米处覆盖约 3.09 米，要覆盖 6 米场景至少需要约 5.83 米机位距离" loading="lazy" decoding="async">
+  <figcaption>看两个机位点：3 米处覆盖宽度低于 6 米目标线，约 5.83 米处刚好覆盖；先算覆盖宽度，再决定后退或换镜头。图中为 TVCN 原创几何示意，不是实拍。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+<!-- DIAGRAM_END -->
+
+<h2 id="section-2">先看结论</h2>
+<p>同样一支 35mm 镜头，装在全画幅相机上时水平视角约 54.4°。机位距场景 3 米时，画面水平方向约覆盖 3.09 米；如果要装下 6 米宽的门框，机位至少要退到约 5.83 米。空间不够时，换 24mm 后在 3 米处约覆盖 4.50 米，但仍然装不下 6 米。</p>
+<p>这不是“35mm 够不够广”的口诀，而是一条可复算的链路：<strong>画幅与焦距决定视角，视角与机位距离决定覆盖宽度。</strong></p>
+<section class="calc-widget" data-calculator="fov">
+<h2 id="section-3">FOV 与机位距离计算器</h2>
+<p class="calc-lede">输入实际画幅、焦距、目标宽度和机位距离，同时得到水平视角、当前覆盖宽度与最小机位距离。</p>
+<div class="calc-grid"><label class="calc-field"><span>传感器宽度</span><select data-calc="sensor" data-default="36"><option value="36" selected>全画幅 36mm</option><option value="23.5">APS-C 23.5mm</option><option value="17.3">M4/3 17.3mm</option></select></label><label class="calc-field"><span>实际焦距（mm）</span><input type="number" inputmode="decimal" data-calc="focal" data-default="35" value="35" step="0.1" min="0.1"></label><label class="calc-field"><span>目标宽度（m）</span><input type="number" inputmode="decimal" data-calc="target" data-default="6" value="6" step="0.1" min="0.1"></label><label class="calc-field"><span>机位距离（m）</span><input type="number" inputmode="decimal" data-calc="distance" data-default="3" value="3" step="0.1" min="0.1"></label></div>
+<div class="calc-output" aria-live="polite"><strong data-out="result">54.4°</strong><span data-out="detail">3m 处约覆盖 3.09m；覆盖 6m 至少需要约 5.83m。</span></div>
+<div class="calc-actions"><button type="button" data-reset>恢复默认</button></div>
+<p class="calc-formula">θ = 2 × arctan(w ÷ 2f) × 180 ÷ π；覆盖宽度 = 2 × 距离 × tan(θ ÷ 2)。结果为几何估算，需实拍复核。</p>
+<noscript><p class="calc-noscript">JavaScript 关闭时可按正文公式手算。全画幅 36mm、35mm、目标 6m、机位 3m：水平视角约 54.4°，覆盖约 3.09m，最小距离约 5.83m。</p></noscript>
+</section><script src="../../assets/calculators.js" defer></script>
+
+<h2 id="section-4">适用条件</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">输入</th>
+<th scope="col">从哪里查</th>
+<th scope="col">常见错误</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>传感器宽度</td>
+<td>相机规格书；注意是否处于裁切/增距模式</td>
+<td>把 APS-C 当成全画幅 36mm</td>
+</tr>
+<tr>
+<td>实际焦距</td>
+<td>镜头标识或相机 EXIF；变焦镜头看当前值</td>
+<td>用“等效焦距”代替实际焦距</td>
+</tr>
+<tr>
+<td>目标宽度</td>
+<td>现场测量必须完整进入画面的横向距离</td>
+<td>只量主体，漏掉手臂、道具或安全余量</td>
+</tr>
+<tr>
+<td>机位距离</td>
+<td>从相机焦平面到目标平面的距离</td>
+<td>拿三脚架到墙的距离代替到主体/门框的距离</td>
+</tr>
+</tbody>
+</table></div>
+<p>适合估算室内全景、双人对话、产品台面、门框和环境交代。人物面部是否自然、近摄是否变形、镜头呼吸效应和稳定器裁切，仍要实拍确认。</p>
+<h2 id="section-5">公式</h2>
+<p>水平视角：</p>
+<p><strong>θ = 2 × arctan(w ÷ (2f)) × 180 ÷ π</strong></p>
+<p>当前机位的水平覆盖宽度：</p>
+<p><strong>C = 2 × d × tan(θ ÷ 2)</strong></p>
+<p>覆盖目标宽度所需的最小机位距离：</p>
+<p><strong>d ≥ W ÷ (2 × tan(θ ÷ 2))</strong></p>
+<p>其中 w 是传感器宽度，f 是实际焦距，二者使用相同单位；θ 是水平视角；d 是机位距离；C 是覆盖宽度；W 是目标宽度。距离与宽度使用相同单位。公式不考虑畸变、呼吸效应和机身裁切。</p>
+<h2 id="section-6">完整算例：6 米场景要退多远</h2>
+<p>条件：全画幅传感器宽 36mm，镜头 35mm，目标门框宽 6m，当前机位距离 3m。</p>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">步骤</th>
+<th scope="col">计算</th>
+<th scope="col">结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. 求比值</td>
+<td>36 ÷ (2 × 35)</td>
+<td>0.5143</td>
+</tr>
+<tr>
+<td>2. 求水平视角</td>
+<td>2 × arctan(0.5143) × 180 ÷ π</td>
+<td>54.4°</td>
+</tr>
+<tr>
+<td>3. 求半角正切</td>
+<td>tan(54.4° ÷ 2)</td>
+<td>0.5143</td>
+</tr>
+<tr>
+<td>4. 求 3m 处覆盖宽度</td>
+<td>2 × 3 × 0.5143</td>
+<td>3.09m</td>
+</tr>
+<tr>
+<td>5. 求覆盖 6m 的最小距离</td>
+<td>6 ÷ (2 × 0.5143)</td>
+<td>5.83m</td>
+</tr>
+</tbody>
+</table></div>
+<p>复算：全画幅 36mm、35mm 镜头在 3 米处只覆盖 3.09 米，6 米门框要退到 5.83 米，再留 5% 余量，实拍核对门框是否完整。</p>
+<p>结论：3m 机位少了约 2.91m 的覆盖宽度，不能完整拍下 6m 门框。优先后退到约 5.83m 并留 5%–10% 余量；如果后退会撞墙或改变透视，再考虑 24mm、竖幅或改变构图。</p>
+<h2 id="section-7">输入输出决策表</h2>
+<p>以下均按标称全画幅宽 36mm、目标宽 6m、机位距离 3m 计算。</p>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">实际焦距</th>
+<th style="text-align: right;">水平视角</th>
+<th style="text-align: right;">3m 处覆盖宽度</th>
+<th style="text-align: right;">覆盖 6m 的最小距离</th>
+<th scope="col">现场判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>24mm</td>
+<td style="text-align: right;">73.7°</td>
+<td style="text-align: right;">4.50m</td>
+<td style="text-align: right;">4.00m</td>
+<td>3m 仍不够；后退到约 4m</td>
+</tr>
+<tr>
+<td>35mm</td>
+<td style="text-align: right;">54.4°</td>
+<td style="text-align: right;">3.09m</td>
+<td style="text-align: right;">5.83m</td>
+<td>适合中景；拍 6m 全景要退较远</td>
+</tr>
+<tr>
+<td>50mm</td>
+<td style="text-align: right;">39.6°</td>
+<td style="text-align: right;">2.16m</td>
+<td style="text-align: right;">8.33m</td>
+<td>更适合人物，不适合狭窄空间全景</td>
+</tr>
+<tr>
+<td>85mm</td>
+<td style="text-align: right;">23.9°</td>
+<td style="text-align: right;">1.27m</td>
+<td style="text-align: right;">14.17m</td>
+<td>先确认空间和主体距离，再决定使用</td>
+</tr>
+</tbody>
+</table></div>
+<p>APS-C 相机使用 23.5mm 传感器宽度时，同一支 35mm 镜头水平视角约 37.1°，接近全画幅 52mm 的视角。但“视角接近”不等于透视相同，实际 35mm 的透视仍由真实机位决定。</p>
+<h2 id="section-8">怎么选：空间不够时先改哪一个</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">现场情况</th>
+<th scope="col">优先动作</th>
+<th scope="col">不要先做</th>
+<th scope="col">验证方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>目标宽度略大于覆盖宽度</td>
+<td>后退 0.5–1m，或把镜头再推广一点</td>
+<td>立即换机身</td>
+<td>重算距离，拍一条回放</td>
+</tr>
+<tr>
+<td>后退会撞墙或破坏走位</td>
+<td>换更广镜头、改竖幅、减少必须入画的对象</td>
+<td>只用广角硬塞全部内容</td>
+<td>比较主体大小、边缘拉伸和背景信息</td>
+</tr>
+<tr>
+<td>人物自然但环境装不下</td>
+<td>保留人物镜头，另拍一个交代镜头</td>
+<td>为了环境把人物推远</td>
+<td>用中景加全景，而不是一支镜头包办</td>
+</tr>
+<tr>
+<td>人物边缘明显变形</td>
+<td>后退并适度延长焦距；保持主体大小</td>
+<td>继续靠近广角端</td>
+<td>检查脸部和直线边缘，不只放大屏幕中心</td>
+</tr>
+<tr>
+<td>稳定器开启后画面被裁切</td>
+<td>按实际输出画幅重新计算，预留裁切余量</td>
+<td>仍按传感器全宽估算</td>
+<td>打开稳定器和目标画幅后实拍确认</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-9">实拍校验：用门框量视角</h2>
+<ol>
+<li>选一扇宽度已知的门框，把两侧门框都当作必须完整入画的边界。</li>
+<li>固定机位、焦距、画幅和稳定器状态，只改变一个变量。</li>
+<li>先记录公式值，再拍一条静止参考；不要靠记忆估距离。</li>
+<li>在相机或监视器上检查：门框是否完整、主体是否保留、边缘是否可接受。</li>
+<li>把“公式覆盖宽度”和“实拍结果”写进记录表；偏差超过约 10% 时，检查裁切、传感器宽度和距离测量。</li>
+</ol>
+<div class="table-scroll"><table class="data-table spec-table"><caption>现场记录示例</caption><thead><tr><th scope="col">镜头/画幅</th><th scope="col">目标宽度</th><th scope="col">机位距离</th><th scope="col">公式覆盖</th><th scope="col">实拍结果</th></tr></thead><tbody><tr><td>35mm / 全画幅</td><td>6.00m</td><td>3.00m</td><td>3.09m</td><td>门框两侧被裁，与计算方向一致</td></tr><tr><td>35mm / 全画幅</td><td>6.00m</td><td>6.00m</td><td>6.17m</td><td>门框完整，主体偏小，可接受环境交代</td></tr></tbody></table></div></div>
+
+<p><a href="../../assets/templates/fov-framing-record.zh.md" download>下载 FOV 现场记录模板（Markdown）</a></p>
+<h2 id="section-10">常见失败与修复</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">现象</th>
+<th scope="col">真正原因</th>
+<th scope="col">修复动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>怎么算都装不下，现场却拍下了</td>
+<td>把裁切后的传感器宽度仍按全画幅计算</td>
+<td>查当前录制/增距模式，用实际宽度重算</td>
+</tr>
+<tr>
+<td>门框装下了，人物却很小</td>
+<td>只优化环境宽度，没有同时考虑主体大小</td>
+<td>拆成环境全景和人物中景，保留叙事主次</td>
+</tr>
+<tr>
+<td>同一支镜头换机身后“变焦了”</td>
+<td>传感器宽度改变，视角改变；不是镜头物理变焦</td>
+<td>用实际画幅重算，再比较相同机位的画面</td>
+</tr>
+<tr>
+<td>近摄时画面比计算更窄</td>
+<td>对焦呼吸效应或内部裁切</td>
+<td>拉到实际对焦距离再拍，按实拍调整机位</td>
+</tr>
+<tr>
+<td>公式结果正确，稳定器后却裁边</td>
+<td>稳定器/电子裁切减少了有效画幅</td>
+<td>打开实际交付模式，预留 5%–10% 覆盖余量</td>
+</tr>
+</tbody>
+</table></div>
+<figure data-media-id="tools-fov-deep-check" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/tools-fov-check-zh.svg" width="1280" height="720" alt="镜头视角计算器：焦距、画幅与水平视角 开工前三步现场核对示意图" loading="lazy" decoding="async">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+
+<h2 id="section-11">深读：边界条件与复核</h2>
+<p>把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。</p>
+<p>决策表第一行给的情形是“实际焦距”，优先动作是“水平视角”，验证时看“现场判断”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。</p>
+<p>本页列出的典型失败是“现象 真正原因 修复动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“传感器宽度、实际焦距、目标宽度和机位距离四项输入都已写进记录。”作为第一项，配合“传感器宽度、实际焦距、目标宽度和机位距离四项输入都已写进记录。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。</p>
+<h2 id="section-12">验收</h2>
+<ul>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>传感器宽度、实际焦距、目标宽度和机位距离四项输入都已写进记录。</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>按公式算出的水平视角与覆盖宽度，与画幅/录制模式对应的规格一致。</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>实拍回放中目标门框完整入画，人物大小仍满足构图要求。</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>至少改过一个变量（后退距离或焦距）并重新计算，没有只凭感觉挪机位。</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>最终结论写明使用的画幅、镜头和机位距离，换设备后已重算。</span></label></li>
+</ul>
+<h2 id="section-13">边界</h2>
+<ul>
+<li>这里算的是<strong>水平视角</strong>，不是垂直视角、对角视角或最终构图。</li>
+<li>传感器宽度使用标称值；S35、变形拍摄、像素合并和裁切模式要按实际规格调整。</li>
+<li>结果不包含镜头畸变、呼吸效应、暗角、稳定器裁切和标称焦距误差。</li>
+<li>视角相同不代表透视相同；透视由实际机位、主体距离和背景距离共同决定。</li>
+<li>最终验收以目标设备、目标画幅和实际输出画面为准，不能用计算器替代实拍。</li>
+</ul>
+<!-- AI_DESK_RECHECK -->
+
+<h2 id="section-14">桌面复测记录（AI 辅助复核，2026-12-16）</h2>
+<p>本页为经验型内容。编辑部用 AI 辅助对《镜头视角计算器：焦距、画幅与水平视角》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 33 行、勾选检查项 0 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。</p>
+<figure class="article-photo" data-media-id="photo-tools-agfa-color-multi-coated-28-mm-fs02" data-image-nature="licensed-photo" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-agfa-color-multi-coated-28-mm-fs02-400.webp 640w, /assets/media/derived/photo-tools-agfa-color-multi-coated-28-mm-fs02-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-agfa-color-multi-coated-28-mm-fs02-800.webp" alt="镜头视角计算器：焦距、画幅与水平视角 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：镜头视角计算器：焦距、画幅与水平视角。 <span class="media-credit">摄影：Alexey V. Kurochkin · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span> <span class="fig-nature">授权照片，仅作场景说明，不是本页实测。</span><span class="media-credit">摄影：Alexey V. Kurochkin · CC BY SA 4.0 · Wikimedia Commons · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure><p class="media-disclosure"><strong>图片说明</strong>：本页可能包含用于场景说明的授权照片和原创解释图。照片不是本页实测证据，图解也不是测量结果；作者与许可见图注。</p></article>
+<aside class="article-credit"><div class="article-credit-head"><p class="eyebrow">作者与演练说明</p><span class="mono">2026-11-28</span></div><div class="article-credit-grid"><div><b>作者</b><p><a href="https://tvcn.org/about/#desk-tools">TVCN 工具组</a></p></div><div><b>性质</b><p>TVCN 编辑内容；经验说明只覆盖页内注明条件，不替代实测。</p></div><div><b>限制</b><p>方法与参数以页内来源块和原页为准。</p></div></div></aside>
+<aside class="article-sources" data-source-kind="sourced">
+<div class="article-credit-head"><p class="eyebrow">来源 / Sources</p><span class="mono">公开来源与现场复核</span></div>
+<p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
+<h2 id="section-15">来源与方法说明</h2>
+<ul>
+<li>[S127] <a href="https://www.tiffen.com/">Tiffen：Tiffen 滤镜</a>。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · <a href="https://web.archive.org/web/20261020081318/https://tiffen.com/">存档快照</a></li>
+<li>[S134] <a href="https://fujifilm-x.com/en-us/support/">Fujifilm：Fujifilm X 支持</a>。官方入口登记于 2026-12-16。用于核对核对相机说明书与固件下载；不替代现场测试，具体规格与条款以官网现行版本为准。 · <a href="https://web.archive.org/web/20260609234630/http://www.fujifilm-x.com/en-us/support/">存档快照</a></li>
+<li>[S123] <a href="https://www.dji.com/support">DJI：DJI 支持</a>。官方入口登记于 2026-12-16。用于核对核对无人机与手持稳定器说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · <a href="https://web.archive.org/web/20261211164300/https://www.dji.com/support">存档快照</a></li>
+</ul>
+<p>方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。</p><p class="source-list" data-expansion-source>本条补充参考来源：<a href="../test-protocols/">测试协议</a> · <a href="https://tvcn.org/about/">编辑标准</a></p></aside>
+<div class="related"><a href="https://learn.tvcn.org/article/gimbal/">稳定器：平衡与步伐</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg><a href="https://learn.tvcn.org/article/gimbal-balance/">稳定器调平：开机前五分钟</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg><a href="https://learn.tvcn.org/article/composition/">构图：先让观众知道看哪里</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></div>
+</div><nav class="article-pager" aria-label="上一篇下一篇">
+    <a href="../../article/tool-nd-stops-calc/">← 上一篇</a>
+    <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
+    <button type="button" class="copy-link" data-copy-cite>复制引用</button>
+    <a class="report-link" href="https://github.com/tvcn/video-site-kit/issues" rel="noopener" target="_blank">发现错误？反馈</a>
+    <span class="pager-empty">下一篇 →</span>
+  </nav>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🎓</span><span>学视频 · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">从第一条片到专业交付的完整视频课</p>
+      <p class="v5-small v5-muted" style="margin:0">小光陪你从「想看」走到「会拍、会做、会判断」。</p>
+    </div>
+    <div><h3>全站分站</h3><ul><li><a href="https://tvcn.org/">首页</a></li><li><a href="https://watch.tvcn.org/">看视频</a></li><li><a href="https://learn.tvcn.org/">学视频</a></li><li><a href="https://ai.tvcn.org/">AI 做视频</a></li><li><a href="https://his.tvcn.org/">影像史</a></li><li><a href="https://res.tvcn.org/">素材</a></li></ul></div>
+    <div><h3>学习与工具</h3><ul>
+      <li><a href="https://learn.tvcn.org/articles/">全部视频课</a></li>
+      <li><a href="https://learn.tvcn.org/paths/">学习路径</a></li>
+      <li><a href="https://learn.tvcn.org/section/tools/">工具与模板</a></li>
+      <li><a href="https://ai.tvcn.org/">AI 做视频工作库</a></li>
+    </ul></div>
+    <div><h3>关于与帮助</h3><ul>
+      <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
+      <li><a href="https://tvcn.org/search/">全站搜索</a></li>
+      <li><a href="https://tvcn.org/image-credits/">图片与版权说明</a></li>
+      <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>开源内容仓</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 课程（学视频 + AI 做视频）</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ 影像史知识</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 免费视频资源与数据</a>
+    <span class="v5-small v5-muted">不用打开网站，也能在 GitHub 阅读、引用与提 PR。</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>内容与目录 CC BY-SA 4.0（三个开源内容仓）· 网站代码 MIT · 直播与短剧仅导航至官方来源</span>
+    <span>更新 2026-12-17 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab is-active" href="https://learn.tvcn.org/" aria-current="page"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab" href="https://ai.tvcn.org/"><b aria-hidden="true">🤖</b><span>AI 做视频</span></a><button class="v5-tab" type="button" data-v5-more aria-controls="v5-more-sheet" aria-expanded="false"><b aria-hidden="true">⋯</b><span>更多</span></button></nav>
+<div id="v5-more-sheet" class="v5-more-sheet" hidden>
+  <div class="v5-more-panel" role="dialog" aria-modal="true" aria-label="更多入口">
+    <div class="v5-more-head"><strong>更多好去处</strong><button class="v5-more-close" type="button" aria-label="关闭">×</button></div>
+    <div class="v5-more-grid">
+      <a class="v5-more-item" href="https://his.tvcn.org/"><b aria-hidden="true">🏛️</b>影像史</a>
+      <a class="v5-more-item" href="https://res.tvcn.org/"><b aria-hidden="true">🧩</b>素材库</a>
+      <a class="v5-more-item" href="https://tvcn.org/search/"><b aria-hidden="true">🔍</b>全站搜索</a>
+      <a class="v5-more-item" href="https://tvcn.org/about/"><b aria-hidden="true">📖</b>关于本站</a>
+    </div>
+  </div>
+</div>
+<button class="back-to-top" type="button" data-back-to-top aria-label="回到顶部">↑</button>
+<script src="../../assets/static-ui.zh.js?v=f94e6500" defer></script>
+<script src="../../assets/v5.js" defer></script>
+</body>
+</html>

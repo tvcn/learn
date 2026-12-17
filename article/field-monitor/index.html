@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15142A" media="(prefers-color-scheme: dark)">
+<title>监视器：亮度、波形、LUT · TVCN</title>
+<meta name="description" content="现场监视器先看亮度、波形和 LUT；屏幕好看不代表素材对。">
+
+<meta name="author" content="TVCN 工具组">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="canonical" href="https://learn.tvcn.org/article/field-monitor/">
+<link rel="alternate" hreflang="zh-CN" href="https://learn.tvcn.org/article/field-monitor/">
+<link rel="alternate" hreflang="en" href="https://learn.tvcn.org/en/article/field-monitor/">
+<link rel="alternate" hreflang="x-default" href="https://learn.tvcn.org/article/field-monitor/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="监视器：亮度、波形、LUT · TVCN">
+<meta property="og:description" content="现场监视器先看亮度、波形和 LUT；屏幕好看不代表素材对。">
+<meta property="og:url" content="https://learn.tvcn.org/article/field-monitor/">
+<meta property="og:image" content="https://learn.tvcn.org/section/tools/">
+<meta property="og:image:alt" content="监视器：亮度、波形、LUT">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="监视器：亮度、波形、LUT · TVCN">
+<meta name="twitter:description" content="现场监视器先看亮度、波形和 LUT；屏幕好看不代表素材对。">
+<meta name="twitter:image" content="https://learn.tvcn.org/section/tools/">
+<meta name="twitter:image:alt" content="监视器：亮度、波形、LUT">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"监视器：亮度、波形、LUT","description":"现场监视器先看亮度、波形和 LUT；屏幕好看不代表素材对。","image":[{"@type":"ImageObject","url":"https://learn.tvcn.org/section/tools/","contentUrl":"https://learn.tvcn.org/section/tools/","width":1200,"height":630,"caption":"监视器：亮度、波形、LUT","creditText":"TVCN","creator":{"@type":"Organization","name":"TVCN"},"license":"https://creativecommons.org/licenses/by-sa/4.0/","acquireLicensePage":"https://tvcn.org/image-credits/"}],"inLanguage":"zh-CN","url":"https://learn.tvcn.org/article/field-monitor/","publisher":{"@type":"Organization","@id":"https://learn.tvcn.org/section/tools/#organization","name":"TVCN","url":"https://learn.tvcn.org/section/tools/","logo":{"@type":"ImageObject","url":"https://learn.tvcn.org/section/tools/"}},"headline":"监视器：亮度、波形、LUT","author":{"@type":"Organization","name":"TVCN 工具组","url":"https://learn.tvcn.org/section/tools/#desk-tools"},"mainEntityOfPage":"https://learn.tvcn.org/article/field-monitor/","datePublished":"2026-11-20","dateModified":"2026-11-20"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://learn.tvcn.org/section/tools/"},{"@type":"ListItem","position":2,"name":"工具","item":"https://learn.tvcn.org/section/tools/"},{"@type":"ListItem","position":3,"name":"监视器：亮度、波形、LUT","item":"https://learn.tvcn.org/article/field-monitor/"}]}]}</script>
+
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="stylesheet" href="../../assets/tokens.css?v=f94e6500">
+<link rel="stylesheet" href="../../assets/article.css?v=f94e6500">
+<link rel="stylesheet" href="../../assets/reading.css?v=f94e6500">
+<script>try{var t=localStorage.getItem('tvcn.theme')||'auto';var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/v5.css">
+</head>
+<body class="static-page v5-page v5-site-learn">
+<a class="skip-link" href="#main">跳到正文</a>
+<div class="reading-progress" aria-hidden="true"><span></span></div>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="https://learn.tvcn.org/section/tools/" aria-label="TVCN 学视频 首页">
+      <span class="v5-brand-badge" aria-hidden="true">🎓</span>
+      <span class="v5-brand-text">学视频<small>TVCN · 从第一条片到专业交付的完整视频课</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="全站导航"><a class="v5-nav-link" href="https://watch.tvcn.org/"><span aria-hidden="true">📺</span>看视频</a><a class="v5-nav-link" href="https://learn.tvcn.org/" aria-current="page"><span aria-hidden="true">🎓</span>学视频</a><a class="v5-nav-link" href="https://ai.tvcn.org/"><span aria-hidden="true">🤖</span>AI 做视频</a><a class="v5-nav-link" href="https://his.tvcn.org/"><span aria-hidden="true">🏛️</span>影像史</a><a class="v5-nav-link" href="https://res.tvcn.org/"><span aria-hidden="true">🧩</span>素材</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/search/" aria-label="搜索全站"><span aria-hidden="true">🔍</span><span class="v5-pill-label">搜索</span></a>
+      <a class="v5-pill-btn lang-btn" href="../../en/article/field-monitor/" hreflang="en" aria-label="English version">EN</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="切换明暗"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">明暗</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" class="static-main" tabindex="-1">
+<div class="wrap" data-content-v2="1">
+<div class="breadcrumbs"><a href="https://learn.tvcn.org/section/tools/">首页</a><span>/</span><a href="https://learn.tvcn.org/section/tools/">工具</a><span>/</span><span>监视器：亮度、波形、LUT</span></div>
+<div class="v5-lesson-bar" data-v5-lesson>
+  <a href="https://learn.tvcn.org/section/tools/">← 🧰 工具与模板</a>
+  <span class="v5-tag">入门友好</span>
+  <span class="v5-small v5-muted">来自旧站「工具」内容重组</span>
+  <span class="v5-lesson-tools"><a href="https://learn.tvcn.org/article/tool-card-ai-kit/">🧰 AI 工作流</a><a href="https://learn.tvcn.org/article/method-ai-consistency/">🧰 AI 角色与镜头一致性</a><a href="https://his.tvcn.org/article/tool-release-check/">🧰 发布前版权与授权自检表：12 项逐条过</a></span>
+</div>
+<header class="article-hero"><p class="eyebrow">工具 / 工具</p><h1>监视器：亮度、波形、LUT</h1><p class="article-deck">现场监视器先看亮度、波形和 LUT；屏幕好看不代表素材对。</p><div class="article-meta"><span>工具 · deep-guide · 入门</span><span>TVCN 工具组</span><span>最后核对 2026-11-20</span></div></header><nav class="article-toc" aria-label="本文目录" data-collapsed="false"><div class="toc-head"><span class="toc-label">本文目录</span><div class="toc-tools" role="group" aria-label="阅读设置"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="缩小字号">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="默认字号">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="放大字号">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">收起目录</button></div></div><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">为什么冲突时信波形</a></li><li><a href="#section-9">什么时候不加监视器</a></li><li><a href="#section-10">验收</a></li><li><a href="#section-11">可复用产出</a></li><li><a href="#section-12">边界</a></li><li><a href="#section-13">复测记录</a></li><li><a href="#section-14">经验说明</a></li></ol></nav>
+
+<article class="article-body"><p>如果最终交付只需相机自带屏幕，不要为了「专业感」加监视器。它会增加重量、线缆和供电故障点。本页把「屏幕看着对不对」换成三件可核对的事：标准亮度、波形、监看 LUT。</p>
+<!-- DIAGRAM_START -->
+<h2 id="section-1">图解</h2>
+<figure data-media-id="field-monitor-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/field-monitor.svg" alt="监视器：亮度、波形、LUT的结构示意图。" loading="lazy" decoding="async" width="1280" height="720">
+  <figcaption>看“户外调到 800 nits 能不能看清”和“灰卡波形与肤色是否一致”两处，判断这块屏幕能不能用来做曝光决定。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+
+<figure class="article-diagram" data-media-id="buy-monitor-hdr-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/buy-monitor-hdr.svg" width="1280" height="720" alt="监视器：亮度、波形、LUT与购买 HDR 监视器：把五种用途分开验收的对照示意图。" loading="lazy" decoding="async">
+  <figcaption>对照<a href="https://learn.tvcn.org/article/buy-monitor-hdr/">购买 HDR 监视器：把五种用途分开验收</a>：看“峰值亮度高不能代替用途、信号、元数据、校准和预算 五门任一缺失，只记录缺口与复测时间，不按单一大数字下单”，再回本页核“现场监视器先看亮度、波形和 LUT”；两处对不上就回到原始记录。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+<!-- DIAGRAM_END -->
+<!-- DEEP_DIVE_START -->
+
+<h2 id="section-2">先看结论</h2>
+<p>任务：把监视器调到能分清 5% 和 10% 黑，拍一张灰卡，用波形核对肤色，再决定这块屏幕能不能拿来做曝光。</p>
+<p>结论：现场监视器先看亮度、波形和 LUT——屏幕好看不代表素材对。亮度调不准，你在调的是监视器不是画面；没有波形，亮度和色彩都会骗你；监看 LUT 只看风格，曝光一律回到 log 波形。三者冲突时信波形，不信眼睛。</p>
+<h2 id="section-3">适用条件</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">输入/条件</th>
+<th scope="col">从哪里确认</th>
+<th scope="col">不适用或常见错误</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>户外能否看清与标准亮度</td>
+<td>现场调到 500–1000 nit，用内置灰阶看能否分清 5% 与 10% 黑</td>
+<td>阴天室内调舒服的亮度，到户外就作废；遮光罩仍要带</td>
+</tr>
+<tr>
+<td>波形与假色是否可用</td>
+<td>打开波形 / 斑马 / 假色，看中间调读数</td>
+<td>只靠眼睛判断曝光，监视器一亮一暗就会误判</td>
+</tr>
+<tr>
+<td>监看 LUT 与延迟、供电</td>
+<td>能否加载 LUT；HDMI/SDI 延迟、电池型号、能否热插拔</td>
+<td>现场断监看比断录更常见；LUT 不能当曝光依据</td>
+</tr>
+<tr>
+<td>来源边界</td>
+<td>文末经验说明</td>
+<td>本页不含具体型号价格、保修与固件兼容</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-4">怎么做</h2>
+<p>三步按顺序调，调完再拍：</p>
+<ol>
+<li>亮度：用内置灰阶或遮光罩，把监视器调到能分清 5% 和 10% 黑；不要用「看起来舒服」当标准。</li>
+<li>波形：打开波形看中间调；波形与监视器冲突时，信波形。</li>
+<li>LUT：现场 LUT 只看风格，不看曝光；曝光用 log 波形判断。</li>
+<li>验收：同一段素材在监视器和电脑上各看一遍，亮度和肤色不应差一档；差太多先校监视器。</li>
+</ol>
+<p>户外补一步：调到 800 nits、加载 LUT 后拍一张灰卡，看波形和肤色是否与监视器一致。</p>
+<h2 id="section-5">完整例子</h2>
+<p>条件：TVCN 编写的复合演练，不是客户案例或实测。户外 1 次、灰卡 1 张；把监视器调到能分清 5% 与 10% 黑，用波形核对肤色，三者冲突信波形。</p>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">步骤</th>
+<th scope="col">输入与动作</th>
+<th scope="col">可观察结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>户外把亮度调到 800 nits 并加 1 个遮光罩</td>
+<td>屏幕能看清，5% 与 10% 黑仍可分辨</td>
+</tr>
+<tr>
+<td>2</td>
+<td>加载 1 个监看 LUT，拍 1 张灰卡</td>
+<td>灰卡在波形上有对应读数，不是凭眼估</td>
+</tr>
+<tr>
+<td>3</td>
+<td>对比监视器肤色与波形判断 2 者</td>
+<td>2 者一致，没有只看屏幕就定曝光</td>
+</tr>
+<tr>
+<td>4</td>
+<td>同一段素材在电脑上看 1 遍</td>
+<td>亮度与肤色没差 1 档</td>
+</tr>
+<tr>
+<td>5</td>
+<td>波形与屏幕反复冲突时校 1 次亮度</td>
+<td>校准后冲突消失，不改素材</td>
+</tr>
+</tbody>
+</table></div>
+<p>失败对照：第 3 步若监视器看着合适、波形却显示肤色过 1 档，信波形；重校亮度后再看 1 遍，不要用眼睛覆盖波形去改素材曝光。</p>
+<p>最终决定：这块监视器用来做曝光判断；波形与屏幕冲突时先重新校准亮度，1 档以内才算一致，不改素材。</p>
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 1、1、5、10、1、800 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
+
+<h2 id="section-6">决策表</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">现场情况</th>
+<th scope="col">优先动作</th>
+<th scope="col">替代动作</th>
+<th scope="col">验证方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>户外屏幕看不清、细节被太阳吃掉</td>
+<td>调到 500–1000 nit 并加遮光罩</td>
+<td>移到阴影里看，或用相机屏幕辅助</td>
+<td>同一张灰卡在直射光下仍能分清 5%/10% 黑</td>
+</tr>
+<tr>
+<td>监视器画面漂亮但波形显示中间调偏高</td>
+<td>按波形降曝光，不信屏幕</td>
+<td>关掉 LUT 看 log 画面再判断</td>
+<td>波形回到目标区间，肤色在增益范围内</td>
+</tr>
+<tr>
+<td>加载 LUT 后误把风格当曝光</td>
+<td>曝光用 log 波形，LUT 只做风格预览</td>
+<td>拍前先记下无 LUT 的基准读数</td>
+<td>关掉 LUT 前后曝光值不变</td>
+</tr>
+<tr>
+<td>监看比录制更容易断、现场丢画面</td>
+<td>换供电和热插拔可靠的监视器，备好电池</td>
+<td>减掉多余线缆，用相机屏幕兜底</td>
+<td>连续开机一场不断监看，电池能热换</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-7">失败与修复</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">现象</th>
+<th scope="col">真正原因</th>
+<th scope="col">修复动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>室内调好的亮度到户外全看不清</td>
+<td>亮度没按最亮环境校准，只调了舒服值</td>
+<td>户外重调到能分清 5%/10% 黑，并加遮光罩</td>
+</tr>
+<tr>
+<td>屏幕看着曝光刚好，素材却过曝</td>
+<td>监视器亮度虚高，把画面"显示"亮了</td>
+<td>打开波形按读数曝光，冲突时信波形</td>
+</tr>
+<tr>
+<td>加了 LUT 后肤色好看但没法交付</td>
+<td>把监看 LUT 的风格当成了曝光决定</td>
+<td>曝光回 log 波形判断，LUT 只做风格预览</td>
+</tr>
+<tr>
+<td>拍到一半监看黑屏，录制还在继续</td>
+<td>供电或线缆是故障点，监看比录制更容易断</td>
+<td>换电池与线缆，确认热插拔，用相机屏幕兜底</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-8">为什么冲突时信波形</h2>
+<p>监视器是一块会骗你的屏幕：亮度调高，画面显得通透；调低，画面显得厚重。波形读的是信号本身，不随屏幕亮度变化。当屏幕和波形打架，错几乎总在屏幕校准或环境光，而不是素材。先把监视器调到能分清 5% 和 10% 黑，再用灰卡把波形和肤色对上，屏幕才从「好看」变成「可信」。这一步不做，后面所有基于眼睛的曝光决定都是在赌。</p>
+<h2 id="section-9">什么时候不加监视器</h2>
+<p>交付只要相机自带屏幕、又不做精细曝光判断时，加监视器只会多出重量、线缆和供电故障点。现场断监看比断录更常见——多一个设备就多一个要维护的环节。判断标准只有一个——这一场因为扛监视器、接线、换电池而错过的镜头，比它带来的波形和 LUT 更值钱吗？如果是，就用相机屏幕加斑马，把重量省下来。</p>
+<h2 id="section-10">验收</h2>
+<ul>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>户外调到 800 nits 屏幕能看清，5% 与 10% 黑可分辨</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>灰卡在波形上有对应读数，肤色与波形一致</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>加载 LUT 前后曝光值不变（LUT 只做风格）</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>同一段素材在监视器与电脑上亮度肤色不差一档</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>已判断这一场是否值得带监视器（重量与故障点）</span></label></li>
+</ul>
+<h2 id="section-11">可复用产出</h2>
+<p><a href="../../assets/templates/field-monitor-record.zh.md" download>下载监视器：亮度、波形、LUT工作记录模板（Markdown）</a></p>
+<p>模板含条件表、亮度/波形/LUT 校准记录、失败归因与验收栏；只记录可观察事实，不用风格标签代替判断。</p>
+<h2 id="section-12">边界</h2>
+<ul>
+<li>本页来自匿名复合的器材试用与现场回放，不是实验室测试，也不对应单一型号。</li>
+<li>不含具体型号的价格、保修、固件兼容与个体品控；这些看官方规格、租赁实测和退货条款。</li>
+<li>亮度、波形与 LUT 是三类独立判断，本页分别给出方法，不把其中一项的结论套用到另一项。</li>
+<li>环境光与交付标准会改变临界值；最终以目标项目上的回放和交付标准验收。</li>
+</ul>
+<h2 id="section-13">复测记录</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">项目</th>
+<th scope="col">记录</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>时间</td>
+<td>2026-12-16 登记；每 6 个月或条件变化时复测</td>
+</tr>
+<tr>
+<td>条件</td>
+<td>户外能否看清与标准亮度（确认方式：现场调到 500–1000 nit，用内置灰阶看能否分清 5% 与 10% 黑）</td>
+</tr>
+<tr>
+<td>设备与环境</td>
+<td>亮度：用内置灰阶或遮光罩</td>
+</tr>
+<tr>
+<td>观测结果</td>
+<td>户外调到 800 nits 屏幕能看清，5% 与 10% 黑可分辨</td>
+</tr>
+<tr>
+<td>失效条件</td>
+<td>条件变化或验收项对不上时失效</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="article-photo" data-media-id="photo-tools-vintage-little-wonder-radio-microphone-attach-it-to" data-image-nature="licensed-photo" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-vintage-little-wonder-radio-microphone-attach-it-to-400.webp 640w, /assets/media/derived/photo-tools-vintage-little-wonder-radio-microphone-attach-it-to-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-vintage-little-wonder-radio-microphone-attach-it-to-800.webp" alt="监视器：亮度、波形、LUT 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="1025" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：监视器：亮度、波形、LUT。 <span class="media-credit">摄影：Joe Haupt from USA · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span> <span class="fig-nature">授权照片，仅作场景说明，不是本页实测。</span><span class="media-credit">摄影：Joe Haupt from USA · CC BY SA 2.0 · Wikimedia Commons · <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC-BY-SA-2.0</a></span></figcaption>
+</figure><p class="media-disclosure"><strong>图片说明</strong>：本页可能包含用于场景说明的授权照片和原创解释图。照片不是本页实测证据，图解也不是测量结果；作者与许可见图注。</p></article>
+<aside class="article-credit"><div class="article-credit-head"><p class="eyebrow">作者与演练说明</p><span class="mono">2026-11-29</span></div><div class="article-credit-grid"><div><b>作者</b><p><a href="https://tvcn.org/about/#desk-tools">TVCN 工具组</a></p></div><div><b>性质</b><p>TVCN 编辑内容；经验说明只覆盖页内注明条件，不替代实测。</p></div><div><b>限制</b><p>方法与参数以页内来源块和原页为准。</p></div></div></aside>
+<aside class="article-sources" data-source-kind="experience">
+<div class="article-credit-head"><p class="eyebrow">经验说明 / Experience note</p><span class="mono">无外部引用</span></div>
+<p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
+<p>上游读 <a href="https://learn.tvcn.org/article/method-color-cast/">偏色诊断与相邻镜头匹配</a>，下游读 <a href="https://learn.tvcn.org/article/waveform/">波形图：看曝光，不靠感觉</a>，横向读 <a href="https://learn.tvcn.org/article/led-panel/">LED 面板灯：显色与亮度</a>。</p>
+<h2 id="section-14">经验说明</h2>
+<p>经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列亮度、灰卡与监看 LUT、户外一次；只讨论「监视器：亮度、波形、LUT」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中亮度、nits 数值均为判据示例，不是测量结果。</p><p class="source-list" data-expansion-source>本条补充参考来源：<a href="../test-protocols/">测试协议</a> · <a href="https://tvcn.org/about/">编辑标准</a></p></aside>
+<div class="related"><a href="https://learn.tvcn.org/article/field-recorder/">录音机：32-bit 浮点</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg><a href="https://learn.tvcn.org/article/first-shoot-day/">第一次开机，先把这 6 件事写下来</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg><a href="https://learn.tvcn.org/article/composition/">构图：先让观众知道看哪里</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></div>
+</div><nav class="article-pager" aria-label="上一篇下一篇">
+    <a href="../../article/davinci-node/">← 上一篇</a>
+    <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
+    <button type="button" class="copy-link" data-copy-cite>复制引用</button>
+    <a class="report-link" href="https://github.com/tvcn/video-site-kit/issues" rel="noopener" target="_blank">发现错误？反馈</a>
+    <a href="../../article/field-recorder/">下一篇 →</a>
+  </nav>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🎓</span><span>学视频 · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">从第一条片到专业交付的完整视频课</p>
+      <p class="v5-small v5-muted" style="margin:0">小光陪你从「想看」走到「会拍、会做、会判断」。</p>
+    </div>
+    <div><h3>全站分站</h3><ul><li><a href="https://tvcn.org/">首页</a></li><li><a href="https://watch.tvcn.org/">看视频</a></li><li><a href="https://learn.tvcn.org/">学视频</a></li><li><a href="https://ai.tvcn.org/">AI 做视频</a></li><li><a href="https://his.tvcn.org/">影像史</a></li><li><a href="https://res.tvcn.org/">素材</a></li></ul></div>
+    <div><h3>学习与工具</h3><ul>
+      <li><a href="https://learn.tvcn.org/articles/">全部视频课</a></li>
+      <li><a href="https://learn.tvcn.org/paths/">学习路径</a></li>
+      <li><a href="https://learn.tvcn.org/section/tools/">工具与模板</a></li>
+      <li><a href="https://ai.tvcn.org/">AI 做视频工作库</a></li>
+    </ul></div>
+    <div><h3>关于与帮助</h3><ul>
+      <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
+      <li><a href="https://tvcn.org/search/">全站搜索</a></li>
+      <li><a href="https://tvcn.org/image-credits/">图片与版权说明</a></li>
+      <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>开源内容仓</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 课程（学视频 + AI 做视频）</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ 影像史知识</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 免费视频资源与数据</a>
+    <span class="v5-small v5-muted">不用打开网站，也能在 GitHub 阅读、引用与提 PR。</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>内容与目录 CC BY-SA 4.0（三个开源内容仓）· 网站代码 MIT · 直播与短剧仅导航至官方来源</span>
+    <span>更新 2026-12-17 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab is-active" href="https://learn.tvcn.org/" aria-current="page"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab" href="https://ai.tvcn.org/"><b aria-hidden="true">🤖</b><span>AI 做视频</span></a><button class="v5-tab" type="button" data-v5-more aria-controls="v5-more-sheet" aria-expanded="false"><b aria-hidden="true">⋯</b><span>更多</span></button></nav>
+<div id="v5-more-sheet" class="v5-more-sheet" hidden>
+  <div class="v5-more-panel" role="dialog" aria-modal="true" aria-label="更多入口">
+    <div class="v5-more-head"><strong>更多好去处</strong><button class="v5-more-close" type="button" aria-label="关闭">×</button></div>
+    <div class="v5-more-grid">
+      <a class="v5-more-item" href="https://his.tvcn.org/"><b aria-hidden="true">🏛️</b>影像史</a>
+      <a class="v5-more-item" href="https://res.tvcn.org/"><b aria-hidden="true">🧩</b>素材库</a>
+      <a class="v5-more-item" href="https://tvcn.org/search/"><b aria-hidden="true">🔍</b>全站搜索</a>
+      <a class="v5-more-item" href="https://tvcn.org/about/"><b aria-hidden="true">📖</b>关于本站</a>
+    </div>
+  </div>
+</div>
+<button class="back-to-top" type="button" data-back-to-top aria-label="回到顶部">↑</button>
+<script src="../../assets/static-ui.zh.js?v=f94e6500" defer></script>
+<script src="../../assets/v5.js" defer></script>
+</body>
+</html>

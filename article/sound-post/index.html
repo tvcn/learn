@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15142A" media="(prefers-color-scheme: dark)">
+<title>声音后期：终混、母版与接收链路测量 · TVCN</title>
+<meta name="description" content="从锁定预混开始，核对路由与声道，按书面 brief 完成母版、响度和真峰值测量，再检查编码文件与接收播放链路。">
+
+<meta name="author" content="TVCN 后期组">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="canonical" href="https://learn.tvcn.org/article/sound-post/">
+<link rel="alternate" hreflang="zh-CN" href="https://learn.tvcn.org/article/sound-post/">
+<link rel="alternate" hreflang="en" href="https://learn.tvcn.org/en/article/sound-post/">
+<link rel="alternate" hreflang="x-default" href="https://learn.tvcn.org/article/sound-post/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="声音后期：终混、母版与接收链路测量 · TVCN">
+<meta property="og:description" content="从锁定预混开始，核对路由与声道，按书面 brief 完成母版、响度和真峰值测量，再检查编码文件与接收播放链路。">
+<meta property="og:url" content="https://learn.tvcn.org/article/sound-post/">
+<meta property="og:image" content="https://learn.tvcn.org/section/post/">
+<meta property="og:image:alt" content="声音后期：终混、母版与接收链路测量">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="声音后期：终混、母版与接收链路测量 · TVCN">
+<meta name="twitter:description" content="从锁定预混开始，核对路由与声道，按书面 brief 完成母版、响度和真峰值测量，再检查编码文件与接收播放链路。">
+<meta name="twitter:image" content="https://learn.tvcn.org/section/post/">
+<meta name="twitter:image:alt" content="声音后期：终混、母版与接收链路测量">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"声音后期：终混、母版与接收链路测量","description":"从锁定预混开始，核对路由与声道，按书面 brief 完成母版、响度和真峰值测量，再检查编码文件与接收播放链路。","image":[{"@type":"ImageObject","url":"https://learn.tvcn.org/section/post/","contentUrl":"https://learn.tvcn.org/section/post/","width":1200,"height":630,"caption":"声音后期：终混、母版与接收链路测量","creditText":"TVCN","creator":{"@type":"Organization","name":"TVCN"},"license":"https://creativecommons.org/licenses/by-sa/4.0/","acquireLicensePage":"https://tvcn.org/image-credits/"}],"inLanguage":"zh-CN","url":"https://learn.tvcn.org/article/sound-post/","publisher":{"@type":"Organization","@id":"https://learn.tvcn.org/section/post/#organization","name":"TVCN","url":"https://learn.tvcn.org/section/post/","logo":{"@type":"ImageObject","url":"https://learn.tvcn.org/section/post/"}},"headline":"声音后期：终混、母版与接收链路测量","author":{"@type":"Organization","name":"TVCN 后期组","url":"https://learn.tvcn.org/section/post/#desk-post"},"mainEntityOfPage":"https://learn.tvcn.org/article/sound-post/","datePublished":"2026-11-20","dateModified":"2026-11-20"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://learn.tvcn.org/section/post/"},{"@type":"ListItem","position":2,"name":"后期","item":"https://learn.tvcn.org/section/post/"},{"@type":"ListItem","position":3,"name":"声音后期：终混、母版与接收链路测量","item":"https://learn.tvcn.org/article/sound-post/"}]}]}</script>
+
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="stylesheet" href="../../assets/tokens.css?v=f94e6500">
+<link rel="stylesheet" href="../../assets/article.css?v=f94e6500">
+<link rel="stylesheet" href="../../assets/reading.css?v=f94e6500">
+<script>try{var t=localStorage.getItem('tvcn.theme')||'auto';var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/v5.css">
+</head>
+<body class="static-page v5-page v5-site-learn">
+<a class="skip-link" href="#main">跳到正文</a>
+<div class="reading-progress" aria-hidden="true"><span></span></div>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="https://learn.tvcn.org/section/post/" aria-label="TVCN 学视频 首页">
+      <span class="v5-brand-badge" aria-hidden="true">🎓</span>
+      <span class="v5-brand-text">学视频<small>TVCN · 从第一条片到专业交付的完整视频课</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="全站导航"><a class="v5-nav-link" href="https://watch.tvcn.org/"><span aria-hidden="true">📺</span>看视频</a><a class="v5-nav-link" href="https://learn.tvcn.org/" aria-current="page"><span aria-hidden="true">🎓</span>学视频</a><a class="v5-nav-link" href="https://ai.tvcn.org/"><span aria-hidden="true">🤖</span>AI 做视频</a><a class="v5-nav-link" href="https://his.tvcn.org/"><span aria-hidden="true">🏛️</span>影像史</a><a class="v5-nav-link" href="https://res.tvcn.org/"><span aria-hidden="true">🧩</span>素材</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/search/" aria-label="搜索全站"><span aria-hidden="true">🔍</span><span class="v5-pill-label">搜索</span></a>
+      <a class="v5-pill-btn lang-btn" href="../../en/article/sound-post/" hreflang="en" aria-label="English version">EN</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="切换明暗"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">明暗</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" class="static-main" tabindex="-1">
+<div class="wrap" data-content-v2="1">
+<div class="breadcrumbs"><a href="https://learn.tvcn.org/section/post/">首页</a><span>/</span><a href="https://learn.tvcn.org/section/post/">后期</a><span>/</span><span>声音后期：终混、母版与接收链路测量</span></div>
+<div class="v5-lesson-bar" data-v5-lesson>
+  <a href="https://learn.tvcn.org/section/post/">← ✂️ 剪辑与后期</a>
+  <span class="v5-tag">入门友好</span>
+  <span class="v5-small v5-muted">来自旧站「后期」内容重组</span>
+  <span class="v5-lesson-tools"><a href="https://learn.tvcn.org/article/davinci-node/">🧰 达芬奇节点：节点不是滤镜</a><a href="https://learn.tvcn.org/article/nle-compare/">🧰 剪辑软件怎么选：项目先定</a><a href="https://learn.tvcn.org/article/tool-proxy-workflow-check/">🧰 代理流程检查工具：5 项确认不掉素材</a><a href="https://learn.tvcn.org/article/tool-sound-deliver-check/">🧰 声音交付检查工具：3 条音轨与 3 个指标</a></span>
+</div>
+<header class="article-hero"><p class="eyebrow">后期 / 指南</p><h1>声音后期：终混、母版与接收链路测量</h1><p class="article-deck">从锁定预混开始，核对路由与声道，按书面 brief 完成母版、响度和真峰值测量，再检查编码文件与接收播放链路。</p><div class="article-meta"><span>后期 · post · 进阶</span><span>TVCN 后期组</span><span>最后核对 2026-11-20</span></div></header><nav class="article-toc" aria-label="本文目录" data-collapsed="false"><div class="toc-head"><span class="toc-label">本文目录</span><div class="toc-tools" role="group" aria-label="阅读设置"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="缩小字号">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="默认字号">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="放大字号">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">收起目录</button></div></div><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子：90 秒立体声母版的教学演算</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">验收清单</a></li><li><a href="#section-9">可复用产出</a></li><li><a href="#section-10">意图边界</a></li><li><a href="#section-11">边界</a></li><li><a href="#section-12">参考与延伸阅读</a></li></ol></nav>
+
+<article class="article-body"><!-- DEEP_DIVE_START -->
+<!-- DIAGRAM_START -->
+<h2 id="section-1">图解</h2>
+<figure class="article-diagram" data-media-id="sound-post-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/sound-post.svg" width="1280" height="720" alt="终混交付链路：锁定预混，核对路由和声道，制作母版，测量响度与真峰值，派生编码文件，再检查接收端解码播放。" loading="lazy" decoding="async">
+  <figcaption>先看预混是否锁定、路由与声道是否符合 brief，再看母版测量和编码文件；接收端无声或失真时沿文件、解码、设备和播放路径逐段排查。图中为 TVCN 原创流程图，不是实测界面。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+<!-- DIAGRAM_END -->
+<figure data-media-id="post-sound-post-deep-check" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/post-sound-post-check-zh.svg" width="1280" height="720" alt="声音后期：终混、母版与接收链路测量 开工前三步现场核对示意图" loading="lazy" decoding="async">
+  <figcaption>开工前对照这三步现场核对：建立交付卡；锁定输入。任一项对不上就先返工，不靠印象放行。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+
+<h2 id="section-2">先看结论</h2>
+<p>声音后期从已锁定的预混开始，不重新决定对白、环境、音乐的分层顺序。先确认交付 brief、路由、声道和参考播放路径，再做总线处理与母版；整片积分响度和真峰值必须按目标规范测量，不能凭片段峰值或手机试听判断。母版通过后，另测实际交付编码文件，并沿“文件—解码—设备—播放路径”检查接收结果。</p>
+<h2 id="section-3">适用条件</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">输入/条件</th>
+<th scope="col">从哪里确认</th>
+<th scope="col">不适用或常见错误</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>预混与参考画面已锁定</td>
+<td>预混文件名、版本、校验值或受控路径</td>
+<td>一边终混一边改剪辑和分层</td>
+</tr>
+<tr>
+<td>接收方有书面音频 brief</td>
+<td>交付规格、合同附件或负责人确认</td>
+<td>把网络常见目标当成当前项目标准</td>
+</tr>
+<tr>
+<td>采样率、位深与封装明确</td>
+<td>目标母版和分发文件的规格字段</td>
+<td>只写“WAV”或“高质量”，不写具体参数</td>
+</tr>
+<tr>
+<td>声道与布局明确</td>
+<td>brief 中的 2.0/5.1 等布局、顺序和标签</td>
+<td>只数声道数量，不核对映射与相位</td>
+</tr>
+<tr>
+<td>路由可逐段追踪</td>
+<td>轨道、总线、主输出与导出通道表</td>
+<td>总线增益重复相加，或某层被静音</td>
+</tr>
+<tr>
+<td>测量范围与方法明确</td>
+<td>规范规定的整片、响度类型、真峰值与容差</td>
+<td>测了最响几秒或只看采样峰值</td>
+</tr>
+<tr>
+<td>有可重复的参考监听</td>
+<td>监听设备、音量位置、接口和房间说明</td>
+<td>边修边换音量，失去比较基准</td>
+</tr>
+<tr>
+<td>能取得实际交付文件</td>
+<td>母版、编码文件及平台处理后的可下载版本</td>
+<td>只测工程播放，不测交付链路</td>
+</tr>
+</tbody>
+</table></div>
+<p>适合已有锁定预混的短片、访谈、广告和平台分发。前置条件是完成对白可懂度、环境连续与音乐平衡，并关闭会影响版本的自动化变化；若这些问题仍在返工，应回到声音篇与对白混音篇。</p>
+<h2 id="section-4">怎么做</h2>
+<ol>
+<li>建立交付卡。逐项记录接收方、用途、母版与分发格式、声道布局、响度目标、真峰值上限、容差、片长和确认日期；未知项标为待确认，不套用其他项目数字。</li>
+<li>锁定输入。保存预混、画面版本和分轨快照，记录工程采样率、起始时间码、总帧数和运行时长；终混只从这一版派生。</li>
+<li>核对路由与声道。从源轨逐段跟到主输出，检查静音、发送、总线自动化和通道映射；用左右识别、单声道折叠和相位表确认布局，不只看轨道数量。</li>
+<li>建立参考监听。记录接口、音箱/耳机、房间、播放位置和工程输出校准；先复听预混的最轻、最响和转场位置，确认终混不会改变叙事层级。</li>
+<li>做最小总线处理。用整片动态和频谱判断是否需要总线压缩、限制或均衡；每次处理保存绕过版，只改变一个变量，防止用压限器同时掩盖混音问题和峰值问题。</li>
+<li>导出母版并测量。按 brief 导出无损母版，使用符合目标规范的方法测整片积分响度与最大真峰值；若静态增益能达标，先算增益，再检查真峰值是否仍合规。</li>
+<li>派生并复测分发文件。从合格母版生成目标编码文件，重新检查实际文件的响度、真峰值、采样率、声道、片长和封装；平台处理版能取得时另测，不假定与母版相同。</li>
+<li>走接收链路。把实际文件交给接收端，检查下载完整性、解码、设备识别、播放路由和输出；分别确认文件本身、播放器、设备与链路，记录回执。</li>
+</ol>
+<p>先规格、后路由、再母版，是因为声道错误或重复增益会污染所有测量；先测母版、后测编码文件，是因为编码和平台处理可能改变峰值与可听结果。响度合格只完成一项验收，不等于对白清楚或接收端正常。</p>
+<h2 id="section-5">完整例子：90 秒立体声母版的教学演算</h2>
+<p>条件：虚构 90 秒成片，24 fps，48 kHz；接收方 brief 明确要求无损母版为 48 kHz/24-bit PCM、立体声 L/R，整片积分响度目标 −18 LUFS、允许偏差 ±0.5 LU，最大真峰值不超过 −2 dBTP；分发文件为 AAC 320 kb/s、48 kHz、2.0 声道。以上全部是教学假设的项目 brief，不是任何平台或广播标准。</p>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">步骤</th>
+<th scope="col">计算或操作</th>
+<th scope="col">结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>90 秒 × 24 fps = 2160 帧；将 brief 的母版、分发、响度、峰值和声道字段抄入交付卡</td>
+<td>形成可核对目标，而不是引用“常用值”</td>
+</tr>
+<tr>
+<td>2</td>
+<td>预混母版实测 −20.2 LUFS、最大真峰值 −4.0 dBTP；记录测量文件与范围</td>
+<td>这是虚构输入，用来演示计算，不是软件实测</td>
+</tr>
+<tr>
+<td>3</td>
+<td>静态增益差：−18 − (−20.2) = +2.2 dB；预测真峰值 −4.0 + 2.2 = −1.8 dBTP</td>
+<td>响度可到目标，但预测峰值超限 0.2 dB</td>
+</tr>
+<tr>
+<td>4</td>
+<td>不直接接受超限：先查局部峰值和总线处理；若能无损降低该峰值，再重测整片</td>
+<td>不把 0.2 dB 峰值问题扩大成整片硬压</td>
+</tr>
+<tr>
+<td>5</td>
+<td>假设修复后仍测 −20.0 LUFS、−2.0 dBTP；响度低于目标 2.0 dB，需重新平衡动态</td>
+<td>说明单次限制不能同时证明两项合格</td>
+</tr>
+<tr>
+<td>6</td>
+<td>调整后导出母版 V03，测得 −18.1 LUFS、−2.1 dBTP；逐项对照 brief</td>
+<td>−18.1 在 −18 ±0.5 内，−2.1 不超过 −2，通过教学目标</td>
+</tr>
+<tr>
+<td>7</td>
+<td>从 V03 生成 AAC 320 kb/s、48 kHz、2.0；复测得 −18.1 LUFS、−1.7 dBTP</td>
+<td>母版合格不能代替编码文件；分发峰值按实际 brief 处理</td>
+</tr>
+<tr>
+<td>8</td>
+<td>若 brief 同时规定编码文件不超过 −2 dBTP，则从母版降低 0.3 dB 后重新编码并复测</td>
+<td>得到 −18.4 LUFS、预测 −2.0 dBTP 的候选，必须实际复测后验收</td>
+</tr>
+</tbody>
+</table></div>
+<p>本例最终保留无损母版 V03，分发文件另行调整并实测，不用母版读数代替编码结果。若接收方把目标改为广播规范、5.1 布局或更严峰值，就必须改交付卡、路由与测量流程，不能沿用 −18 LUFS 和立体声假设。</p>
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 90、90、24、48、48、24 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
+
+<h2 id="section-6">决策表</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">现场情况</th>
+<th scope="col">优先动作</th>
+<th scope="col">替代动作</th>
+<th scope="col">验证方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>加增益后响度达标、真峰值超限</td>
+<td>回查局部峰值与动态，不盲目硬压</td>
+<td>按 brief 降低整体增益并确认响度仍合格</td>
+<td>同时重测整片响度与最大真峰值</td>
+</tr>
+<tr>
+<td>响度低但峰值已到上限</td>
+<td>调整过头动态或局部峰值</td>
+<td>与接收方确认更合适的目标版本</td>
+<td>比较处理前后对白、音乐和瞬态</td>
+</tr>
+<tr>
+<td>立体声单声道折叠后字变少</td>
+<td>查极性、延迟与相关元音抵消</td>
+<td>调整相位相关轨或重做路由</td>
+<td>相关表、单声道试听与逐句核对</td>
+</tr>
+<tr>
+<td>左耳与右耳内容疑似反转</td>
+<td>用识别信号和实际听音核对映射</td>
+<td>按 brief 重排导出通道</td>
+<td>声道识别、相位与左右内容记录</td>
+</tr>
+<tr>
+<td>母版正常、编码文件削顶</td>
+<td>从母版重新派生并检查编码设置</td>
+<td>给编码版留 brief 要求的余量</td>
+<td>测实际编码文件，不沿用母版报告</td>
+</tr>
+<tr>
+<td>平台处理后声音改变</td>
+<td>取得处理版并定位差异</td>
+<td>联系接收方或调整分发母版</td>
+<td>比较同一时间码的响度、峰值与可听结果</td>
+</tr>
+<tr>
+<td>接收端无声但文件正常</td>
+<td>查播放器、设备识别与输出路由</td>
+<td>用另一条已知正常链路对照</td>
+<td>文件解码、设备菜单、系统输出逐段确认</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-7">失败与修复</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">现象</th>
+<th scope="col">真正原因</th>
+<th scope="col">修复动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>整片越推越响，对白却更累</td>
+<td>用总增益和硬压限替代层级修复</td>
+<td>回到锁定预混，减少总线处理并重做平衡</td>
+</tr>
+<tr>
+<td>响度达标但真峰值超标</td>
+<td>只测响度，未同时检查重建峰值</td>
+<td>按 brief 修局部峰值或留余量，再测实际文件</td>
+</tr>
+<tr>
+<td>低音在单声道里消失</td>
+<td>左右相关信号反相或延时不一致</td>
+<td>查极性、延时和路由，做单声道折叠复听</td>
+</tr>
+<tr>
+<td>某声道没有对白</td>
+<td>源轨、发送或导出映射遗漏</td>
+<td>从源轨追到输出，用识别信号核对每个通道</td>
+</tr>
+<tr>
+<td>工程正常，下载文件声音不对</td>
+<td>导出预设、编码或下载版本错误</td>
+<td>核对文件哈希/版本、媒体信息与实际下载文件</td>
+</tr>
+<tr>
+<td>平台版比母版刺耳</td>
+<td>编码或平台处理改变峰值与频谱</td>
+<td>取得实际处理版，按同一时间码比较并重做分发版</td>
+</tr>
+<tr>
+<td>接收端没声音但耳机里正常</td>
+<td>设备未识别文件或播放路由指向别处</td>
+<td>检查解码、设备菜单、系统输出与外接设备链路</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-8">验收清单</h2>
+<ul>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>书面交付 brief 已记录用途、格式、采样率、位深、声道、响度、真峰值、容差和确认日期。</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>预混、画面、工程和参考监听已锁定，终混每轮只改一个变量并保留绕过版。</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>路由从源轨到主输出可追溯，声道映射、左右识别、单声道折叠与相位检查通过。</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>无损母版的实际文件参数与 brief 一致，没有把工程播放参数当成文件参数。</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>母版整片积分响度和最大真峰值均按目标方法测量，结果在容差内。</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>分发编码文件从合格母版派生，并重新核对响度、真峰值、采样率、声道、片长和封装。</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>能取得的平台处理版已复测；接收端文件、解码、设备与播放路由均有记录。</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>交付清单、测量报告、未解决限制和接收回执归档，试听参数未写成通用标准。</span></label></li>
+</ul>
+<h2 id="section-9">可复用产出</h2>
+<p>下载终混母版与接收链路记录模板。把书面 brief、路由核对、母版测量、编码复测和接收故障分段放在同一份记录，每个导出版本新增一行，不覆盖旧结果。</p>
+<p><a href="../../assets/templates/sound-post-record.zh.md" download>下载终混母版与接收链路记录模板（Markdown）</a></p>
+<blockquote>
+<p>意图分工：本页从锁定预混负责终混、声道、母版与接收链路测量；同集群先读 <a href="https://learn.tvcn.org/article/loudness/">响度：平台目标与真峰值</a> 建立总判断，再回到本页。剪辑到预混的对白/环境/音乐分层由 sound 负责，本页不重复。</p>
+</blockquote>
+<!-- INTENT_SCOPE -->
+<section><h2 id="section-10">意图边界</h2><p>本页只解决「声音后期：终混、母版与接收链路测量」；不重新设计对白/环境/音乐分层，不替代声音采集、创意声音设计或对白预混。</p></section>
+
+<h2 id="section-11">边界</h2>
+<ul>
+<li>本文从锁定预混负责终混、母版与交付测量，不重复声音篇的对白/环境/音乐分层，也不替代对白混音、环境声采集和创意声音设计。</li>
+<li>−18 LUFS、±0.5 LU、−2 dBTP、48 kHz/24-bit、AAC 320 kb/s 和立体声全部是虚构 brief 的教学假设，不是通用标准；当前项目必须使用接收方书面数字。</li>
+<li>响度和真峰值合格不证明台词可懂度、声道空间感、所有设备播放或法律/平台认证通过；这些需各自验收。</li>
+<li>本例只做文档与数值演算，没有客户文件、软件、编码器、平台处理或播放设备实测；最终以实际交付文件与接收链路回执为准。</li>
+</ul>
+<figure class="article-photo" data-media-id="photo-post-video-shooter-at-work" data-image-nature="licensed-photo" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-video-shooter-at-work-400.webp 640w, /assets/media/derived/photo-post-video-shooter-at-work-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-video-shooter-at-work-800.webp" alt="声音后期：终混、母版与接收链路测量 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：声音后期：终混、母版与接收链路测量。 <span class="media-credit">摄影：KelvinJM · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span> <span class="fig-nature">授权照片，仅作场景说明，不是本页实测。</span><span class="media-credit">摄影：KelvinJM · CC BY SA 4.0 · Wikimedia Commons · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-post-photo-two-female-technicians-at-editing-tables-w" data-image-nature="licensed-photo" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-photo-two-female-technicians-at-editing-tables-w-400.webp 640w, /assets/media/derived/photo-post-photo-two-female-technicians-at-editing-tables-w-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-photo-two-female-technicians-at-editing-tables-w-800.webp" alt="声音后期：终混、母版与接收链路测量 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="943" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：声音后期：终混、母版与接收链路测量。 <span class="media-credit">摄影：Unknown authorUnknown author · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span> <span class="fig-nature">授权照片，仅作场景说明，不是本页实测。</span><span class="media-credit">摄影：Unknown authorUnknown author · CC BY SA 4.0 · Wikimedia Commons · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure><p class="media-disclosure"><strong>图片说明</strong>：本页可能包含用于场景说明的授权照片和原创解释图。照片不是本页实测证据，图解也不是测量结果；作者与许可见图注。</p></article>
+<aside class="article-credit"><div class="article-credit-head"><p class="eyebrow">作者与演练说明</p><span class="mono">2026-11-28</span></div><div class="article-credit-grid"><div><b>作者</b><p><a href="https://tvcn.org/about/#desk-post">TVCN 后期组</a></p></div><div><b>性质</b><p>TVCN 编辑内容；经验说明只覆盖页内注明条件，不替代实测。</p></div><div><b>限制</b><p>方法与参数以页内来源块和原页为准。</p></div></div></aside>
+<aside class="article-sources" data-source-kind="sourced">
+<div class="article-credit-head"><p class="eyebrow">来源 / Sources</p><span class="mono">公开来源与现场复核</span></div>
+<p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
+<p>上游读 <a href="https://learn.tvcn.org/article/storyboard/">分镜表：把一句话拆成 8 个能拍的镜头</a>，下游读 <a href="https://learn.tvcn.org/article/deep-sound-rig/">声音吊杆：双系统、无线、杆操</a>，横向读 <a href="https://learn.tvcn.org/article/sound/">声音：先对白，再音乐</a>。</p>
+<h2 id="section-12">参考与延伸阅读</h2>
+<ul>
+<li>[S27] <a href="https://www.itu.int/rec/R-REC-BS.1770/en">ITU-R BS.1770：响度与真峰值测量</a> — 项目登记日期 2026-11-27。用于核对积分响度、节目响度与真峰值的测量术语；不用于给本例或接收方指定目标数字，也不证明任何文件已经通过测试。 · <a href="https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en">存档快照</a></li>
+<li>[S35] <a href="https://www.avid.com/resource-center">Avid：资源中心</a> — 项目登记日期 2026-11-26。用于核对时间线路由、自动化、混音与导出的操作入口；不用于确认特定版本的声道行为、编码器结果、响度合规或接收设备表现。 · <a href="https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center">存档快照</a></li>
+</ul><p class="source-list" data-expansion-source>本条补充参考来源：<a href="https://learn.tvcn.org/article/test-protocols/">测试协议</a> · <a href="https://tvcn.org/about/">编辑标准</a></p></aside>
+<div class="related"><a href="https://learn.tvcn.org/article/sound/">声音：先对白，再音乐</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg><a href="https://learn.tvcn.org/article/loudness/">响度：平台目标与真峰值</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg><a href="https://learn.tvcn.org/article/mastering/">母版：交付前定一个唯一版本</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></div>
+</div><nav class="article-pager" aria-label="上一篇下一篇">
+    <a href="../../article/sound/">← 上一篇</a>
+    <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
+    <button type="button" class="copy-link" data-copy-cite>复制引用</button>
+    <a class="report-link" href="https://github.com/tvcn/video-site-kit/issues" rel="noopener" target="_blank">发现错误？反馈</a>
+    <a href="../../article/sound-post-workflow/">下一篇 →</a>
+  </nav>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🎓</span><span>学视频 · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">从第一条片到专业交付的完整视频课</p>
+      <p class="v5-small v5-muted" style="margin:0">小光陪你从「想看」走到「会拍、会做、会判断」。</p>
+    </div>
+    <div><h3>全站分站</h3><ul><li><a href="https://tvcn.org/">首页</a></li><li><a href="https://watch.tvcn.org/">看视频</a></li><li><a href="https://learn.tvcn.org/">学视频</a></li><li><a href="https://ai.tvcn.org/">AI 做视频</a></li><li><a href="https://his.tvcn.org/">影像史</a></li><li><a href="https://res.tvcn.org/">素材</a></li></ul></div>
+    <div><h3>学习与工具</h3><ul>
+      <li><a href="https://learn.tvcn.org/articles/">全部视频课</a></li>
+      <li><a href="https://learn.tvcn.org/paths/">学习路径</a></li>
+      <li><a href="https://learn.tvcn.org/section/tools/">工具与模板</a></li>
+      <li><a href="https://ai.tvcn.org/">AI 做视频工作库</a></li>
+    </ul></div>
+    <div><h3>关于与帮助</h3><ul>
+      <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
+      <li><a href="https://tvcn.org/search/">全站搜索</a></li>
+      <li><a href="https://tvcn.org/image-credits/">图片与版权说明</a></li>
+      <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>开源内容仓</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 课程（学视频 + AI 做视频）</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ 影像史知识</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 免费视频资源与数据</a>
+    <span class="v5-small v5-muted">不用打开网站，也能在 GitHub 阅读、引用与提 PR。</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>内容与目录 CC BY-SA 4.0（三个开源内容仓）· 网站代码 MIT · 直播与短剧仅导航至官方来源</span>
+    <span>更新 2026-12-17 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab is-active" href="https://learn.tvcn.org/" aria-current="page"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab" href="https://ai.tvcn.org/"><b aria-hidden="true">🤖</b><span>AI 做视频</span></a><button class="v5-tab" type="button" data-v5-more aria-controls="v5-more-sheet" aria-expanded="false"><b aria-hidden="true">⋯</b><span>更多</span></button></nav>
+<div id="v5-more-sheet" class="v5-more-sheet" hidden>
+  <div class="v5-more-panel" role="dialog" aria-modal="true" aria-label="更多入口">
+    <div class="v5-more-head"><strong>更多好去处</strong><button class="v5-more-close" type="button" aria-label="关闭">×</button></div>
+    <div class="v5-more-grid">
+      <a class="v5-more-item" href="https://his.tvcn.org/"><b aria-hidden="true">🏛️</b>影像史</a>
+      <a class="v5-more-item" href="https://res.tvcn.org/"><b aria-hidden="true">🧩</b>素材库</a>
+      <a class="v5-more-item" href="https://tvcn.org/search/"><b aria-hidden="true">🔍</b>全站搜索</a>
+      <a class="v5-more-item" href="https://tvcn.org/about/"><b aria-hidden="true">📖</b>关于本站</a>
+    </div>
+  </div>
+</div>
+<button class="back-to-top" type="button" data-back-to-top aria-label="回到顶部">↑</button>
+<script src="../../assets/static-ui.zh.js?v=f94e6500" defer></script>
+<script src="../../assets/v5.js" defer></script>
+</body>
+</html>

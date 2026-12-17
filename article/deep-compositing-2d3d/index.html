@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15142A" media="(prefers-color-scheme: dark)">
+<title>2D/3D 合成：深度、边缘与运动 · TVCN</title>
+<meta name="description" content="合成不是把两层叠在一起，而是让深度、边缘和运动方向同时说同一种空间。">
+
+<meta name="author" content="TVCN 动画组">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="canonical" href="https://learn.tvcn.org/article/deep-compositing-2d3d/">
+<link rel="alternate" hreflang="zh-CN" href="https://learn.tvcn.org/article/deep-compositing-2d3d/">
+<link rel="alternate" hreflang="en" href="https://learn.tvcn.org/en/article/deep-compositing-2d3d/">
+<link rel="alternate" hreflang="x-default" href="https://learn.tvcn.org/article/deep-compositing-2d3d/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="2D/3D 合成：深度、边缘与运动 · TVCN">
+<meta property="og:description" content="合成不是把两层叠在一起，而是让深度、边缘和运动方向同时说同一种空间。">
+<meta property="og:url" content="https://learn.tvcn.org/article/deep-compositing-2d3d/">
+<meta property="og:image" content="https://learn.tvcn.org/section/animation/">
+<meta property="og:image:alt" content="2D/3D 合成：深度、边缘与运动">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="2D/3D 合成：深度、边缘与运动 · TVCN">
+<meta name="twitter:description" content="合成不是把两层叠在一起，而是让深度、边缘和运动方向同时说同一种空间。">
+<meta name="twitter:image" content="https://learn.tvcn.org/section/animation/">
+<meta name="twitter:image:alt" content="2D/3D 合成：深度、边缘与运动">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"2D/3D 合成：深度、边缘与运动","description":"合成不是把两层叠在一起，而是让深度、边缘和运动方向同时说同一种空间。","image":[{"@type":"ImageObject","url":"https://learn.tvcn.org/section/animation/","contentUrl":"https://learn.tvcn.org/section/animation/","width":1200,"height":630,"caption":"2D/3D 合成：深度、边缘与运动","creditText":"TVCN","creator":{"@type":"Organization","name":"TVCN"},"license":"https://creativecommons.org/licenses/by-sa/4.0/","acquireLicensePage":"https://tvcn.org/image-credits/"}],"inLanguage":"zh-CN","url":"https://learn.tvcn.org/article/deep-compositing-2d3d/","publisher":{"@type":"Organization","@id":"https://learn.tvcn.org/section/animation/#organization","name":"TVCN","url":"https://learn.tvcn.org/section/animation/","logo":{"@type":"ImageObject","url":"https://learn.tvcn.org/section/animation/"}},"headline":"2D/3D 合成：深度、边缘与运动","author":{"@type":"Organization","name":"TVCN 动画组","url":"https://learn.tvcn.org/section/animation/#desk-animation"},"mainEntityOfPage":"https://learn.tvcn.org/article/deep-compositing-2d3d/","datePublished":"2026-11-20","dateModified":"2026-11-28"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://learn.tvcn.org/section/animation/"},{"@type":"ListItem","position":2,"name":"动画","item":"https://learn.tvcn.org/section/animation/"},{"@type":"ListItem","position":3,"name":"2D/3D 合成：深度、边缘与运动","item":"https://learn.tvcn.org/article/deep-compositing-2d3d/"}]}]}</script>
+
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="stylesheet" href="../../assets/tokens.css?v=f94e6500">
+<link rel="stylesheet" href="../../assets/article.css?v=f94e6500">
+<link rel="stylesheet" href="../../assets/reading.css?v=f94e6500">
+<script>try{var t=localStorage.getItem('tvcn.theme')||'auto';var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/v5.css">
+</head>
+<body class="static-page v5-page v5-site-learn">
+<a class="skip-link" href="#main">跳到正文</a>
+<div class="reading-progress" aria-hidden="true"><span></span></div>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="https://learn.tvcn.org/section/animation/" aria-label="TVCN 学视频 首页">
+      <span class="v5-brand-badge" aria-hidden="true">🎓</span>
+      <span class="v5-brand-text">学视频<small>TVCN · 从第一条片到专业交付的完整视频课</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="全站导航"><a class="v5-nav-link" href="https://watch.tvcn.org/"><span aria-hidden="true">📺</span>看视频</a><a class="v5-nav-link" href="https://learn.tvcn.org/" aria-current="page"><span aria-hidden="true">🎓</span>学视频</a><a class="v5-nav-link" href="https://ai.tvcn.org/"><span aria-hidden="true">🤖</span>AI 做视频</a><a class="v5-nav-link" href="https://his.tvcn.org/"><span aria-hidden="true">🏛️</span>影像史</a><a class="v5-nav-link" href="https://res.tvcn.org/"><span aria-hidden="true">🧩</span>素材</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/search/" aria-label="搜索全站"><span aria-hidden="true">🔍</span><span class="v5-pill-label">搜索</span></a>
+      <a class="v5-pill-btn lang-btn" href="../../en/article/deep-compositing-2d3d/" hreflang="en" aria-label="English version">EN</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="切换明暗"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">明暗</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" class="static-main" tabindex="-1">
+<div class="wrap" data-content-v2="1">
+<div class="breadcrumbs"><a href="https://learn.tvcn.org/section/animation/">首页</a><span>/</span><a href="https://learn.tvcn.org/section/animation/">动画</a><span>/</span><span>2D/3D 合成：深度、边缘与运动</span></div>
+<div class="v5-lesson-bar" data-v5-lesson>
+  <a href="https://learn.tvcn.org/section/animation/">← 🧸 动画</a>
+  <span class="v5-tag">专业进阶</span>
+  <span class="v5-small v5-muted">来自旧站「动画」内容重组</span>
+  <span class="v5-lesson-tools"><a href="https://learn.tvcn.org/article/animation-software/">🧰 动画软件：2D、3D、定格</a><a href="https://learn.tvcn.org/article/template-animatic-sheet/">🧰 动画样片表：6 镜节奏检查模板</a><a href="https://learn.tvcn.org/article/template-mg-storyboard/">🧰 MG 动态分镜表：3 场景 4 图层模板</a><a href="https://learn.tvcn.org/article/template-rig-checklist/">🧰 绑定交付检查表：3 条骨骼链测试模板</a></span>
+</div>
+<header class="article-hero"><p class="eyebrow">动画 / 指南</p><h1>2D/3D 合成：深度、边缘与运动</h1><p class="article-deck">合成不是把两层叠在一起，而是让深度、边缘和运动方向同时说同一种空间。</p><div class="article-meta"><span>动画 · deep-guide · 进阶</span><span><a href="https://tvcn.org/about/#desk-animation">TVCN 动画组</a></span><span>最后核对 2026-11-28</span></div></header><nav class="article-toc" aria-label="本文目录" data-collapsed="false"><div class="toc-head"><span class="toc-label">本文目录</span><div class="toc-tools" role="group" aria-label="阅读设置"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="缩小字号">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="默认字号">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="放大字号">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">收起目录</button></div></div><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">验收清单</a></li><li><a href="#section-9">可复用产出</a></li><li><a href="#section-10">边界</a></li><li><a href="#section-11">参考与延伸阅读</a></li></ol></nav>
+
+<article class="article-body"><p>合成不是把两层叠在一起，而是让深度、边缘和运动方向同时说同一种空间。 本页把「二维合成：背景、前景、光」「渲染：采样与噪点」「图形转场：形状接形状」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
+<!-- DEEP_DIVE_START -->
+<!-- DIAGRAM_START -->
+<h2 id="section-1">图解</h2>
+<figure class="article-diagram" data-media-id="deep-compositing-2d3d-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/deep-compositing-2d3d.svg" width="1280" height="720" alt="2D/3D 合成：深度、边缘与运动 决策图：从条件经三道门槛到同条件对照与验收。" loading="lazy" decoding="async">
+  <figcaption>从左侧「二维合成：背景、前景、光」向右看：先用「背景、角色、前景、光效四层分开，文件结构清楚」定输入，再用「影子在独立层，没有画死在角色身上」做动作，最后用「改角色动作时只动角色层，背景和光效不用重画」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+
+<figure class="article-diagram" data-media-id="deep-motion-graphics-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/deep-motion-graphics.svg" width="1280" height="720" alt="2D/3D 合成：深度、边缘与运动与动效系统：从一条线到一套语法的对照示意图。" loading="lazy" decoding="async">
+  <figcaption>对照<a href="https://learn.tvcn.org/article/deep-motion-graphics/">动效系统：从一条线到一套语法</a>：看“动效语法的四层 结构图：看各步之间的顺序与判断点 层级：谁先出现 路径：从哪到哪 时间：多久、何时停 停顿：让观众读完”，再回本页核“合成不是把两层叠在一起，而是让深度、边缘和运动方向同时说同一种空间”；两处对不上就回到原始记录。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+<!-- DIAGRAM_END -->
+
+<h2 id="section-2">先看结论</h2>
+<p>任务：在一次工作会话里把分层合成、采样定位与形状转场接成闭环，交出一张写有四层清单、采样结论和转场边界的记录。</p>
+<p>结论：背景、角色、前景、光效四层分开；影子单独成层，角色动 1 次背景不用重画；用 50% 低采样图定位噪点，去掉白闪后转场两边形状仍能对齐。每一条都要能指到具体文件或帧。</p>
+<h2 id="section-3">适用条件</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">输入/条件</th>
+<th scope="col">从哪里确认</th>
+<th scope="col">不适用或常见错误</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>「二维合成：背景、前景、光」的输入</td>
+<td>对应单页、素材清单与现场记录</td>
+<td>别把所有东西画在一层；改一笔就要重画全图</td>
+</tr>
+<tr>
+<td>「渲染：采样与噪点」的中间结果</td>
+<td>对应单页、样片或工程文件</td>
+<td>别用总采样硬压噪点；找不到来源，时间全烧在渲染上</td>
+</tr>
+<tr>
+<td>「图形转场：形状接形状」的交接判据</td>
+<td>对应单页与第三次复核</td>
+<td>别用白闪和推拉当万能转场；形状接不上，观众就断片</td>
+</tr>
+<tr>
+<td>记录与回放</td>
+<td>同一份记录表、同一组条件</td>
+<td>只记结论不记条件，下一个人无法复做</td>
+</tr>
+<tr>
+<td>时间与设备</td>
+<td>通告单、设备清单或工程版本</td>
+<td>同时改两处，结果无法归因</td>
+</tr>
+</tbody>
+</table></div>
+<p>本页适合已经掌握三个单页、需要在限定时间内把它们接成可交付结果的创作者。它不替代系统训练，也不把某一种工具流程当成唯一答案。</p>
+<h2 id="section-4">怎么做</h2>
+<ol>
+<li>拆背景、角色、前景、光效 4 层，逐层隐藏 1 次，说出少了什么。</li>
+<li>影子单独成层，角色平移 1 个身位取 2 帧，检查原位置残影。</li>
+<li>渲 1 张 50% 低采样图，分别看灯光与材质落点。</li>
+<li>只调材质采样 1 次，总采样保持不变，对比 2 张图。</li>
+<li>前后镜头各取 1 个可对齐形状，去掉白闪检查 1 条边。</li>
+<li>附层名、采样参数与失败版截图，请接手人按文件重排 1 遍。</li>
+</ol>
+<h2 id="section-5">完整例子</h2>
+<p>条件：TVCN 编写的演练，不是客户案例或实测。四层各隐藏 1 次，低采样固定 50%，转场去掉白闪后检查 1 条边。</p>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">步骤</th>
+<th scope="col">输入与动作</th>
+<th scope="col">可观察结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>拆背景、角色、前景、光效 4 层，逐层隐藏 1 次</td>
+<td>4 层各说出少了什么，整张画面没有消失</td>
+</tr>
+<tr>
+<td>2</td>
+<td>影子单独成层，角色平移 1 个身位取 2 帧</td>
+<td>原位置 0 处残留影子，光效层 0 次重画</td>
+</tr>
+<tr>
+<td>3</td>
+<td>渲 1 张 50% 低采样图，分开看灯光与材质落点</td>
+<td>能指出噪点落在 1 项，不是一片均匀颗粒</td>
+</tr>
+<tr>
+<td>4</td>
+<td>只调材质采样 1 次，总采样不变，对比 2 张图</td>
+<td>噪点变化可归因到材质，不再靠翻倍总采样</td>
+</tr>
+<tr>
+<td>5</td>
+<td>前后镜头各取 1 个形状，去掉白闪检查 1 条边</td>
+<td>哪条边接哪条边可说出，转场不靠闪光掩盖</td>
+</tr>
+<tr>
+<td>6</td>
+<td>附层名、采样参数和失败版截图，请人按文件重排 1 遍</td>
+<td>对方不看说明能指出哪层先动、哪层最后停</td>
+</tr>
+</tbody>
+</table></div>
+<p>失败对照：第 2 步若只剩 3 层、影子画死在角色层，角色平移后原位置留残影，先把影子拆到独立层再平移 1 个身位重测。不要用白闪遮住形状接不上的转场，去掉闪光后 1 条边对不上就说明转场没做完。</p>
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 1、50、1、1、4、1 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
+
+<h2 id="section-6">决策表</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">现场情况</th>
+<th scope="col">优先动作</th>
+<th scope="col">替代动作</th>
+<th scope="col">验证方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>背景、角色、前景和光效画在一层</td>
+<td>先拆成四层并检查文件结构</td>
+<td>只隐藏光效层，确认角色仍可读</td>
+<td>隐藏任一层都能说出少了什么，而不是整张画面消失</td>
+</tr>
+<tr>
+<td>影子画死在角色身上，换动作就留残影</td>
+<td>把影子单独成层，用角色的位移驱动</td>
+<td>只移动角色层，看影子是否跟着变</td>
+<td>角色移位后原位置没有残留影子</td>
+</tr>
+<tr>
+<td>噪点靠总采样硬压，仍不知来自哪</td>
+<td>做 50% 低采样图分开看灯光和材质</td>
+<td>只调材质采样一遍作对照</td>
+<td>低采样图上能指出噪点落在灯还是材质</td>
+</tr>
+<tr>
+<td>用白闪遮住形状接不上的转场</td>
+<td>让前后镜头各取一个可对齐的形状</td>
+<td>退回硬切，检查形状边界是否能接上</td>
+<td>去掉白闪后仍能说出哪条边接哪条边</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-7">失败与修复</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">现象</th>
+<th scope="col">真正原因</th>
+<th scope="col">修复动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>改一次角色动作，背景和光效都要重画</td>
+<td>层次合并，光效和影子没有独立层</td>
+<td>拆出光效、影子层后重做该动作</td>
+</tr>
+<tr>
+<td>角色移动后在原位置留下影子</td>
+<td>影子烘焙在角色层里</td>
+<td>把影子移到独立层，重测位移</td>
+</tr>
+<tr>
+<td>总采样翻倍，噪点仍集中在暗部</td>
+<td>没分开灯光与材质采样</td>
+<td>用 50% 低采样图定位来源，只调对应项</td>
+</tr>
+<tr>
+<td>白闪一去掉，转场两边形状对不上</td>
+<td>转场靠闪光掩盖形状断裂</td>
+<td>选一对可对齐的边界重做转场，再验一次</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-8">验收清单</h2>
+<ul>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>背景、角色、前景、光效 4 层分开，隐藏任 1 层能说出少了什么</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>影子在独立层，角色平移 1 个身位后原位置 0 处残影</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>50% 低采样图能指出噪点落在 1 项</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>只调材质采样 1 次，总采样不变，2 张图差异可归因</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>去掉白闪后转场两边 1 条边仍能对齐</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>层名、采样参数与失败版截图齐全，接手人按文件重排 1 遍；失败原因可追溯。</span></label></li>
+</ul>
+<h2 id="section-9">可复用产出</h2>
+<p><a href="../../assets/templates/deep-compositing-2d3d-record.zh.md" download>下载 2D/3D 合成记录模板（Markdown）</a> 模板包含本页专属字段：4 层清单与逐层隐藏结果、影子独立层与 1 个身位平移测试、50% 低采样落点、材质采样 1 次调整、转场 1 条对齐边、失败版截图。每份只记录可观察事实，不用「自然」「不对」这类无法复核的结论。</p>
+<h2 id="section-10">边界</h2>
+<ul>
+<li>本页为 TVCN 编写的复合演练，不含具名客户、实测样本或成功率；所有结果都是判据，不是测量数据。</li>
+<li>来源只支撑术语与通用规则，不验证本页的条件组合、时间数值与验收门槛。</li>
+<li>设备版本、地区规则和团队习惯会改变动作选择；最终以目标项目上的回放和交付标准验收。</li>
+</ul>
+<figure class="article-photo" data-media-id="photo-animation-production-costs-and-revenues-of-walt-disney-studios" data-image-nature="licensed-photo" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-production-costs-and-revenues-of-walt-disney-studios-400.webp 640w, /assets/media/derived/photo-animation-production-costs-and-revenues-of-walt-disney-studios-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-production-costs-and-revenues-of-walt-disney-studios-800.webp" alt="2D/3D 合成：深度、边缘与运动 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="1034" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：2D/3D 合成：深度、边缘与运动。 <span class="media-credit">摄影：Myzers00 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span> <span class="fig-nature">授权照片，仅作场景说明，不是本页实测。</span><span class="media-credit">摄影：Myzers00 · CC BY SA 4.0 · Wikimedia Commons · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-animation-stop-motion-val-ncia-38" data-image-nature="licensed-photo" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-38-400.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-38-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-38-800.webp" alt="2D/3D 合成：深度、边缘与运动 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：2D/3D 合成：深度、边缘与运动。 <span class="media-credit">摄影：User:Coentor · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span> <span class="fig-nature">授权照片，仅作场景说明，不是本页实测。</span><span class="media-credit">摄影：User:Coentor · CC BY SA 3.0 · Wikimedia Commons · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC-BY-SA-3.0</a></span></figcaption>
+</figure><p class="media-disclosure"><strong>图片说明</strong>：本页可能包含用于场景说明的授权照片和原创解释图。照片不是本页实测证据，图解也不是测量结果；作者与许可见图注。</p></article>
+<aside class="article-credit"><div class="article-credit-head"><p class="eyebrow">作者与演练说明</p><span class="mono">2026-11-28</span></div><div class="article-credit-grid"><div><b>作者</b><p><a href="https://tvcn.org/about/#desk-animation">TVCN 动画组</a></p></div><div><b>性质</b><p>TVCN 编辑内容；经验说明只覆盖页内注明条件，不替代实测。</p></div><div><b>限制</b><p>方法与参数以页内来源块和原页为准。</p></div></div></aside>
+<aside class="article-sources" data-source-kind="sourced">
+<div class="article-credit-head"><p class="eyebrow">来源 / Sources</p><span class="mono">公开来源与现场复核</span></div>
+<p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
+<p>上游读 <a href="https://his.tvcn.org/article/animation-history/">动画史：从赛璐珞到 3D</a>，下游读 <a href="https://learn.tvcn.org/article/cg-integration/">CG 合成：光、影、雾一起对</a>，横向读 <a href="https://learn.tvcn.org/article/deep-loop-cycle-design/">循环动作：走、跑、呼吸的一次设计</a>。</p>
+<h2 id="section-11">参考与延伸阅读</h2>
+<ul>
+<li>[S63] <a href="https://docs.toonboom.com/">Toon Boom：官方文档</a> — 2026-11-26 访问。用于核对「问题」一节的术语/方法/规则（Toon Boom 官方文档，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）</li>
+<li>[S62] <a href="https://docs.blender.org/manual/en/latest/">Blender：官方手册</a> — 2026-11-26 访问。用于核对「判断」一节的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · <a href="https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/">存档快照</a></li>
+<li>[S59] <a href="https://helpx.adobe.com/after-effects/user-guide.html">Adobe：After Effects 官方指南</a> — 2026-11-26 访问。用于核对「做法」一节的术语/方法/规则（After Effects 官方指南，不是合成美学结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · <a href="https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html">存档快照</a></li>
+</ul></aside>
+<div class="related"><a href="https://learn.tvcn.org/article/deep-loop-cycle-design/">循环动作：走、跑、呼吸的一次设计</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg><a href="https://learn.tvcn.org/article/deep-render-budget/">渲染预算：先算，再渲</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg><a href="https://learn.tvcn.org/article/brand-film/">品牌片：先让人相信一句话</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></div>
+</div><nav class="article-pager" aria-label="上一篇下一篇">
+    <a href="../../article/deep-blockout-to-animatic/">← 上一篇</a>
+    <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
+    <button type="button" class="copy-link" data-copy-cite>复制引用</button>
+    <a class="report-link" href="https://github.com/tvcn/video-site-kit/issues" rel="noopener" target="_blank">发现错误？反馈</a>
+    <a href="../../article/deep-loop-cycle-design/">下一篇 →</a>
+  </nav>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🎓</span><span>学视频 · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">从第一条片到专业交付的完整视频课</p>
+      <p class="v5-small v5-muted" style="margin:0">小光陪你从「想看」走到「会拍、会做、会判断」。</p>
+    </div>
+    <div><h3>全站分站</h3><ul><li><a href="https://tvcn.org/">首页</a></li><li><a href="https://watch.tvcn.org/">看视频</a></li><li><a href="https://learn.tvcn.org/">学视频</a></li><li><a href="https://ai.tvcn.org/">AI 做视频</a></li><li><a href="https://his.tvcn.org/">影像史</a></li><li><a href="https://res.tvcn.org/">素材</a></li></ul></div>
+    <div><h3>学习与工具</h3><ul>
+      <li><a href="https://learn.tvcn.org/articles/">全部视频课</a></li>
+      <li><a href="https://learn.tvcn.org/paths/">学习路径</a></li>
+      <li><a href="https://learn.tvcn.org/section/tools/">工具与模板</a></li>
+      <li><a href="https://ai.tvcn.org/">AI 做视频工作库</a></li>
+    </ul></div>
+    <div><h3>关于与帮助</h3><ul>
+      <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
+      <li><a href="https://tvcn.org/search/">全站搜索</a></li>
+      <li><a href="https://tvcn.org/image-credits/">图片与版权说明</a></li>
+      <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>开源内容仓</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 课程（学视频 + AI 做视频）</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ 影像史知识</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 免费视频资源与数据</a>
+    <span class="v5-small v5-muted">不用打开网站，也能在 GitHub 阅读、引用与提 PR。</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>内容与目录 CC BY-SA 4.0（三个开源内容仓）· 网站代码 MIT · 直播与短剧仅导航至官方来源</span>
+    <span>更新 2026-12-17 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab is-active" href="https://learn.tvcn.org/" aria-current="page"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab" href="https://ai.tvcn.org/"><b aria-hidden="true">🤖</b><span>AI 做视频</span></a><button class="v5-tab" type="button" data-v5-more aria-controls="v5-more-sheet" aria-expanded="false"><b aria-hidden="true">⋯</b><span>更多</span></button></nav>
+<div id="v5-more-sheet" class="v5-more-sheet" hidden>
+  <div class="v5-more-panel" role="dialog" aria-modal="true" aria-label="更多入口">
+    <div class="v5-more-head"><strong>更多好去处</strong><button class="v5-more-close" type="button" aria-label="关闭">×</button></div>
+    <div class="v5-more-grid">
+      <a class="v5-more-item" href="https://his.tvcn.org/"><b aria-hidden="true">🏛️</b>影像史</a>
+      <a class="v5-more-item" href="https://res.tvcn.org/"><b aria-hidden="true">🧩</b>素材库</a>
+      <a class="v5-more-item" href="https://tvcn.org/search/"><b aria-hidden="true">🔍</b>全站搜索</a>
+      <a class="v5-more-item" href="https://tvcn.org/about/"><b aria-hidden="true">📖</b>关于本站</a>
+    </div>
+  </div>
+</div>
+<button class="back-to-top" type="button" data-back-to-top aria-label="回到顶部">↑</button>
+<script src="../../assets/static-ui.zh.js?v=f94e6500" defer></script>
+<script src="../../assets/v5.js" defer></script>
+</body>
+</html>

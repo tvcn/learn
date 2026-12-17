@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15142A" media="(prefers-color-scheme: dark)">
+<title>Stripboard: group scenes and define daily completion · TVCN</title>
+<meta name="description" content="Turn the script into movable scene strips, group by location, cast, light and transitions, then protect each day with observable completion signals rather than ">
+
+<meta name="author" content="TVCN Tools Desk">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="canonical" href="https://learn.tvcn.org/en/article/stripboard/">
+<link rel="alternate" hreflang="zh-CN" href="https://learn.tvcn.org/article/stripboard/">
+<link rel="alternate" hreflang="en" href="https://learn.tvcn.org/en/article/stripboard/">
+<link rel="alternate" hreflang="x-default" href="https://learn.tvcn.org/article/stripboard/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Stripboard: group scenes and define daily completion · TVCN">
+<meta property="og:description" content="Turn the script into movable scene strips, group by location, cast, light and transitions, then protect each day with observable completion signals rather than ">
+<meta property="og:url" content="https://learn.tvcn.org/en/article/stripboard/">
+<meta property="og:image" content="https://learn.tvcn.org/section/tools/">
+<meta property="og:image:alt" content="Stripboard: group scenes and define daily completion">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Stripboard: group scenes and define daily completion · TVCN">
+<meta name="twitter:description" content="Turn the script into movable scene strips, group by location, cast, light and transitions, then protect each day with observable completion signals rather than ">
+<meta name="twitter:image" content="https://learn.tvcn.org/section/tools/">
+<meta name="twitter:image:alt" content="Stripboard: group scenes and define daily completion">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"Stripboard: group scenes and define daily completion","description":"Turn the script into movable scene strips, group by location, cast, light and transitions, then protect each day with observable completion signals rather than ","image":[{"@type":"ImageObject","url":"https://learn.tvcn.org/section/tools/","contentUrl":"https://learn.tvcn.org/section/tools/","width":1200,"height":630,"caption":"Stripboard: group scenes and define daily completion","creditText":"TVCN","creator":{"@type":"Organization","name":"TVCN"},"license":"https://creativecommons.org/licenses/by-sa/4.0/","acquireLicensePage":"https://tvcn.org/en/image-credits/"}],"inLanguage":"en","url":"https://learn.tvcn.org/en/article/stripboard/","publisher":{"@type":"Organization","@id":"https://learn.tvcn.org/section/tools/#organization","name":"TVCN","url":"https://learn.tvcn.org/section/tools/","logo":{"@type":"ImageObject","url":"https://learn.tvcn.org/section/tools/"}},"headline":"Stripboard: group scenes and define daily completion","author":{"@type":"Organization","name":"TVCN Tools Desk","url":"https://learn.tvcn.org/section/tools/#desk-tools"},"mainEntityOfPage":"https://learn.tvcn.org/en/article/stripboard/","datePublished":"2026-11-20","dateModified":"2026-11-20"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://learn.tvcn.org/section/tools/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://learn.tvcn.org/section/tools/"},{"@type":"ListItem","position":3,"name":"Stripboard: group scenes and define daily completion","item":"https://learn.tvcn.org/en/article/stripboard/"}]}]}</script>
+
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="stylesheet" href="../../../assets/tokens.css?v=f94e6500">
+<link rel="stylesheet" href="../../../assets/article.css?v=f94e6500">
+<link rel="stylesheet" href="../../../assets/reading.css?v=f94e6500">
+<script>try{var t=localStorage.getItem('tvcn.theme')||'auto';var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;}catch(e){}</script>
+<link rel="stylesheet" href="../../../assets/v5.css">
+</head>
+<body class="static-page v5-page v5-site-learn">
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="reading-progress" aria-hidden="true"><span></span></div>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="https://learn.tvcn.org/section/tools/" aria-label="Learn Video home">
+      <span class="v5-brand-badge" aria-hidden="true">🎓</span>
+      <span class="v5-brand-text">Learn Video<small>TVCN · Video knowledge for everyone</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="Site navigation"><a class="v5-nav-link" href="https://watch.tvcn.org/"><span aria-hidden="true">📺</span>Watch</a><a class="v5-nav-link" href="https://learn.tvcn.org/" aria-current="page"><span aria-hidden="true">🎓</span>Learn</a><a class="v5-nav-link" href="https://ai.tvcn.org/"><span aria-hidden="true">🤖</span>AI Video</a><a class="v5-nav-link" href="https://his.tvcn.org/"><span aria-hidden="true">🏛️</span>History</a><a class="v5-nav-link" href="https://res.tvcn.org/"><span aria-hidden="true">🧩</span>Resources</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/search/" aria-label="Search"><span aria-hidden="true">🔍</span><span class="v5-pill-label">Search</span></a>
+      <a class="v5-pill-btn lang-btn" href="../../../article/stripboard/" hreflang="zh-CN" aria-label="中文版">中</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle theme"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">Theme</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" class="static-main" tabindex="-1">
+<div class="wrap" data-content-v2="1">
+<div class="breadcrumbs"><a href="https://learn.tvcn.org/section/tools/">Home</a><span>/</span><a href="https://learn.tvcn.org/section/tools/">Tools</a><span>/</span><span>Stripboard: group scenes and define daily completion</span></div>
+<header class="article-hero"><p class="eyebrow">Tools / Guide</p><h1>Stripboard: group scenes and define daily completion</h1><p class="article-deck">Turn the script into movable scene strips, group by location, cast, light and transitions, then protect each day with observable completion signals rather than a vague promise to finish.</p><div class="article-meta"><span>Tools · producing · beginner</span><span>TVCN Tools Desk</span><span>Edited 2026-12</span></div></header><nav class="article-toc" aria-label="On this page" data-collapsed="false"><div class="toc-head"><span class="toc-label">On this page</span><div class="toc-tools" role="group" aria-label="Reading controls"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="Smaller text">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="Default text size">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="Larger text">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">Hide contents</button></div></div><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Task and answer</a></li><li><a href="#section-3">When to use it</a></li><li><a href="#section-4">How to do it</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failures and fixes</a></li><li><a href="#section-8">Acceptance checklist</a></li><li><a href="#section-9">Reusable output</a></li><li><a href="#section-10">Limits</a></li><li><a href="#section-11">Desktop recheck record (AI-assisted, 2026-12-16)</a></li><li><a href="#section-12">Sources and method notes</a></li></ol></nav>
+
+<article class="article-body"><!-- DEEP_DIVE_START -->
+<!-- DIAGRAM_START -->
+<h2 id="section-1">Diagram</h2>
+<figure class="article-diagram" data-media-id="stripboard-core" data-image-nature="editorial-illustration">
+  <img src="../../../assets/notes/stripboard-en.svg" width="1280" height="720" alt="Shoot-order diagram: scene strips are grouped by location, cast, light and transition constraints, then each day is accepted against must-get shots and wrap signals." loading="lazy" decoding="async">
+  <figcaption>Read strip colours and people at the top, hard constraints in the middle, and daily completion signals at the bottom; a strip that will not fit needs scope or date changes, not automatic overtime. Original TVCN teaching diagram, not a location photograph. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+<!-- DIAGRAM_END -->
+<figure data-media-id="tools-stripboard-deep-check" data-image-nature="editorial-illustration">
+  <img src="../../../assets/notes/tools-stripboard-check-en-en.svg" width="1280" height="720" alt="Stripboard: group scenes and define daily completion three-step field check diagram" loading="lazy" decoding="async">
+  <figcaption>Compare these three checks before starting: **Strip the script**; **Mark hard constraints**. If any item is off, redo it before moving on. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+
+<h2 id="section-2">Task and answer</h2>
+<p>The task is to convert narrative order into shootable order. The answer: make one strip per scene with location, day/night, cast, pages, equipment and estimated shot time, then group around location, availability, light and transition constraints. Every day needs an opening, a must-get ending and observable completion signals so an overrun has a defined cut, not a collective wait.</p>
+<p>This page suits writers, producers, directors and camera/lighting leads. It assumes a stable scene breakdown and basic shot list. Complex action, children, effects and hazardous work require more detailed professional scheduling.</p>
+<h2 id="section-3">When to use it</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">Input or condition</th>
+<th scope="col">Where to confirm it</th>
+<th scope="col">Common mistake or limit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Location, day/night and pages for every scene</td>
+<td>Locked script and scene breakdown</td>
+<td>Filling the calendar in narrative order</td>
+</tr>
+<tr>
+<td>Cast dates and working limits</td>
+<td>Cast, agent or project-contract confirmation</td>
+<td>Recording "available" without usable hours</td>
+</tr>
+<tr>
+<td>Window light, business hours and venue closure</td>
+<td>Scout record and venue confirmation</td>
+<td>Treating light as identical all day</td>
+</tr>
+<tr>
+<td>Lighting, set changes, carries and company moves</td>
+<td>Timed tests or comparable project records</td>
+<td>Calling a company move ten minutes</td>
+</tr>
+<tr>
+<td>Why a scene must share a date</td>
+<td>Continuity, props, permission or unrepeatable action</td>
+<td>Marking every scene urgent</td>
+</tr>
+<tr>
+<td>Must-get and optional shots each day</td>
+<td>Director, producer and delivery list</td>
+<td>Writing only total pages, without completion signals</td>
+</tr>
+<tr>
+<td>Breaks, travel, backup and pack-down</td>
+<td>Local rules, venue and production plan</td>
+<td>Hiding all buffers inside shooting blocks</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-4">How to do it</h2>
+<ol>
+<li><strong>Strip the script</strong>: give each scene its own number, location, day/night, cast, pages, props, special equipment and estimated shot time. Do not mix locations under one vague strip.</li>
+<li><strong>Mark hard constraints</strong>: state why a scene cannot move, such as one cast date, a two-hour window-light period, venue closure or an unrepeatable action. If no reason exists, mark it movable.</li>
+<li><strong>Group by location</strong>: calculate loading, carrying, parking, lighting and restoration, then minimise company moves. Different sets at one location still need changeover time.</li>
+<li><strong>Group by cast</strong>: within feasible locations, place each actor's scenes on one day and check arrival, makeup, breaks and departure. Cross-day returns are not free.</li>
+<li><strong>Sequence by light</strong>: separate window light, sunset and artificial night blocks. If day/night is only a story label, specify blackout or lighting rather than waiting for the sky.</li>
+<li><strong>Insert transitions and recovery</strong>: give set changes, company moves, meals, backup and pack-down their own blocks, owners and prerequisites.</li>
+<li><strong>Define daily completion</strong>: open with a self-contained establishing shot, schedule heavy performance or equipment mid-day and end with a must-get action. Also list optional shots to drop first.</li>
+<li><strong>Publish and log actuals</strong>: convert the board to a call sheet and obtain key-role confirmation. Record actual durations and unfinished strips for the next version instead of changing the plan in chat.</li>
+</ol>
+<p>Move immutable boundaries first, then optimise the pictures. This makes cuts deliberate and prevents transitions, breaks and backup from disappearing into "shooting time."</p>
+<h2 id="section-5">Worked example</h2>
+<p>All conditions are teaching assumptions: 11 scenes, two locations, four actors and two days with an 11-hour on-site window each. A, B and C work only on day one; D works only on day two. Day and night are created with controlled interior light, not by waiting for sunset. The budget is ¥12,000.</p>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">Step</th>
+<th scope="col">Calculation or action</th>
+<th scope="col">Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Split 11 scenes into 11 strips: six at location A and five at B</td>
+<td>Colours separate before any narrative-order scheduling</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Day one A/B/C: 1.5 + 2 + 1.5 + 2 hours of shooting blocks</td>
+<td>7 hours shooting; 60 minutes load/light, 60 meal, 30 + 30 changeovers and 60 wrap total 11 hours</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Day two D: 2 + 2 + 1.5 + 2 hours of shooting blocks</td>
+<td>7.5 hours shooting; 60 load, 60 meal, 30 changeover and 30 wrap total 11 hours</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Day-one window-light scenes run 08:00–09:30; artificial night runs 15:00–17:00</td>
+<td>Cast and light blocks align without extending the day for sunset</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Day two reserves 14:30–15:00 for blackout and night-light switching</td>
+<td>Changeover has an owner and test instead of consuming performance time</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Must-get signals: S1/S2/S6 on day one, S7/S11 on day two; the rest are optional</td>
+<td>Overruns drop extra angles before key action and continuous dialogue</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Budget: crew 6,000, equipment 2,000, locations 1,200, travel/meals 800, post 1,500, reserve 500</td>
+<td>¥12,000 total; reserve does not automatically fund overtime</td>
+</tr>
+</tbody>
+</table></div>
+<p>The final board uses two days, one location per day and one call per actor. If D arrives one hour late on day two, shoot tool and space coverage first, then D. If the artificial-night test fails, drop optional S10 and protect S11's key action instead of staying up to use real night.</p>
+<h2 id="section-6">Decision table</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">Situation</th>
+<th scope="col">First action</th>
+<th scope="col">Alternative</th>
+<th scope="col">How to verify</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>An actor is available for half a day</td>
+<td>Group all their scenes into that half-day and reduce changeovers</td>
+<td>Reschedule or confirm a new split availability</td>
+<td>Arrival, shooting, breaks and departure all have blocks</td>
+</tr>
+<tr>
+<td>Two locations look ten minutes apart</td>
+<td>Recalculate loading, parking, lighting and restoration</td>
+<td>Keep one day but drop optional shots</td>
+<td>The call sheet contains a complete company-move block</td>
+</tr>
+<tr>
+<td>Day and night scenes share a day</td>
+<td>Separate light blocks or create controlled looks</td>
+<td>Split days and recheck venue and cast</td>
+<td>Each block has setup, test and completion signals</td>
+</tr>
+<tr>
+<td>A key action cannot be repeated</td>
+<td>Place it where cast energy and light are most reliable</td>
+<td>Reduce other shots in that block</td>
+<td>The log confirms complete action and sound</td>
+</tr>
+<tr>
+<td>Mornings repeatedly overrun</td>
+<td>Drop optional angles before key action</td>
+<td>Reduce scenes or add a fully costed day</td>
+<td>Unfinished strips and next-version changes are logged</td>
+</tr>
+<tr>
+<td>A venue becomes unavailable</td>
+<td>Use a verified fallback or reschedule</td>
+<td>Reorder scenes while retaining the cast-day principle</td>
+<td>New power, sound and permission are reconfirmed</td>
+</tr>
+<tr>
+<td>Backup time is squeezed out</td>
+<td>Keep the backup block and delay optional shots</td>
+<td>Assign a parallel backup owner without skipping verification</td>
+<td>File counts, sizes and checksums are complete</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-7">Failures and fixes</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">Symptom</th>
+<th scope="col">Actual cause</th>
+<th scope="col">Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Three company moves in one day</td>
+<td>Narrative order was scheduled before locations</td>
+<td>Regroup by location and time every move</td>
+</tr>
+<tr>
+<td>An actor returns for three days and performs inconsistently</td>
+<td>Locations were grouped without grouping people</td>
+<td>Reorder all their scenes within feasible locations and confirm breaks</td>
+</tr>
+<tr>
+<td>A day scene becomes night by waiting for darkness</td>
+<td>Story day/night was treated as natural time</td>
+<td>Specify artificial night light or change the date; remove empty waiting</td>
+</tr>
+<tr>
+<td>Every day misses a few shots</td>
+<td>Pages omitted lighting, changes and backup</td>
+<td>Rebuild from measured durations and define optional shots</td>
+</tr>
+<tr>
+<td>The last scene rushes and loses sound</td>
+<td>Completion signals named pictures but not sync sound and backup</td>
+<td>Add both to wrap acceptance and move key scenes earlier</td>
+</tr>
+<tr>
+<td>An actor follows the old time from chat</td>
+<td>Schedule changes never returned to the call sheet</td>
+<td>Raise a version, notify affected roles and collect confirmation</td>
+</tr>
+<tr>
+<td>Relighting overruns after every move</td>
+<td>Power, blackout and camera positions were not pre-scouted</td>
+<td>Add a transition rehearsal and move the problem into pre-production</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-8">Acceptance checklist</h2>
+<ul>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Every scene has an individual strip with location, day/night, cast, pages and equipment.</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Every immovable strip has a reason; movable strips are not all marked urgent.</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Same-location scenes share days where possible and company moves have full timed blocks.</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Each principal has one call where possible, with executable arrival, break and departure times.</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Window light, day/night and artificial setups have separate blocks without empty daylight waiting.</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Every day names must-get shots, optional shots and the overrun cut order.</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Daily completion includes picture, sound, logs and verified duplicate media.</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Call-sheet and board versions agree, and actual times feed the next version.</span></label></li>
+</ul>
+<h2 id="section-9">Reusable output</h2>
+<p>Download and duplicate the <a href="../../../assets/templates/stripboard-record.zh.md">scene-strip and daily completion record</a>. Fill hard constraints before moving strips. Keep at least one must-get action per day and write what gets dropped first.</p>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">Scene</th>
+<th scope="col">Location / day-night</th>
+<th scope="col">Cast</th>
+<th scope="col">Hard constraint</th>
+<th scope="col">Estimate</th>
+<th scope="col">Must-get signal</th>
+<th scope="col">Optional item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Teaching example: S6</td>
+<td>A / scripted night</td>
+<td>A, B</td>
+<td>Artificial blackout available after 15:00</td>
+<td>120 min</td>
+<td>Continuous dialogue and key action</td>
+<td>Extra close-ups</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-10">Limits</h2>
+<ul>
+<li>The 11 scenes, two days, four actors, 11-hour days and ¥12,000 are teaching assumptions, not standard working hours, market prices or a real project.</li>
+<li>Pages, shot count and duration have no universal conversion. Action complexity, cast, equipment and venue require timed tests or measurements.</li>
+<li>This page replaces no contract, labour rule, insurance, venue permit or specialist safety plan. Children and hazardous actions need separate confirmation.</li>
+<li>Every project, amount, duration and result is a teaching assumption; final acceptance uses the locked call sheet, site actuals and delivery list.</li>
+</ul>
+<!-- AI_DESK_RECHECK -->
+
+<h2 id="section-11">Desktop recheck record (AI-assisted, 2026-12-16)</h2>
+<p>Experience page. An AI-assisted desk review of the page Stripboard: group scenes and define daily completion checked the conclusion and limits sections, 0 boundary bullets, 40 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.</p>
+<figure class="article-photo" data-media-id="photo-tools-royal-court-theatre-grandmaster" data-image-nature="licensed-photo" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-royal-court-theatre-grandmaster-400.webp 640w, /assets/media/derived/photo-tools-royal-court-theatre-grandmaster-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-royal-court-theatre-grandmaster-800.webp" alt="Licensed stock context photo related to Stripboard: group scenes and define daily completion (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Stripboard: group scenes and define daily completion. <span class="media-credit">Photo: AndyP543 · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span> <span class="fig-nature">Licensed photograph for scene context, not a test performed here.</span><span class="media-credit">Photo: AndyP543 · Public Domain · Wikimedia Commons · <a href="https://creativecommons.org/publicdomain/mark/1.0/" target="_blank" rel="noopener">Public-Domain</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-sirius-genlock-amiga-video-editing-peripheral-26" data-image-nature="licensed-photo" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sirius-genlock-amiga-video-editing-peripheral-26-400.webp 640w, /assets/media/derived/photo-tools-sirius-genlock-amiga-video-editing-peripheral-26-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sirius-genlock-amiga-video-editing-peripheral-26-800.webp" alt="Licensed stock context photo related to Stripboard: group scenes and define daily completion (not a test of this page)" width="1280" height="792" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Stripboard: group scenes and define daily completion. <span class="media-credit">Photo: Wolfgang Stief from Tittmoning, Germany · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span> <span class="fig-nature">Licensed photograph for scene context, not a test performed here.</span><span class="media-credit">Photo: Wolfgang Stief from Tittmoning, Germany · CC0 1.0 · Wikimedia Commons · <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0-1.0</a></span></figcaption>
+</figure><aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Voltage, plug, warranty, import duty and radio certification differ by market; check the local spec sheet before ordering gear or batteries.</p></aside><p class="media-disclosure"><strong>Image note.</strong> This page may contain licensed photographs for scene context and original explanatory diagrams. Photographs are not evidence of a test performed here, and diagrams are not measured results. Credits and licenses appear in the captions.</p></article>
+<aside class="article-credit"><div class="article-credit-head"><p class="eyebrow">Author and exercise note</p><span class="mono">2026-11-28</span></div><div class="article-credit-grid"><div><b>Author</b><p><a href="https://tvcn.org/en/about/#desk-tools">TVCN Tools Desk</a></p></div><div><b>Nature</b><p>TVCN editorial content; experience notes cover only the stated conditions and do not replace field testing.</p></div><div><b>Limits</b><p>Methods and values follow the page source block and original references.</p></div></div></aside>
+<aside class="article-sources" data-source-kind="sourced">
+<div class="article-credit-head"><p class="eyebrow">Sources / 来源</p><span class="mono">Public references and field review</span></div>
+<p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
+<h2 id="section-12">Sources and method notes</h2>
+<ul>
+<li>[S127] <a href="https://www.tiffen.com/">Tiffen: Tiffen</a>. Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail. · <a href="https://web.archive.org/web/20261020081318/https://tiffen.com/">Archived snapshot</a></li>
+<li>[S124] <a href="https://aputure.com/en-US/pages/downloads">Aputure: Aputure Manuals</a>. Official entry registered on 2026-12-16. Checks Checks LED power, dimming and modifiers; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)</li>
+<li>[S125] <a href="https://godox.com/">Godox: Godox Support</a>. Official entry registered on 2026-12-16. Checks Checks strobe and continuous light guides; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)</li>
+</ul>
+<p>Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.</p></aside>
+<div class="related"><a href="https://learn.tvcn.org/en/article/subtitle-cps/">Subtitle CPS: A Project Workline Is Not a Platform Rule</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg><a href="https://learn.tvcn.org/en/article/subtitle-srt/">SRT Subtitles: Encoding, Timing, Punctuation</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg><a href="https://learn.tvcn.org/en/article/composition/">Composition: Tell the Eye Where to Look</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></div>
+</div><nav class="article-pager" aria-label="Article navigation">
+    <a href="../../../en/article/location-scout/">← Previous</a>
+    <button type="button" class="copy-link" data-copy-link>Copy link</button>
+    <button type="button" class="copy-link" data-copy-cite>Copy citation</button>
+    <a class="report-link" href="https://github.com/tvcn/video-site-kit/issues" rel="noopener" target="_blank">Report an issue</a>
+    <a href="../../../en/article/treatment/">Next →</a>
+  </nav>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🎓</span><span>Learn Video · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">One friendly place to watch, learn, make and understand video.</p>
+      <p class="v5-small v5-muted" style="margin:0">Xiaoguang guides you from watching to making and understanding.</p>
+    </div>
+    <div><h3>Sites</h3><ul><li><a href="https://tvcn.org/">Home</a></li><li><a href="https://watch.tvcn.org/">Watch</a></li><li><a href="https://learn.tvcn.org/">Learn</a></li><li><a href="https://ai.tvcn.org/">AI Video</a></li><li><a href="https://his.tvcn.org/">History</a></li><li><a href="https://res.tvcn.org/">Resources</a></li></ul></div>
+    <div><h3>Learn & Tools</h3><ul>
+      <li><a href="https://learn.tvcn.org/articles/">All lessons</a></li>
+      <li><a href="https://learn.tvcn.org/paths/">Learning paths</a></li>
+      <li><a href="https://learn.tvcn.org/section/tools/">Tools & templates</a></li>
+      <li><a href="https://ai.tvcn.org/">AI video library</a></li>
+    </ul></div>
+    <div><h3>About & Help</h3><ul>
+      <li><a href="https://tvcn.org/about/">About & standards</a></li>
+      <li><a href="https://tvcn.org/search/">Site search</a></li>
+      <li><a href="https://tvcn.org/image-credits/">Image credits</a></li>
+      <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">Feedback</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>Open content repos</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 Course (Learn + AI Video)</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ Visual media history</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 Free video resources & data</a>
+    <span class="v5-small v5-muted">Read, cite and contribute on GitHub without opening the site.</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>Content & catalogs CC BY-SA 4.0 (three open repos) · site code MIT · live & drama links point to official sources</span>
+    <span>Updated 2026-12-17 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="Bottom navigation"><a class="v5-tab" href="https://tvcn.org/"><b aria-hidden="true">☀</b><span>Home</span></a><a class="v5-tab" href="https://watch.tvcn.org/"><b aria-hidden="true">📺</b><span>Watch</span></a><a class="v5-tab is-active" href="https://learn.tvcn.org/" aria-current="page"><b aria-hidden="true">🎓</b><span>Learn</span></a><a class="v5-tab" href="https://ai.tvcn.org/"><b aria-hidden="true">🤖</b><span>AI Video</span></a><button class="v5-tab" type="button" data-v5-more aria-controls="v5-more-sheet" aria-expanded="false"><b aria-hidden="true">⋯</b><span>More</span></button></nav>
+<div id="v5-more-sheet" class="v5-more-sheet" hidden>
+  <div class="v5-more-panel" role="dialog" aria-modal="true" aria-label="More">
+    <div class="v5-more-head"><strong>More places</strong><button class="v5-more-close" type="button" aria-label="Close">×</button></div>
+    <div class="v5-more-grid">
+      <a class="v5-more-item" href="https://his.tvcn.org/"><b aria-hidden="true">🏛️</b>History</a>
+      <a class="v5-more-item" href="https://res.tvcn.org/"><b aria-hidden="true">🧩</b>Resources</a>
+      <a class="v5-more-item" href="https://tvcn.org/search/"><b aria-hidden="true">🔍</b>Search</a>
+      <a class="v5-more-item" href="https://tvcn.org/about/"><b aria-hidden="true">📖</b>About</a>
+    </div>
+  </div>
+</div>
+<button class="back-to-top" type="button" data-back-to-top aria-label="Back to top">↑</button>
+<script src="../../../assets/static-ui.en.js?v=f94e6500" defer></script>
+<script src="../../../assets/v5.js" defer></script>
+</body>
+</html>

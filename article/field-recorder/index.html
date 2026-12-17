@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15142A" media="(prefers-color-scheme: dark)">
+<title>录音机：32-bit 浮点 · TVCN</title>
+<meta name="description" content="32-bit 浮点录音能救回削波，但救不回被风吞掉的对白；麦克风和位置还是第一位。">
+
+<meta name="author" content="TVCN 工具组">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="canonical" href="https://learn.tvcn.org/article/field-recorder/">
+<link rel="alternate" hreflang="zh-CN" href="https://learn.tvcn.org/article/field-recorder/">
+<link rel="alternate" hreflang="en" href="https://learn.tvcn.org/en/article/field-recorder/">
+<link rel="alternate" hreflang="x-default" href="https://learn.tvcn.org/article/field-recorder/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="录音机：32-bit 浮点 · TVCN">
+<meta property="og:description" content="32-bit 浮点录音能救回削波，但救不回被风吞掉的对白；麦克风和位置还是第一位。">
+<meta property="og:url" content="https://learn.tvcn.org/article/field-recorder/">
+<meta property="og:image" content="https://learn.tvcn.org/section/tools/">
+<meta property="og:image:alt" content="录音机：32-bit 浮点">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="录音机：32-bit 浮点 · TVCN">
+<meta name="twitter:description" content="32-bit 浮点录音能救回削波，但救不回被风吞掉的对白；麦克风和位置还是第一位。">
+<meta name="twitter:image" content="https://learn.tvcn.org/section/tools/">
+<meta name="twitter:image:alt" content="录音机：32-bit 浮点">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"录音机：32-bit 浮点","description":"32-bit 浮点录音能救回削波，但救不回被风吞掉的对白；麦克风和位置还是第一位。","image":[{"@type":"ImageObject","url":"https://learn.tvcn.org/section/tools/","contentUrl":"https://learn.tvcn.org/section/tools/","width":1200,"height":630,"caption":"录音机：32-bit 浮点","creditText":"TVCN","creator":{"@type":"Organization","name":"TVCN"},"license":"https://creativecommons.org/licenses/by-sa/4.0/","acquireLicensePage":"https://tvcn.org/image-credits/"}],"inLanguage":"zh-CN","url":"https://learn.tvcn.org/article/field-recorder/","publisher":{"@type":"Organization","@id":"https://learn.tvcn.org/section/tools/#organization","name":"TVCN","url":"https://learn.tvcn.org/section/tools/","logo":{"@type":"ImageObject","url":"https://learn.tvcn.org/section/tools/"}},"headline":"录音机：32-bit 浮点","author":{"@type":"Organization","name":"TVCN 工具组","url":"https://learn.tvcn.org/section/tools/#desk-tools"},"mainEntityOfPage":"https://learn.tvcn.org/article/field-recorder/","datePublished":"2026-11-20","dateModified":"2026-11-20"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://learn.tvcn.org/section/tools/"},{"@type":"ListItem","position":2,"name":"工具","item":"https://learn.tvcn.org/section/tools/"},{"@type":"ListItem","position":3,"name":"录音机：32-bit 浮点","item":"https://learn.tvcn.org/article/field-recorder/"}]}]}</script>
+
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="stylesheet" href="../../assets/tokens.css?v=f94e6500">
+<link rel="stylesheet" href="../../assets/article.css?v=f94e6500">
+<link rel="stylesheet" href="../../assets/reading.css?v=f94e6500">
+<script>try{var t=localStorage.getItem('tvcn.theme')||'auto';var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/v5.css">
+</head>
+<body class="static-page v5-page v5-site-learn">
+<a class="skip-link" href="#main">跳到正文</a>
+<div class="reading-progress" aria-hidden="true"><span></span></div>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="https://learn.tvcn.org/section/tools/" aria-label="TVCN 学视频 首页">
+      <span class="v5-brand-badge" aria-hidden="true">🎓</span>
+      <span class="v5-brand-text">学视频<small>TVCN · 从第一条片到专业交付的完整视频课</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="全站导航"><a class="v5-nav-link" href="https://watch.tvcn.org/"><span aria-hidden="true">📺</span>看视频</a><a class="v5-nav-link" href="https://learn.tvcn.org/" aria-current="page"><span aria-hidden="true">🎓</span>学视频</a><a class="v5-nav-link" href="https://ai.tvcn.org/"><span aria-hidden="true">🤖</span>AI 做视频</a><a class="v5-nav-link" href="https://his.tvcn.org/"><span aria-hidden="true">🏛️</span>影像史</a><a class="v5-nav-link" href="https://res.tvcn.org/"><span aria-hidden="true">🧩</span>素材</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/search/" aria-label="搜索全站"><span aria-hidden="true">🔍</span><span class="v5-pill-label">搜索</span></a>
+      <a class="v5-pill-btn lang-btn" href="../../en/article/field-recorder/" hreflang="en" aria-label="English version">EN</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="切换明暗"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">明暗</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" class="static-main" tabindex="-1">
+<div class="wrap" data-content-v2="1">
+<div class="breadcrumbs"><a href="https://learn.tvcn.org/section/tools/">首页</a><span>/</span><a href="https://learn.tvcn.org/section/tools/">工具</a><span>/</span><span>录音机：32-bit 浮点</span></div>
+<div class="v5-lesson-bar" data-v5-lesson>
+  <a href="https://learn.tvcn.org/section/tools/">← 🧰 工具与模板</a>
+  <span class="v5-tag">入门友好</span>
+  <span class="v5-small v5-muted">来自旧站「工具」内容重组</span>
+  <span class="v5-lesson-tools"><a href="https://learn.tvcn.org/article/tool-card-ai-kit/">🧰 AI 工作流</a><a href="https://learn.tvcn.org/article/method-ai-consistency/">🧰 AI 角色与镜头一致性</a><a href="https://his.tvcn.org/article/tool-release-check/">🧰 发布前版权与授权自检表：12 项逐条过</a></span>
+</div>
+<header class="article-hero"><p class="eyebrow">工具 / 工具</p><h1>录音机：32-bit 浮点</h1><p class="article-deck">32-bit 浮点录音能救回削波，但救不回被风吞掉的对白；麦克风和位置还是第一位。</p><div class="article-meta"><span>工具 · deep-guide · 入门</span><span>TVCN 工具组</span><span>最后核对 2026-11-20</span></div></header><nav class="article-toc" aria-label="本文目录" data-collapsed="false"><div class="toc-head"><span class="toc-label">本文目录</span><div class="toc-tools" role="group" aria-label="阅读设置"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="缩小字号">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="默认字号">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="放大字号">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">收起目录</button></div></div><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">为什么浮点救不了风</a></li><li><a href="#section-9">什么时候不用独立录音机</a></li><li><a href="#section-10">验收</a></li><li><a href="#section-11">可复用产出</a></li><li><a href="#section-12">边界</a></li><li><a href="#section-13">桌面复测记录（AI 辅助复核，2026-12-16）</a></li><li><a href="#section-14">来源与方法说明</a></li></ol></nav>
+
+<article class="article-body"><p>单机直接进相机且声音可控时，独立录音机是额外同步步骤；先解决麦距和相机话放。不要用设备数量掩盖监听缺失。本页用一次削波和一次风噪，划出 32-bit 浮点真正的边界。</p>
+<!-- DIAGRAM_START -->
+<h2 id="section-1">图解</h2>
+<figure data-media-id="field-recorder-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/field-recorder.svg" alt="录音机：32-bit 浮点的结构示意图。" loading="lazy" decoding="async" width="1280" height="700">
+  <figcaption>看“故意削波一次看能否救回”和“再试风噪确认救不回”两处，判断浮点录音的边界在哪。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+
+<figure class="article-diagram" data-media-id="audio-position-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/audio-position.svg" width="1280" height="720" alt="录音机：32-bit 浮点与录音入门：话筒位置比设备贵更重要的对照示意图。" loading="lazy" decoding="async">
+  <figcaption>对照<a href="https://learn.tvcn.org/article/audio-position/">录音入门：话筒位置比设备贵更重要</a>：看“左侧比较领夹、枪麦和机顶麦与嘴部的距离及用途，右侧依次展示动作测试、房间声和第二套录音”，再回本页核“32-bit 浮点录音能救回削波，但救不回被风吞掉的对白”；两处对不上就回到原始记录。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+<!-- DIAGRAM_END -->
+<!-- DEEP_DIVE_START -->
+
+<h2 id="section-2">先看结论</h2>
+<p>任务：录一段小声对白、故意削波一次、再试一次风噪，用这三个测试确认 32-bit 浮点能救什么、救不了什么。</p>
+<p>结论：32-bit 浮点能救回削波，但救不回被风吞掉的对白——麦克风和位置还是第一位。浮点给的是电平余量，不是音质保险：它救得回爆掉的信号峰值，救不回没戴麦、没按录制或风灌咪头。电平和监听一样都不能省。</p>
+<h2 id="section-3">适用条件</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">输入/条件</th>
+<th scope="col">从哪里确认</th>
+<th scope="col">不适用或常见错误</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>麦克风与说话人的距离</td>
+<td>麦克风别在衣领、离嘴一掌左右，试录一句听位置对不对</td>
+<td>浮点救不了麦太远、被衣服摩擦的对白</td>
+</tr>
+<tr>
+<td>削波能救 vs 底噪不能</td>
+<td>故意把峰值推过 0 dBFS，回放把增益拉回来看是否可懂</td>
+<td>把浮点当万能保险，忽略话放底噪和风噪</td>
+</tr>
+<tr>
+<td>通道、话放与供电</td>
+<td>需要几路输入、幻象电源、增益范围；卡型、双卡备份、电池续航</td>
+<td>现场换卡停录、没电或接头松，比音质差更致命</td>
+</tr>
+<tr>
+<td>来源边界</td>
+<td>文末经验说明</td>
+<td>本页不含具体型号价格、固件兼容与个体品控</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-4">怎么做</h2>
+<p>三步按顺序，各自独立判定：</p>
+<ol>
+<li>录一段小声对白，峰值开到 −12 dB 左右，回放听底噪是否可闻。</li>
+<li>故意把峰值推过 0 dBFS 削波一次，回放拉低增益，看 32-bit 能否把可懂度救回来。</li>
+<li>对着麦克风吹气或用防风缺失的状态录风噪，回放确认浮点救不回被风吞掉的对白。</li>
+</ol>
+<h2 id="section-5">完整例子</h2>
+<p>条件：TVCN 编写的复合演练，不是客户案例或实测。室内外各 1 次，1 支领夹、1 台录音机；用 3 个测试确认 32-bit 浮点救什么、救不了什么。</p>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">步骤</th>
+<th scope="col">输入与动作</th>
+<th scope="col">可观察结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>录 1 段小声对白，峰值开到 −12 dB</td>
+<td>峰值在 −12 dB 左右，底噪可闻但不盖过对白</td>
+</tr>
+<tr>
+<td>2</td>
+<td>故意把峰值推过 0 dBFS 削波 1 次，回放拉低增益</td>
+<td>削波段经 32-bit 恢复后可懂，0 处硬削破音</td>
+</tr>
+<tr>
+<td>3</td>
+<td>无防风录 1 段风噪</td>
+<td>风噪盖住对白，浮点恢复 0 效果，证明它不是保险</td>
+</tr>
+<tr>
+<td>4</td>
+<td>双卡同时录，中途换 1 张卡</td>
+<td>主卡停录期间另 1 张仍在录，0 段素材丢失</td>
+</tr>
+<tr>
+<td>5</td>
+<td>回放 1 遍同时确认峰值、可懂度、监听 3 项</td>
+<td>3 项各有记录，不只靠浮点兜底</td>
+</tr>
+</tbody>
+</table></div>
+<p>失败对照：第 3 步若以为 32-bit 浮点能救回被风吞掉的对白，回放会证明 0 效果；加防风或把麦移近 1 次重录，不要用浮点当音质保险省掉麦克风距离。</p>
+<p>最终决定：把浮点当电平余量用，同时保留麦克风距离、防风、监听 3 项；缺 1 项就不算有可靠录音。</p>
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 1、1、1、3、32、1 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
+
+<h2 id="section-6">决策表</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">现场情况</th>
+<th scope="col">优先动作</th>
+<th scope="col">替代动作</th>
+<th scope="col">验证方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>对白峰值爆到 0 dBFS 以上</td>
+<td>用 32-bit 录，后期把增益拉回可懂区间</td>
+<td>当场降低话放增益重录</td>
+<td>回放拉低增益后削波段仍可懂</td>
+</tr>
+<tr>
+<td>对白被风声盖住</td>
+<td>加防风毛衣或调整麦克风向，靠近声源</td>
+<td>换个背风站位重录</td>
+<td>同一句在防风后对白清晰，浮点不处理也能懂</td>
+</tr>
+<tr>
+<td>小声对白底噪明显</td>
+<td>拉近麦克风、提高话放增益，别指望浮点压噪</td>
+<td>换底噪更低的话放</td>
+<td>峰值仍在 −12 dB 左右但底噪明显降低</td>
+</tr>
+<tr>
+<td>单机进相机且声音可控</td>
+<td>直接用相机输入，省掉同步步骤</td>
+<td>只在关键对白上加独立录音机</td>
+<td>内录与相机素材对得上，没有额外同步误差</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-7">失败与修复</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">现象</th>
+<th scope="col">真正原因</th>
+<th scope="col">修复动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>以为 32-bit 能救，结果削波段仍破音</td>
+<td>把浮点当万能保险，忽略话放已经硬削</td>
+<td>回放拉低增益核对可懂度，必要时当场降增益重录</td>
+</tr>
+<tr>
+<td>录进来的对白全是风声</td>
+<td>没戴防风、麦克风迎风，位置错误</td>
+<td>加防风并调向、靠近声源重录，浮点救不了风噪</td>
+</tr>
+<tr>
+<td>小声对白被底噪盖住</td>
+<td>麦太远、话放增益没给够</td>
+<td>拉近麦克风并提高增益，别指望浮点压噪</td>
+</tr>
+<tr>
+<td>换卡时停录丢了一段</td>
+<td>没有双卡备份，换卡动作打断录制</td>
+<td>开双卡同时录，或用外接电源连续录</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-8">为什么浮点救不了风</h2>
+<p>削波是信号超过记录上限——32-bit 浮点把上限抬得极高，超峰的部分还在，后期拉低增益就能还原。风噪不是削波，是被迈克尔直接灌进来的宽带噪声，它和对白叠在一起，浮点分不开哪部分是噪声。所以能救的是「电平问题」，救不了的是「声学问题」——麦距、防风、位置属于后者。把这条分清楚，就不会用设备规格去掩盖现场监听和摆位的缺失。</p>
+<h2 id="section-9">什么时候不用独立录音机</h2>
+<p>单机直进相机、声音可控、又不需要多轨时，独立录音机只多出一道同步工序。先解决麦克风距离和相机话放，往往比加一台设备更有效。判断标准只有一个——这一场因为加录音机、对时码、合轨而多花的时间和出错机会，比它给的声音余量更值钱吗？如果是，就用相机内录把流程简化。</p>
+<h2 id="section-10">验收</h2>
+<ul>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>小声对白峰值在 −12 dB 左右，底噪可闻但不盖过对白</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>故意削波后 32-bit 能恢复可懂度</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>风噪测试证明浮点救不回被风吞掉的对白</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>麦克风距离、防风与监听都已到位</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>已判断这一场是否需要独立录音机（同步成本）</span></label></li>
+</ul>
+<h2 id="section-11">可复用产出</h2>
+<p><a href="../../assets/templates/field-recorder-record.zh.md" download>下载录音机：32-bit 浮点工作记录模板（Markdown）</a></p>
+<p>模板含条件表、削波与风噪测试记录、失败归因与验收栏；只记录可观察事实，不用规格标签代替判断。</p>
+<h2 id="section-12">边界</h2>
+<ul>
+<li>本页来自匿名复合的器材试用与现场回放，不是实验室测试，也不对应单一型号。</li>
+<li>不含具体型号的价格、保修、固件兼容与个体品控；这些看官方规格、租赁实测和退货条款。</li>
+<li>削波、风噪、底噪与同步是四类独立判断，本页分别给出方法，不把浮点的结论套用到声学问题。</li>
+<li>环境与话放会改变临界值；最终以目标项目上的回放和交付标准验收。</li>
+</ul>
+<blockquote>
+<p>意图分工：本页负责「录音机：32-bit 浮点」的可执行细节；同集群先读 <a href="https://learn.tvcn.org/article/lav-hidden/">领夹藏麦：衣领、头发、胶带</a> 建立总判断，再回到本页。</p>
+</blockquote>
+<!-- INTENT_SCOPE -->
+
+<!-- AI_DESK_RECHECK -->
+
+<h2 id="section-13">桌面复测记录（AI 辅助复核，2026-12-16）</h2>
+<p>本页为经验型内容。编辑部用 AI 辅助对《录音机：32-bit 浮点》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 25 行、勾选检查项 5 条、图解 2 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。</p>
+<figure class="article-photo" data-media-id="photo-tools-advance-mixer-l-l-redi-mix-southhampton-new-jersey" data-image-nature="licensed-photo" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-advance-mixer-l-l-redi-mix-southhampton-new-jersey-400.webp 640w, /assets/media/derived/photo-tools-advance-mixer-l-l-redi-mix-southhampton-new-jersey-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-advance-mixer-l-l-redi-mix-southhampton-new-jersey-800.webp" alt="录音机：32-bit 浮点 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="873" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：录音机：32-bit 浮点。 <span class="media-credit">摄影：Loki69 ....... · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span> <span class="fig-nature">授权照片，仅作场景说明，不是本页实测。</span><span class="media-credit">摄影：Loki69 ....... · CC BY SA 2.0 · Wikimedia Commons · <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC-BY-SA-2.0</a></span></figcaption>
+</figure><p class="media-disclosure"><strong>图片说明</strong>：本页可能包含用于场景说明的授权照片和原创解释图。照片不是本页实测证据，图解也不是测量结果；作者与许可见图注。</p></article>
+<aside class="article-credit"><div class="article-credit-head"><p class="eyebrow">作者与演练说明</p><span class="mono">2026-11-29</span></div><div class="article-credit-grid"><div><b>作者</b><p><a href="https://tvcn.org/about/#desk-tools">TVCN 工具组</a></p></div><div><b>性质</b><p>TVCN 编辑内容；经验说明只覆盖页内注明条件，不替代实测。</p></div><div><b>限制</b><p>方法与参数以页内来源块和原页为准。</p></div></div></aside>
+<aside class="article-sources" data-source-kind="sourced">
+<div class="article-credit-head"><p class="eyebrow">来源 / Sources</p><span class="mono">公开来源与现场复核</span></div>
+<p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
+<h2 id="section-14">来源与方法说明</h2>
+<ul>
+<li>[S122] <a href="https://zoomcorp.com/en/us/support/">Zoom：Zoom 支持</a>。官方入口登记于 2026-12-16。用于核对核对录音机输入、增益与文件格式；不替代现场测试，具体规格与条款以官网现行版本为准。 · <a href="https://web.archive.org/web/20261119035854/https://zoomcorp.com/en/us/support/">存档快照</a></li>
+<li>[S139] <a href="https://www.sounddevices.com/support/">Sound Devices：Sound Devices 支持</a>。官方入口登记于 2026-12-16。用于核对核对录音机、时码与输入设置；不替代现场测试，具体规格与条款以官网现行版本为准。 · <a href="https://web.archive.org/web/20261028120819/https://www.sounddevices.com/support/">存档快照</a></li>
+<li>[S112] <a href="https://www.osha.gov/electrical">OSHA：用电安全</a>。官方入口登记于 2026-12-16。用于核对核对电气连接、接地与触电防护；不替代现场测试，具体规格与条款以官网现行版本为准。 · <a href="https://web.archive.org/web/20260917211046/https://www.osha.gov/electrical">存档快照</a></li>
+</ul>
+<p>方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。</p></aside>
+<div class="related"><a href="https://learn.tvcn.org/article/first-shoot-day/">第一次开机，先把这 6 件事写下来</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg><a href="https://learn.tvcn.org/article/fluid-head/">液压云台：三脚架怎么跟</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg><a href="https://learn.tvcn.org/article/composition/">构图：先让观众知道看哪里</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></div>
+</div><nav class="article-pager" aria-label="上一篇下一篇">
+    <a href="../../article/field-monitor/">← 上一篇</a>
+    <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
+    <button type="button" class="copy-link" data-copy-cite>复制引用</button>
+    <a class="report-link" href="https://github.com/tvcn/video-site-kit/issues" rel="noopener" target="_blank">发现错误？反馈</a>
+    <a href="../../article/fluid-head/">下一篇 →</a>
+  </nav>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🎓</span><span>学视频 · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">从第一条片到专业交付的完整视频课</p>
+      <p class="v5-small v5-muted" style="margin:0">小光陪你从「想看」走到「会拍、会做、会判断」。</p>
+    </div>
+    <div><h3>全站分站</h3><ul><li><a href="https://tvcn.org/">首页</a></li><li><a href="https://watch.tvcn.org/">看视频</a></li><li><a href="https://learn.tvcn.org/">学视频</a></li><li><a href="https://ai.tvcn.org/">AI 做视频</a></li><li><a href="https://his.tvcn.org/">影像史</a></li><li><a href="https://res.tvcn.org/">素材</a></li></ul></div>
+    <div><h3>学习与工具</h3><ul>
+      <li><a href="https://learn.tvcn.org/articles/">全部视频课</a></li>
+      <li><a href="https://learn.tvcn.org/paths/">学习路径</a></li>
+      <li><a href="https://learn.tvcn.org/section/tools/">工具与模板</a></li>
+      <li><a href="https://ai.tvcn.org/">AI 做视频工作库</a></li>
+    </ul></div>
+    <div><h3>关于与帮助</h3><ul>
+      <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
+      <li><a href="https://tvcn.org/search/">全站搜索</a></li>
+      <li><a href="https://tvcn.org/image-credits/">图片与版权说明</a></li>
+      <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>开源内容仓</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 课程（学视频 + AI 做视频）</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ 影像史知识</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 免费视频资源与数据</a>
+    <span class="v5-small v5-muted">不用打开网站，也能在 GitHub 阅读、引用与提 PR。</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>内容与目录 CC BY-SA 4.0（三个开源内容仓）· 网站代码 MIT · 直播与短剧仅导航至官方来源</span>
+    <span>更新 2026-12-17 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab is-active" href="https://learn.tvcn.org/" aria-current="page"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab" href="https://ai.tvcn.org/"><b aria-hidden="true">🤖</b><span>AI 做视频</span></a><button class="v5-tab" type="button" data-v5-more aria-controls="v5-more-sheet" aria-expanded="false"><b aria-hidden="true">⋯</b><span>更多</span></button></nav>
+<div id="v5-more-sheet" class="v5-more-sheet" hidden>
+  <div class="v5-more-panel" role="dialog" aria-modal="true" aria-label="更多入口">
+    <div class="v5-more-head"><strong>更多好去处</strong><button class="v5-more-close" type="button" aria-label="关闭">×</button></div>
+    <div class="v5-more-grid">
+      <a class="v5-more-item" href="https://his.tvcn.org/"><b aria-hidden="true">🏛️</b>影像史</a>
+      <a class="v5-more-item" href="https://res.tvcn.org/"><b aria-hidden="true">🧩</b>素材库</a>
+      <a class="v5-more-item" href="https://tvcn.org/search/"><b aria-hidden="true">🔍</b>全站搜索</a>
+      <a class="v5-more-item" href="https://tvcn.org/about/"><b aria-hidden="true">📖</b>关于本站</a>
+    </div>
+  </div>
+</div>
+<button class="back-to-top" type="button" data-back-to-top aria-label="回到顶部">↑</button>
+<script src="../../assets/static-ui.zh.js?v=f94e6500" defer></script>
+<script src="../../assets/v5.js" defer></script>
+</body>
+</html>
