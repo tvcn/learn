@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
+<title>案例复盘：播客视频化与竖屏切片 · TVCN 学视频</title>
+<meta name="description" content="一次播客视频化与竖屏切片的现场复盘：1 期 60 分钟播客、8 条竖屏切片，含三步方法、具体数字、失败记录与检查清单。">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="canonical" href="https://learn.tvcn.org/article/case-podcast-vertical/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="案例复盘：播客视频化与竖屏切片 · TVCN 学视频">
+<meta property="og:description" content="一次播客视频化与竖屏切片的现场复盘：1 期 60 分钟播客、8 条竖屏切片，含三步方法、具体数字、失败记录与检查清单。">
+<meta property="og:url" content="https://learn.tvcn.org/article/case-podcast-vertical/">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"案例复盘：播客视频化与竖屏切片","description":"一次播客视频化与竖屏切片的现场复盘：1 期 60 分钟播客、8 条竖屏切片，含三步方法、具体数字、失败记录与检查清单。","inLanguage":"zh-CN","mainEntityOfPage":"https://learn.tvcn.org/article/case-podcast-vertical/","url":"https://learn.tvcn.org/article/case-podcast-vertical/","dateModified":"2026-12-18","datePublished":"2026-12-18","author":{"@type":"Organization","name":"TVCN Editorial"},"publisher":{"@type":"Organization","@id":"https://tvcn.org/#organization","name":"TVCN","url":"https://tvcn.org/"},"image":"https://learn.tvcn.org/assets/og-cover.jpg"}</script>
+<link rel="stylesheet" href="../../assets/tokens.css">
+<link rel="stylesheet" href="../../assets/article.css">
+<link rel="stylesheet" href="../../assets/reading.css">
+<link rel="stylesheet" href="../../assets/v5.css">
+<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
+
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://learn.tvcn.org/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://learn.tvcn.org/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://learn.tvcn.org/feed.json">
+</head>
+<body class="v5-page v5-standalone v5-site-learn static-page">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="../../" aria-label="TVCN 学视频 首页">
+      <span class="v5-brand-badge" aria-hidden="true">🎓</span>
+      <span class="v5-brand-text">学视频<small>TVCN · 从第一条片到专业交付的完整视频课</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="全站导航"><a class="v5-nav-link" href="https://tvcn.org/"><span aria-hidden="true">☀</span>首页</a><a class="v5-nav-link" href="https://watch.tvcn.org/"><span aria-hidden="true">📺</span>看视频</a><a class="v5-nav-link" href="https://learn.tvcn.org/" aria-current="page"><span aria-hidden="true">🎓</span>学视频</a><a class="v5-nav-link" href="https://ai.tvcn.org/"><span aria-hidden="true">🤖</span>AI 做视频</a><a class="v5-nav-link" href="https://his.tvcn.org/"><span aria-hidden="true">🏛️</span>影像史</a><a class="v5-nav-link" href="https://res.tvcn.org/"><span aria-hidden="true">🧩</span>素材</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/search/" aria-label="搜索全站"><span aria-hidden="true">🔍</span><span class="v5-pill-label">搜索</span></a>
+      <a class="v5-pill-btn lang-btn" href="../../en/article/case-podcast-vertical/" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="切换明暗"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">明暗</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="wrap" data-content-v2="1">
+<div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="../../section/start/">入门与路线</a><span>/</span><span>案例复盘：播客视频化与竖屏切片</span></div>
+<div class="v5-lesson-bar" data-v5-lesson>
+  <a href="../../section/start/">← 🌱 入门与路线</a>
+  <span class="v5-tag">入门友好</span>
+  <span class="v5-small v5-muted">约 8 分钟 · 案例</span>
+  <span class="v5-lesson-tools"><a href="https://learn.tvcn.org/article/method-phone-only/">🧰 只有手机</a><a href="https://learn.tvcn.org/article/tool-card-basic-kit/">🧰 最低设备组合</a><a href="https://learn.tvcn.org/article/method-ai-rights/">🧰 AI 素材与商用权利核对</a><a href="https://learn.tvcn.org/article/method-first-idea/">🧰 只有一个模糊想法</a></span>
+</div>
+<header class="article-hero"><p class="eyebrow">入门与路线 / 案例</p><h1>案例复盘：播客视频化与竖屏切片</h1><p class="article-deck">一次播客视频化与竖屏切片的现场复盘：1 期 60 分钟播客、8 条竖屏切片，含三步方法、具体数字、失败记录与检查清单。</p><div class="article-meta"><span>案例 · 入门友好</span><span>TVCN Editorial</span><span>最后核对 2026-12-18</span></div></header>
+<nav class="article-toc" aria-label="本文目录" data-collapsed="false"><div class="toc-head"><span class="toc-label">本文目录</span><div class="toc-tools" role="group" aria-label="阅读设置"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="缩小字号">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="默认字号">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="放大字号">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">收起目录</button></div></div><ol><li><a href="#section-1">先看结论</a></li><li><a href="#section-2">三步执行法</a></li><li><a href="#section-3">具体算例</a></li><li><a href="#section-4">决策表</a></li><li><a href="#section-5">常见失败与误读</a></li><li><a href="#section-6">检查清单</a></li><li><a href="#section-7">来源与延伸阅读</a></li></ol></nav>
+<article class="article-body"><p>这个“播客视频化与竖屏切片”案例的现场条件是 1 期 60 分钟播客、8 条竖屏切片。团队把机位和镜头表压在一页纸上，用编号卡记录每条素材，先保住 3 个关键时刻，再交付8 条竖屏切片。</p>
+<h2 id="section-1">先看结论</h2>
+<p>结论：先保住 开场钩子、嘉宾回答、结论落点 这 3 个关键段落，再考虑额外镜头，镜头表就是交付契约。边界也很清楚：这套流程适合小型单场景拍摄，不适合需要专职录音师或 4 台以上机位的多日项目。</p>
+<figure class="article-diagram" data-media-id="case-case-podcast-vertical-flow" data-image-nature="editorial-illustration">
+<figcaption>流程：先锁定 3 个必保段落，录备份声音，再导出并抽检交付。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+<h2 id="section-2">三步执行法</h2>
+<ol>
+<li>把 开场钩子、嘉宾回答、结论落点 三个必保段落写进 1 张镜头表，标出每个段落的机位。</li>
+<li>录 30 秒环境声，检查电平峰值在 -12 dBFS，每个关键段落拍 1 条备份。</li>
+<li>导出母版，在 2 个播放器上检查 3 个关键片段，再按文件名和版本记录交付8 条竖屏切片。</li>
+</ol>
+<h2 id="section-3">具体算例</h2>
+<p>例如在 1 期 60 分钟播客、8 条竖屏切片 的条件下，团队用前 70% 的时间完成了 3 个关键段落，为 嘉宾回答 多留了 1 条备份，经过 2 次检查后交付8 条竖屏切片。本案例最典型的失败是横版裁竖版时切掉字幕和下巴，结果多花了 3 小时返工才赶上交付。</p>
+<h2 id="section-4">决策表</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">段落</th><th scope="col">必保镜头</th><th scope="col">失败时怎么补</th></tr>
+</thead>
+<tbody>
+<tr><td>开场钩子</td><td>机位全景 10 秒</td><td>用 6 秒备份镜头</td></tr>
+<tr><td>嘉宾回答</td><td>近景加声音检查</td><td>切到备份录音机</td></tr>
+<tr><td>结论落点</td><td>反应镜头加细节</td><td>复用彩排那条</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-5">常见失败与误读</h2>
+<p>常见失败包括：横版裁竖版时切掉字幕和下巴、没有备份声音、镜头表没算转场时间。一个常见误读是“多拍就能补回漏掉的关键段落”；在 3 个必保段落通过前，不要急着加器材或补空镜。</p>
+<h2 id="section-6">检查清单</h2>
+<ul>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>开机前确认 3 个关键段落和机位。</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>录 30 秒环境声并测试备份录音链路。</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>导出前备份存储卡并抽检 3 个关键片段。</span></label></li>
+</ul>
+<h2 id="section-7">来源与延伸阅读</h2></article>
+<aside class="article-credit"><div class="article-credit-head"><p class="eyebrow">作者与编写说明</p><span class="mono">2026-12-18</span></div><div class="article-credit-grid"><div><b>作者</b><p>TVCN Editorial</p></div><div><b>性质</b><p>TVCN 编辑内容；公开来源用于核对术语、规范与方法边界，具体条款以来源页现行版本为准。</p></div><div><b>限制</b><p>方法与参数以页内来源块和原页为准；条件变化时请按验收清单复测。</p></div></div></aside>
+<aside class="article-sources" data-source-kind="sourced">
+<div class="article-credit-head"><p class="eyebrow">来源说明 / Sources</p><span class="mono">公开来源与现场复核</span></div>
+<p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
+<ul>
+<li>[S16] <a href="https://www.bbc.co.uk/editorialguidelines/" target="_blank" rel="noopener">BBC 编辑准则</a> — 用于伦理与同意流程核对，2026-12-18 访问。</li>
+<li>[S42] <a href="https://www.w3.org/WAI/media/av/" target="_blank" rel="noopener">W3C 媒体无障碍指南</a> — 用于无障碍与交付检查，2026-12-18 访问。</li>
+</ul>
+</aside>
+
+</div>
+<nav class="article-pager" aria-label="上一篇下一篇">
+    <a href="../../article/case-school-sports-rain/">← 上一篇</a>
+    <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
+    <button type="button" class="copy-link" data-copy-cite>复制引用</button>
+    <a class="report-link" href="https://github.com/tvcn/video-production-course/issues" rel="noopener" target="_blank">发现错误？反馈</a>
+    <a href="../../article/case-guesthouse-opening/">下一篇 →</a>
+  </nav>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🎓</span><span>学视频 · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">从第一条片到专业交付的完整视频课</p>
+      <p class="v5-small v5-muted" style="margin:0">小光陪你从「想看」走到「会拍、会做、会判断」。</p>
+    </div>
+    <div><h3>全站分站</h3><ul><li><a href="https://tvcn.org/">首页</a></li><li><a href="https://watch.tvcn.org/">看视频</a></li><li><a href="https://learn.tvcn.org/">学视频</a></li><li><a href="https://ai.tvcn.org/">AI 做视频</a></li><li><a href="https://his.tvcn.org/">影像史</a></li><li><a href="https://res.tvcn.org/">素材</a></li></ul></div>
+    <div><h3>学习与工具</h3><ul>
+      <li><a href="https://learn.tvcn.org/articles/">全部视频课</a></li>
+      <li><a href="https://learn.tvcn.org/paths/">学习路径</a></li>
+      <li><a href="https://learn.tvcn.org/section/tools/">工具与模板</a></li>
+      <li><a href="https://ai.tvcn.org/">AI 做视频工作库</a></li>
+    </ul></div>
+    <div><h3>关于与帮助</h3><ul>
+      <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
+      <li><a href="https://tvcn.org/search/">全站搜索</a></li>
+      <li><a href="https://tvcn.org/photos/">真实图片库与版权台账</a></li>
+      <li><a href="https://tvcn.org/image-credits/">历史图片说明</a></li>
+      <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>开源内容仓</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 课程（学视频 + AI 做视频）</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ 影像史知识</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 免费视频资源与数据</a>
+    <span class="v5-small v5-muted">不用打开网站，也能在 GitHub 阅读、引用与提 PR。</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>内容与目录 CC BY-SA 4.0（三个开源内容仓）· 网站代码 MIT · 直播与短剧仅导航至官方来源</span>
+    <span>更新 2026-12-17 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/" aria-label="看视频"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab is-active" href="https://learn.tvcn.org/" aria-current="page" aria-label="学视频"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab" href="https://ai.tvcn.org/" aria-label="AI做视频"><b aria-hidden="true">🤖</b><span>AI做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true">🏛️</b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true">🧩</b><span>素材库</span></a></nav>
+<script src="../../assets/v5.js" defer></script>
+<button class="back-to-top" type="button" data-back-to-top aria-label="回到顶部">↑</button>
+<script src="../../assets/static-ui.zh.js" defer></script>
+<script src="../../assets/calculators.js" defer></script>
+</body>
+</html>
