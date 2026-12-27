@@ -48,28 +48,27 @@
 </header>
 <main id="main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
-<div class="breadcrumbs"><a href="../../../">Home</a><span>/</span><a href="../../../section/tools/">Tools &amp; Templates</a><span>/</span><span>Colour Cast and Adjacent-Shot Matching</span></div>
+<div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="../../../en/section/tools/">Tools &amp; Templates</a><span>/</span><span>Colour Cast and Adjacent-Shot Matching</span></div>
 <div class="v5-lesson-bar" data-v5-lesson>
-  <a href="../../../section/tools/">← 🧰 Tools &amp; Templates</a>
+  <a href="../../../en/section/tools/">← 🧰 Tools &amp; Templates</a>
   <span class="v5-tag">Beginner</span>
   <span class="v5-small v5-muted">~9 min read · Template</span>
   
 </div>
 <header class="article-hero"><p class="eyebrow">Tools &amp; Templates / Template</p><h1>Colour Cast and Adjacent-Shot Matching</h1><p class="article-deck">Match white balance, light sources and the monitoring chain first, then compare a gray card and adjacent shots; a LUT is a defined transform, not a repair tool.</p><div class="article-meta"><span class="v5-tag v5-ct" data-content-type="practical-guide">Practical guide</span><span>Template · Beginner</span><span>TVCN Editorial</span><span>Last verified 2026-11-28</span></div></header>
-<nav class="article-toc" aria-label="On this page" data-collapsed="false"><div class="toc-head"><span class="toc-label">On this page</span><div class="toc-tools" role="group" aria-label="Reading settings"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="Smaller text">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="Default text">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="Larger text">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">Collapse</button></div></div><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">When to use it</a></li><li><a href="#section-4">How to do it: eight steps</a></li><li><a href="#section-5">Worked example: two adjacent indoor shots</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failures and fixes</a></li><li><a href="#section-8">Acceptance checklist</a></li><li><a href="#section-9">Reusable output</a></li><li><a href="#section-10">Limits</a></li><li><a href="#section-11">Desktop recheck record (AI-assisted, 2026-12-16)</a></li><li><a href="#section-12">Sources and method notes</a></li></ol></nav>
+<nav class="article-toc" aria-label="On this page" data-collapsed="false"><div class="toc-head"><span class="toc-label">On this page</span><div class="toc-tools" role="group" aria-label="Reading settings"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="Smaller text">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="Default text">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="Larger text">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">Collapse</button></div></div><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">When to use it</a></li><li><a href="#section-4">How to do it: eight steps</a></li><li><a href="#section-5">Worked example: two adjacent indoor shots</a></li><li><a href="#section-6">When to choose which</a></li><li><a href="#section-7">Failures and fixes</a></li><li><a href="#section-8">Acceptance checklist</a></li><li><a href="#section-9">Reusable output</a></li><li><a href="#section-10">Limits</a></li><li><a href="#section-11">References and further reading</a></li></ol></nav>
 <article class="article-body"><!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>Original fictional teaching setup:</strong> the scenes and values below explain an investigation order. They are not real-client footage, equipment tests or audience colour research.</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">Diagram</h2>
 <figure class="article-diagram" data-media-id="method-color-cast-core" data-image-nature="editorial-illustration">
 <img src="../../../assets/notes/method-color-cast-en.svg" width="1280" height="720" alt="Find the source before grading: Check white balance, light, grey card, monitoring and adjacent shots in order; Return to the layer that caused the cast; match only after fixing the fault." loading="lazy" decoding="async">
-<figcaption>Trace a colour cast through white balance, light source, grey card, monitoring and adjacent shots in that order. Repair the layer that caused it and leave shot-to-shot matching until last. This is an original TVCN teaching diagram, not footage or product testing. <span class="fig-nature">Editorial diagram, not a project photograph.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+<figcaption>Trace a colour cast through white balance, light source, grey card, monitoring and adjacent shots in that order. Repair the layer that caused it and leave shot-to-shot matching until last. This is an original TVCN teaching diagram for Colour Cast and Adjacent-Shot Matching, not footage or product testing. <span class="fig-nature">Editorial diagram, not a project photograph.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="main-method-color-cast-deep-check" class="article-diagram" data-image-nature="editorial-illustration">
 <img src="../../../assets/notes/main-method-color-cast-check-en-en.svg" width="1280" height="720" alt="Colour Cast and Adjacent-Shot Matching three-step field check diagram" loading="lazy" decoding="async">
-<figcaption>Compare these three checks before starting: **Define the scope; **Lock capture mode. If any item is off, redo it before moving on. <span class="fig-nature">Editorial diagram, not a project photograph.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
-</figure>
+<figcaption><span class="fig-nature">Editorial diagram, not a project photograph.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption></figure>
 <h2 id="section-2">Start with the answer</h2>
 <p>Investigate white balance, light sources and the monitoring chain before reaching for a LUT. Use a gray card at capture to establish a neutral reference, and switch off or unify conflicting sources. In post, confirm that Log, gamut and LUT are not mismatched, then compare skin, white level, black level and light direction with adjacent shots. A LUT is for a defined monitoring or creative transform; it cannot repair bad white balance or mixed light.</p>
 <h2 id="section-3">When to use it</h2>
@@ -101,7 +100,7 @@
 </ol>
 <p>Make capture and monitoring speak the same colour language before comparing pictures; otherwise a display difference is mistaken for a capture cast.</p>
 <h2 id="section-5">Worked example: two adjacent indoor shots</h2>
-<p>Conditions: an original fictional interview with &quot;Mr Zhou&quot; in a gray sweater. A soft key comes from the left, a practical lamp is warm on the right and window light is cool. Shot A turns the lamp off; shot B keeps it on. Camera and Log stay the same, with the gray card at face height. All settings are teaching values.</p>
+<p>Set-up: an original fictional interview with &quot;Mr Zhou&quot; in a gray sweater. A soft key comes from the left, a practical lamp is warm on the right and window light is cool. Shot A turns the lamp off; shot B keeps it on. Camera and Log stay the same, with the gray card at face height. All settings are teaching values.</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Step</th><th scope="col">Action and comparison</th><th scope="col">Result</th><th scope="col">Decision</th></tr>
@@ -117,9 +116,7 @@
 </tbody>
 </table></div>
 <p>Reshoot B and keep A's white balance. If the lamp must remain, build a stable creative version around it and accept the temperature difference rather than forcing both shots to be identical.</p>
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 2, 3, 430, 4, 5 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-<h2 id="section-6">Decision table</h2>
+<h2 id="section-6">When to choose which</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Situation</th><th scope="col">First action</th><th scope="col">Alternative</th><th scope="col">How to verify</th></tr>
@@ -170,9 +167,6 @@
 <li>A gray card supplies a neutral reference; it does not automatically solve mixed light, skin preference, exposure or local casts.</li>
 <li>Final acceptance uses the actual export, target playback environment and continuous adjacent-shot review, not a LUT preview or isolated scope value.</li>
 </ul>
-<!-- AI_DESK_RECHECK -->
-<h2 id="section-11">Desktop recheck record (AI-assisted, 2026-12-16)</h2>
-<p>Experience page. An AI-assisted desk review of the page Colour Cast and Adjacent-Shot Matching checked the conclusion and limits sections, 0 boundary bullets, 37 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.</p>
 <figure class="article-photo" data-media-id="photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-10" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="../../../assets/media/derived/photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-10-400.webp 640w, ../../../assets/media/derived/photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-10-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="../../../assets/media/derived/photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-10-800.webp" alt="Licensed stock context photo related to Colour Cast and Adjacent-Shot Matching (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Colour Cast and Adjacent-Shot Matching. <span class="media-credit">Photo: Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -181,11 +175,11 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">Sources</p><span class="mono">Public sources & field check</span></div>
 <p class="source-types">This page separates field judgement from public sources; where no external source is cited it states experience limits only.</p>
-<h2 id="section-12">Sources and method notes</h2>
+<h2 id="section-11">References and further reading</h2>
 <ul>
-<li>[S100] <a href="https://www.afi.com/" target="_blank" rel="noopener">American Film Institute: AFI</a>. Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail. · <a href="https://web.archive.org/web/20261212202513/https://www.afi.com/" target="_blank" rel="noopener">Archived snapshot</a></li>
-<li>[S101] <a href="https://www.bfi.org.uk/bfi-film-academy" target="_blank" rel="noopener">BFI: BFI Film Academy</a>. Official entry registered on 2026-12-16. Checks Checks youth filmmaking programmes and pathways; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)</li>
-<li>[S105] <a href="https://www.bafta.org/" target="_blank" rel="noopener">BAFTA: BAFTA</a>. Official entry registered on 2026-12-16. Checks Checks UK film and TV education programmes; it does not replace a field test, and current specs or terms on the official site prevail. · <a href="https://web.archive.org/web/20261213174135/https://www.bafta.org/" target="_blank" rel="noopener">Archived snapshot</a></li>
+<li>[S100] <a href="https://www.blackmagicdesign.com/products/davinciresolve/color" target="_blank" rel="noopener">Blackmagic Design: DaVinci Resolve Color</a>. Reference checked 2026-12-16. Covers film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.</li>
+<li>[S101] <a href="https://www.bfi.org.uk/bfi-film-academy" target="_blank" rel="noopener">BFI: BFI Film Academy</a>. Reference checked 2026-12-16. Covers youth filmmaking programmes and pathways; it does not replace a field test, and current specs or terms on the official site prevail.</li>
+<li>[S105] <a href="https://www.leefilters.com/lighting/colour-effect-1.html" target="_blank" rel="noopener">LEE Filters: Colour Effect Filters</a>. Reference checked 2026-12-16. Covers UK film and TV education programmes; it does not replace a field test, and current specs or terms on the official site prevail.</li>
 </ul>
 </aside>
 

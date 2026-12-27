@@ -48,82 +48,47 @@
 </header>
 <main id="main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
-<div class="breadcrumbs"><a href="../../../">Home</a><span>/</span><a href="../../../section/post/">Editing &amp; Post</a><span>/</span><span>Immersive mix to stereo: three steps so 5.1 does not collapse</span></div>
+<div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="../../../en/section/post/">Editing &amp; Post</a><span>/</span><span>Immersive mix to stereo: three steps so 5.1 does not collapse</span></div>
 <div class="v5-lesson-bar" data-v5-lesson>
-  <a href="../../../section/post/">← ✂️ Editing &amp; Post</a>
+  <a href="../../../en/section/post/">← ✂️ Editing &amp; Post</a>
   <span class="v5-tag">Intermediate</span>
   <span class="v5-small v5-muted">~9 min read · Article</span>
   
 </div>
 <header class="article-hero"><p class="eyebrow">Editing &amp; Post / Article</p><h1>Immersive mix to stereo: three steps so 5.1 does not collapse</h1><p class="article-deck">Downmixing 5.1 to stereo starts with dialogue: anchor dialogue in the centre, fold surrounds with a dedicated downmix meter, cross over low end at 80Hz and trim the LFE about 3dB relative to the 5.1 mix.</p><div class="article-meta"><span class="v5-tag v5-ct" data-content-type="practical-guide">Practical guide</span><span>Article · Intermediate</span><span>TVCN editors</span><span>Last verified 2026-12-16</span></div></header>
-<nav class="article-toc" aria-label="On this page" data-collapsed="false"><div class="toc-head"><span class="toc-label">On this page</span><div class="toc-tools" role="group" aria-label="Reading settings"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="Smaller text">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="Default text">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="Larger text">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">Collapse</button></div></div><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">When to use it</a></li><li><a href="#section-4">How to do it</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Deep read: limits and re-check</a></li><li><a href="#section-9">Acceptance</a></li><li><a href="#section-10">Same-site next reads</a></li></ol></nav>
-<article class="article-body"><!-- DEEP_DIVE_START -->
-<p>Task: for Immersive mix to stereo: three steps so 5.1 does not collapse, Downmixing 5.1 to stereo protects three things: centred dialogue, surrounds folded about 3dB lower and LFE below 80Hz added to left and right at a 0.5 coefficient with phase checked. Read it to run four steps and recompute one numeric example.</p>
-<!-- DIAGRAM_START -->
+<nav class="article-toc" aria-label="On this page" data-collapsed="false"><div class="toc-head"><span class="toc-label">On this page</span><div class="toc-tools" role="group" aria-label="Reading settings"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="Smaller text">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="Default text">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="Larger text">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">Collapse</button></div></div><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Scope and limits</a></li><li><a href="#section-4">How to do it</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Acceptance</a></li><li><a href="#section-7">Same-site next reads</a></li></ol></nav>
+<article class="article-body"><!-- DIAGRAM_START -->
 <h2 id="section-1">Diagram</h2>
 <figure data-media-id="post-dolby-atmos-stereo-core" class="article-diagram" data-image-nature="editorial-illustration">
 <img src="../../../assets/notes/cr-post-dolby-atmos-stereo-en-en.svg" width="1280" height="720" alt="Four-step check diagram for Immersive mix to stereo: three steps so 5.1 does not collapse" loading="lazy" decoding="async">
-<figcaption>See 5.1 to stereo: dialogue centred at 0.707, surrounds trimmed 3dB and LFE below 80Hz added at 0.5, auditioned on three devices. <span class="fig-nature">Editorial diagram, not a project photograph.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+<figcaption>The diagram lays out Immersive mix to stereo: three steps so 5.1 does not collapse as a working sequence: first, Check stems: group dialogue, music, effects, surrounds and LFE, confirming the 5.1 master keeps dialogue mainly in the centre; next, Centre dialogue: fold centre to left and right at about 0.707 each, hold dialogue 4-6dB above music and prevent panning from pulling speech off centre. <span class="fig-nature">Editorial diagram, not a project photograph.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="post-post-dolby-atmos-stereo-deep-check" class="article-diagram" data-image-nature="editorial-illustration">
 <img src="../../../assets/notes/post-post-dolby-atmos-stereo-check-en-en.svg" width="1280" height="720" alt="Immersive mix to stereo: three steps so 5.1 does not collaps three-step field check diagram" loading="lazy" decoding="async">
-<figcaption>Compare these three checks before starting: Check stems; Centre dialogue. If any item is off, redo it before moving on. <span class="fig-nature">Editorial diagram, not a project photograph.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
-</figure>
+<figcaption><span class="fig-nature">Editorial diagram, not a project photograph.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption></figure>
 <h2 id="section-2">Start with the answer</h2>
-<p>Answer: Downmixing 5.1 to stereo protects three things: centred dialogue, surrounds folded about 3dB lower and LFE below 80Hz added to left and right at a 0.5 coefficient with phase checked.</p>
-<h2 id="section-3">When to use it</h2>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">Condition</th><th scope="col">How to confirm</th><th scope="col">Not suitable</th></tr>
-</thead>
-<tbody>
-<tr><td>Creators and producers working on Immersive mix to stereo: three steps so 5.1 does not collapse</td><td>Follow the four steps and recompute the worked example</td><td>Legal advice or hardware repair beyond this page</td></tr>
-<tr><td>About 300 seconds with Immersive mix to stereo: three steps so 5.1 does not collapse</td><td>Recalculate inputs, formula and retest from the example</td><td>Projects without baseline inputs or a way to retest</td></tr>
-</tbody>
-</table></div>
+<p><strong>Downmixing 5.1 to stereo protects three things: centred dialogue, surrounds folded about 3dB lower and LFE below 80Hz added to left and right at a 0.5 coefficient with phase checked.</strong></p>
+<h2 id="section-3">Scope and limits</h2>
+<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
 <h2 id="section-4">How to do it</h2>
-<ol>
-<li>Check stems: group dialogue, music, effects, surrounds and LFE, confirming the 5.1 master keeps dialogue mainly in the centre.</li>
-<li>Centre dialogue: fold centre to left and right at about 0.707 each, hold dialogue 4-6dB above music and prevent panning from pulling speech off centre.</li>
-<li>Surrounds and low end: fold surrounds at -3dB, low-pass LFE at 80Hz, add at 0.5 to left and right and confirm phase alignment with the mains.</li>
-<li>Audition two versions: listen once on monitors, headphones and a phone speaker each; check intelligible speech, controlled bass and still-readable surround effects.</li>
-</ol>
-<a href="../../../assets/templates/post-dolby-atmos-stereo-record.en.md" download>Download the record template (Markdown)</a>
+<ol><li>Check stems: group dialogue, music, effects, surrounds and LFE, confirming the 5.1 master keeps dialogue mainly in the centre.</li><li>Centre dialogue: fold centre to left and right at about 0.707 each, hold dialogue 4-6dB above music and prevent panning from pulling speech off centre.</li><li>Surrounds and low end: fold surrounds at -3dB, low-pass LFE at 80Hz, add at 0.5 to left and right and confirm phase alignment with the mains.</li><li>Audition two versions: listen once on monitors, headphones and a phone speaker each; check intelligible speech, controlled bass and still-readable surround effects.</li></ol>
 <h2 id="section-5">Worked example</h2>
-<p>Conditions: dialogue peak -6dBFS, music -12dBFS, surrounds -15dBFS. Recalc: dialogue to music gap is -6 minus -12 = 6dB, at the top of the 4-6dB band; surrounds at -3dB become -18dBFS; LFE at 0.5 adds about -6dB; audition once on three devices, three rounds. Retest: log one intelligibility result per round and deliver only if all three pass.</p>
-<h2 id="section-6">Decision table</h2>
+<p>Set-up: dialogue peak -6dBFS, music -12dBFS, surrounds -15dBFS. Recalc: dialogue to music gap is -6 minus -12 = 6dB, at the top of the 4-6dB band; surrounds at -3dB become -18dBFS; LFE at 0.5 adds about -6dB; audition once on three devices, three rounds. Retest: log one intelligibility result per round and deliver only if all three pass.</p>
+<h2 id="section-6">Acceptance</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
-<tr><th scope="col">Situation</th><th scope="col">First action</th><th scope="col">How to verify</th></tr>
+<tr><th scope="col">Check</th><th scope="col">Pass signal</th><th scope="col">Record</th></tr>
 </thead>
 <tbody>
-<tr><td>Immersive mix to stereo: three steps so 5.1 does not collapse step 1: Check stems: group dialogue, music, effects, surrounds and LFE, confir drifts off target</td><td>Stop at step 1, check inputs and logged evidence before continuing</td><td>Redo step 1 and record one recomputable result</td></tr>
-<tr><td>Immersive mix to stereo: three steps so 5.1 does not collapse step 2: Centre dialogue: fold centre to left and right at about 0.707 each, ho drifts off target</td><td>Stop at step 2, check inputs and logged evidence before continuing</td><td>Redo step 2 and record one recomputable result</td></tr>
-<tr><td>Immersive mix to stereo: three steps so 5.1 does not collapse step 3: Surrounds and low end: fold surrounds at -3dB, low-pass LFE at 80Hz, a drifts off target</td><td>Stop at step 3, check inputs and logged evidence before continuing</td><td>Redo step 3 and record one recomputable result</td></tr>
-<tr><td>Immersive mix to stereo: three steps so 5.1 does not collapse step 4: Audition two versions: listen once on monitors, headphones and a phone drifts off target</td><td>Stop at step 4, check inputs and logged evidence before continuing</td><td>Redo step 4 and record one recomputable result</td></tr>
+<tr><td>Check 1</td><td>Check stems: group dialogue, music, effects, surrounds and LFE, confirming the 5.1 master keeps dialogue mainly in the centre.</td><td>Pass / fail, with date</td></tr>
+<tr><td>Check 2</td><td>Centre dialogue: fold centre to left and right at about 0.707 each, hold dialogue 4-6dB above music and prevent panning from pulling speech off centre.</td><td>Pass / fail, with date</td></tr>
+<tr><td>Check 3</td><td>Surrounds and low end: fold surrounds at -3dB, low-pass LFE at 80Hz, add at 0.5 to left and right and confirm phase alignment with the mains.</td><td>Pass / fail, with date</td></tr>
+<tr><td>Check 4</td><td>Audition two versions: listen once on monitors, headphones and a phone speaker each; check intelligible speech, controlled bass and still-readable surround effects.</td><td>Pass / fail, with date</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-7">Failure and fix</h2>
-<ul>
-<li>Symptom: Check stems: group dialogue, music, effects, surrounds and L leaves no checkable record; Cause: Step 1 inputs and criteria were skipped; Fix: Redo step 1 with one input, one calculation and one retest.</li>
-<li>Symptom: Centre dialogue: fold centre to left and right at about 0.70 leaves no checkable record; Cause: Step 2 inputs and criteria were skipped; Fix: Redo step 2 with one input, one calculation and one retest.</li>
-<li>Symptom: Surrounds and low end: fold surrounds at -3dB, low-pass LFE  leaves no checkable record; Cause: Step 3 inputs and criteria were skipped; Fix: Redo step 3 with one input, one calculation and one retest.</li>
-</ul>
-<h2 id="section-8">Deep read: limits and re-check</h2>
-<p>The first decision-table row describes &quot;Immersive mix to stereo: three steps so 5.1 does not collapse step 1: Check stems: group dialogue, music, effects, surrounds and LFE, confir drifts off target&quot;, with &quot;Stop at step 1, check inputs and logged evidence before continuing&quot; as the first action and &quot;Redo step 1 and record one recomputable result&quot; as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.</p>
-<p>The typical failure on this page is &quot;Skipping the input and scope check in step one and going straight to execution&quot;. Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with &quot;Step 1 done: Check stems: group dialogue, music, effects, surrounds and LFE, confirming the 5.1 master keeps dialogue mainly in the centre.&quot; and note the date, conditions and observed result while running &quot;Check stems: group dialogue, music, effects, surrounds and LFE, confirming the 5.1 master keeps dialogue mainly in the centre.&quot;. If any of the three items does not match, return to step one and write down why.</p>
-<h2 id="section-9">Acceptance</h2>
-<ul>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Step 1 done: Check stems: group dialogue, music, effects, surrounds and LFE, confirming the 5.1 master keeps dialogue mainly in the centre.</span></label></li>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Step 2 done: Centre dialogue: fold centre to left and right at about 0.707 each, hold dialogue 4-6dB above music and prevent panning from pulling speech off centre.</span></label></li>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Step 3 done: Surrounds and low end: fold surrounds at -3dB, low-pass LFE at 80Hz, add at 0.5 to left and right and confirm phase alignment with the mains.</span></label></li>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Step 4 done: Audition two versions: listen once on monitors, headphones and a phone speaker each; check intelligible speech, controlled bass and still-readable surround effects.</span></label></li>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Recompute the worked example once and retest within the stated tolerance</span></label></li>
-</ul>
-<h2 id="section-10">Same-site next reads</h2>
+<h2 id="section-7">Same-site next reads</h2>
 <a href="../../../en/article/post-proxy-crash-recovery/">Edit crash recovery: autosave, proxies and backup as three layers</a> · <a href="../../../en/article/post-loudness-dialogue-first/">Dialogue-first mixing: making music and effects yield at -16 LUFS</a>
-<p>Further reading: <a href="https://learn.tvcn.org/en/article/rough-cut/">Rough cut</a> · <a href="https://learn.tvcn.org/en/article/color/">Color</a></p>
 <figure class="article-photo" data-media-id="photo-post-yamaha-gs1-digital-synthesizer-with-fm-synthesis" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="../../../assets/media/derived/photo-post-yamaha-gs1-digital-synthesizer-with-fm-synthesis-400.webp 640w, ../../../assets/media/derived/photo-post-yamaha-gs1-digital-synthesizer-with-fm-synthesis-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="../../../assets/media/derived/photo-post-yamaha-gs1-digital-synthesizer-with-fm-synthesis-800.webp" alt="Licensed stock context photo related to Immersive mix to stereo: three steps so 5.1 does not collapse (not a test of this page)" width="1280" height="544" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Immersive mix to stereo: three steps so 5.1 does not collapse. <span class="media-credit">Photo: File:Yamaha GS1 FM Synthesizer (inside), Center for Computer Research in Music and Acoustics (CCRMA), Stanford University (2015-04-26 01.45.47 by Daniel Hart... · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -132,7 +97,7 @@
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">Sources</p><span class="mono">No external citations</span></div>
 <p class="source-types">This page separates field judgement from public sources; where no external source is cited it states experience limits only.</p>
-<p>Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.</p>
+<p>Experience note: &quot;Immersive mix to stereo: three steps so 5.1 does not collapse&quot; is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.</p>
 </aside>
 
 <div class="related"><a href="../../../en/article/rough-cut/">The Rough Cut: Make the Film Work First</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../../en/article/color/">Color: Match First, Style Second</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../../en/article/loudness/">Loudness: Platform Target and True Peak</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></div>

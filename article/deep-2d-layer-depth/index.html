@@ -56,9 +56,8 @@
   <span class="v5-lesson-tools"><a href="https://learn.tvcn.org/article/animation-software/">🧰 动画软件：2D、3D、定格</a><a href="https://learn.tvcn.org/article/template-animatic-sheet/">🧰 动画样片表：6 镜节奏检查模板</a><a href="https://learn.tvcn.org/article/template-mg-storyboard/">🧰 MG 动态分镜表：3 场景 4 图层模板</a><a href="https://learn.tvcn.org/article/template-rig-checklist/">🧰 绑定交付检查表：3 条骨骼链测试模板</a></span>
 </div>
 <header class="article-hero"><p class="eyebrow">动画 / 文章</p><h1>二维分层景深：从分层到成片</h1><p class="article-deck">二维的空间不是画出来的，是分层、速度差和遮挡一起算出来的。</p><div class="article-meta"><span class="v5-tag v5-ct" data-content-type="practical-guide">实操指南</span><span>文章 · 进阶</span><span>TVCN 编辑部</span><span>最后核对 2026-11-28</span></div></header>
-<nav class="article-toc" aria-label="本文目录" data-collapsed="false"><div class="toc-head"><span class="toc-label">本文目录</span><div class="toc-tools" role="group" aria-label="阅读设置"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="缩小字号">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="默认字号">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="放大字号">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">收起目录</button></div></div><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">验收清单</a></li><li><a href="#section-9">可复用产出</a></li><li><a href="#section-10">边界</a></li><li><a href="#section-11">参考与延伸阅读</a></li></ol></nav>
+<nav class="article-toc" aria-label="本文目录" data-collapsed="false"><div class="toc-head"><span class="toc-label">本文目录</span><div class="toc-tools" role="group" aria-label="阅读设置"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="缩小字号">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="默认字号">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="放大字号">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">收起目录</button></div></div><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用范围与边界</a></li><li><a href="#section-4">操作步骤</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">失败与修复</a></li><li><a href="#section-7">验收清单</a></li><li><a href="#section-8">可复用产出</a></li><li><a href="#section-9">参考与延伸阅读</a></li></ol></nav>
 <article class="article-body"><p>二维的空间不是画出来的，是分层、速度差和遮挡一起算出来的。 本页把「二维运镜：pan 与 multiplane」「二维合成：背景、前景、光」「Layout：镜头与资产交接」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
-<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2 id="section-1">图解</h2>
 <figure class="article-diagram" data-media-id="deep-2d-layer-depth-core" data-image-nature="editorial-illustration">
@@ -71,33 +70,14 @@
 </figure>
 <!-- DIAGRAM_END -->
 <h2 id="section-2">先看结论</h2>
-<p>任务：在一次工作会话里把分层、pan 和 layout 交接接成闭环，交出一张写有层名、位移数值和机位截图的记录表。</p>
-<p>结论：远、中、近三层按 1:2:4 设位移；背景、角色、前景、光效四层分开，影子单独成层；把机位截图和 pan 范围写进交接表再开动画。任何一处对不上，就回到那一层修，不要用一句「有景深」带过。</p>
-<h2 id="section-3">适用条件</h2>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">输入/条件</th><th scope="col">从哪里确认</th><th scope="col">不适用或常见错误</th></tr>
-</thead>
-<tbody>
-<tr><td>「二维运镜：pan 与 multiplane」的输入</td><td>对应单页、素材清单与现场记录</td><td>别把整张图一起平移；所有层同速，空间就扁了</td></tr>
-<tr><td>「二维合成：背景、前景、光」的中间结果</td><td>对应单页、样片或工程文件</td><td>别把所有东西画在一层；改一笔就要重画全图</td></tr>
-<tr><td>「Layout：镜头与资产交接」的交接判据</td><td>对应单页与第三次复核</td><td>别在 layout 里留活机位；动画一开做，改机位就是返工</td></tr>
-<tr><td>记录与回放</td><td>同一份记录表、同一组条件</td><td>只记结论不记条件，下一个人无法复做</td></tr>
-<tr><td>时间与设备</td><td>通告单、设备清单或工程版本</td><td>同时改两处，结果无法归因</td></tr>
-</tbody>
-</table></div>
-<p>本页适合已经掌握三个单页、需要在限定时间内把它们接成可交付结果的创作者。它不替代系统训练，也不把某一种工具流程当成唯一答案。</p>
-<h2 id="section-4">怎么做</h2>
-<ol>
-<li>用三行表写下素材、环境与验收判据，第一行写入远、中、近三层 1:2:4 的位移比例。</li>
-<li>给三层分别设位移，跑 10 秒 pan，在同一帧量前景与远景各走了多少。</li>
-<li>拆出背景、角色、前景、光效四层，隐藏角色层看背景是否仍是完整画面。</li>
-<li>把影子移到独立层，让角色平移 1 个身位，检查原位置是否残留影子。</li>
-<li>锁定机位截图与 pan 范围，写进 layout 交接表。</li>
-<li>请接手人按记录复做 10 分钟，他能照抄层名与位移数值才算完成。</li>
-</ol>
+<p><strong>远、中、近三层按 1:2:4 设位移；背景、角色、前景、光效四层分开，影子单独成层；把机位截图和 pan 范围写进交接表再开动画。任何一处对不上，就回到那一层修，不要用一句「有景深」带过。</strong></p>
+<p>在一次工作会话里把分层、pan 和 layout 交接接成闭环，交出一张写有层名、位移数值和机位截图的记录表。</p>
+<h2 id="section-3">适用范围与边界</h2>
+<ul><li>别把整张图一起平移；所有层同速，空间就扁了</li><li>别把所有东西画在一层；改一笔就要重画全图</li><li>别在 layout 里留活机位；动画一开做，改机位就是返工</li></ul>
+<h2 id="section-4">操作步骤</h2>
+<ol><li>用三行表写下素材、环境与验收判据，第一行写入远、中、近三层 1:2:4 的位移比例。</li><li>给三层分别设位移，跑 10 秒 pan，在同一帧量前景与远景各走了多少。</li><li>拆出背景、角色、前景、光效四层，隐藏角色层看背景是否仍是完整画面。</li><li>把影子移到独立层，让角色平移 1 个身位，检查原位置是否残留影子。</li><li>锁定机位截图与 pan 范围，写进 layout 交接表。</li><li>请接手人按记录复做 10 分钟，他能照抄层名与位移数值才算完成。</li></ol>
 <h2 id="section-5">完整例子</h2>
-<p>条件：TVCN 编写的演练，不是客户案例或实测。三层位移按 1:2:4，做 10 秒 pan，留 1 张失败版截图和 2 张机位对照图。</p>
+<p>设定：TVCN 编写的演练，不是客户案例或实测。三层位移按 1:2:4，做 10 秒 pan，留 1 张失败版截图和 2 张机位对照图。</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">步骤</th><th scope="col">输入与动作</th><th scope="col">可观察结果</th></tr>
@@ -111,21 +91,7 @@
 </tbody>
 </table></div>
 <p>失败对照：第 2 步若三层共用 1 个位移值，前景与远景边缘同步移动，回到 1:2:4 重设三层位移再 pan 一遍。不要把整张图一起平移，那样 10 秒素材看着像一张贴图，交接时说不出哪一层先动。</p>
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 1、2、4、10、1、2 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-<h2 id="section-6">决策表</h2>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">现场情况</th><th scope="col">优先动作</th><th scope="col">替代动作</th><th scope="col">验证方法</th></tr>
-</thead>
-<tbody>
-<tr><td>整张图一起 pan，前景与远景边缘同步移动</td><td>只给远、中、近三层分别设位移，先按 1:2:4 试一版</td><td>关掉中景，只留前后两层看是否还有视差</td><td>同一帧里前景越过一个角色身位时，远景位移不到它的一半</td></tr>
-<tr><td>角色动作改一次，背景和光效要跟着重画</td><td>拆出角色、背景、前景、光效四层，影子单独放一层</td><td>只留角色层做 10 秒 pan，确认背景像素未被改动</td><td>隐藏角色层后背景仍是完整画面；移动角色只改角色层</td></tr>
-<tr><td>layout 机位还标着「可调」，动画做到一半要换构图</td><td>把机位截图和 pan 范围写进交接表再开动画</td><td>退回 blockout 的固定机位，只改层次不改镜头</td><td>动画工程里的机位参数与交接截图一致</td></tr>
-<tr><td>接手的人打开工程后要靠口头说明才知道哪层先动</td><td>在记录表附层名、位移数值和失败版截图</td><td>让对方只按文件名重排一次层次</td><td>对方不看说明就能指出哪一层先动、哪一层最后停</td></tr>
-</tbody>
-</table></div>
-<h2 id="section-7">失败与修复</h2>
+<h2 id="section-6">失败与修复</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">现象</th><th scope="col">真正原因</th><th scope="col">修复动作</th></tr>
@@ -137,7 +103,7 @@
 <tr><td>接手者复现出的层次顺序与原版不同</td><td>记录只写最终效果，没留层名和位移数值</td><td>附上层次清单和失败版截图，按文件重排</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-8">验收清单</h2>
+<h2 id="section-7">验收清单</h2>
 <ul>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>远、中、近三层速度不同，比例接近 1:2:4</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>同一帧前景越过 1 个角色身位时，远景位移不到一半</span></label></li>
@@ -146,9 +112,8 @@
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>机位截图与 pan 范围写进交接表，工程参数与截图一致</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>接手人复做 10 分钟后能照抄层名与 3 个位移数值；失败版截图与原因各有存档。</span></label></li>
 </ul>
-<h2 id="section-9">可复用产出</h2>
+<h2 id="section-8">可复用产出</h2>
 <a href="../../assets/templates/deep-2d-layer-depth-record.zh.md" download>下载二维分层景深记录模板（Markdown）</a> 模板包含本页专属字段：远/中/近 3 层位移值与 1:2:4 比例、1 帧前景越过 1 个身位时的远景位移、4 层清单与隐藏测试、影子独立层检查、机位截图与 pan 范围。每份只记录可观察事实，不用「自然」「不对」这类无法复核的结论。
-<h2 id="section-10">边界</h2>
 <figure class="article-photo" data-media-id="photo-animation-3d-medical-animation-nose-top-section" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="../../assets/media/derived/photo-animation-3d-medical-animation-nose-top-section-400.webp 640w, ../../assets/media/derived/photo-animation-3d-medical-animation-nose-top-section-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="../../assets/media/derived/photo-animation-3d-medical-animation-nose-top-section-800.webp" alt="二维分层景深：从分层到成片 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：二维分层景深：从分层到成片。 <span class="media-credit">摄影：https://www.scientificanimations.com · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -161,12 +126,11 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源说明 / Sources</p><span class="mono">公开来源与现场复核</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
-<p>上游读 <a href="https://learn.tvcn.org/article/adaptation/">改编：从真实事件到可拍剧本</a>，下游读 <a href="https://learn.tvcn.org/article/dof-calculator/">景深计算器：先定走位，再收光圈</a>，横向读 <a href="https://learn.tvcn.org/article/deep-compositing-2d3d/">2D/3D 合成：深度、边缘与运动</a>。</p>
-<h2 id="section-11">参考与延伸阅读</h2>
+<h2 id="section-9">参考与延伸阅读</h2>
 <ul>
-<li>[S63] <a href="https://docs.toonboom.com/" target="_blank" rel="noopener">Toon Boom：官方文档</a> — 2026-11-26 访问。用于核对「问题」一节的术语/方法/规则（Toon Boom 官方文档，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）</li>
-<li>[S62] <a href="https://docs.blender.org/manual/en/latest/" target="_blank" rel="noopener">Blender：官方手册</a> — 2026-11-26 访问。用于核对「判断」一节的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · <a href="https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/" target="_blank" rel="noopener">存档快照</a></li>
-<li>[S59] <a href="https://helpx.adobe.com/after-effects/user-guide.html" target="_blank" rel="noopener">Adobe：After Effects 官方指南</a> — 2026-11-26 访问。用于核对「做法」一节的术语/方法/规则（After Effects 官方指南，不是合成美学结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · <a href="https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html" target="_blank" rel="noopener">存档快照</a></li>
+<li>[S63] <a href="https://nofilmschool.com/how-start-video-production-company" target="_blank" rel="noopener">No Film School：如何起步一家视频制作公司</a> — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（Toon Boom 官方文档，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。</li>
+<li>[S62] <a href="https://docs.blender.org/manual/en/latest/" target="_blank" rel="noopener">Blender：官方手册</a> — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · <a href="https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/" target="_blank" rel="noopener">存档快照</a></li>
+<li>[S59] <a href="https://helpx.adobe.com/after-effects/user-guide.html" target="_blank" rel="noopener">Adobe：After Effects 官方指南</a> — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（After Effects 官方指南，不是合成美学结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · <a href="https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html" target="_blank" rel="noopener">存档快照</a></li>
 </ul>
 </aside>
 

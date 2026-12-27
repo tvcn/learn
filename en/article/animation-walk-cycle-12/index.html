@@ -48,82 +48,47 @@
 </header>
 <main id="main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
-<div class="breadcrumbs"><a href="../../../">Home</a><span>/</span><a href="../../../section/animation/">Animation</a><span>/</span><span>A 12-frame walk cycle: ordering the four key poses</span></div>
+<div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="../../../en/section/animation/">Animation</a><span>/</span><span>A 12-frame walk cycle: ordering the four key poses</span></div>
 <div class="v5-lesson-bar" data-v5-lesson>
-  <a href="../../../section/animation/">← 🧸 Animation</a>
+  <a href="../../../en/section/animation/">← 🧸 Animation</a>
   <span class="v5-tag">Intermediate</span>
   <span class="v5-small v5-muted">~9 min read · Article</span>
   
 </div>
 <header class="article-hero"><p class="eyebrow">Animation / Article</p><h1>A 12-frame walk cycle: ordering the four key poses</h1><p class="article-deck">A 12-frame walk cycle uses four key poses, contact, down, passing and up, three frames each; mirroring left and right gives a 24-frame loop, and locking contact frames to the ground prevents foot sliding.</p><div class="article-meta"><span class="v5-tag v5-ct" data-content-type="practical-guide">Practical guide</span><span>Article · Intermediate</span><span>TVCN editors</span><span>Last verified 2026-12-16</span></div></header>
-<nav class="article-toc" aria-label="On this page" data-collapsed="false"><div class="toc-head"><span class="toc-label">On this page</span><div class="toc-tools" role="group" aria-label="Reading settings"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="Smaller text">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="Default text">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="Larger text">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">Collapse</button></div></div><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">When to use it</a></li><li><a href="#section-4">How to do it</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Deep read: limits and re-check</a></li><li><a href="#section-9">Acceptance</a></li><li><a href="#section-10">Same-site next reads</a></li></ol></nav>
-<article class="article-body"><!-- DEEP_DIVE_START -->
-<p>Task: for A 12-frame walk cycle: ordering the four key poses, Four walk poses fill 12 frames: contact three, down three, passing three and up three, mirrored into a 24-frame full cycle. Read it to run four steps and recompute one numeric example.</p>
-<!-- DIAGRAM_START -->
+<nav class="article-toc" aria-label="On this page" data-collapsed="false"><div class="toc-head"><span class="toc-label">On this page</span><div class="toc-tools" role="group" aria-label="Reading settings"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="Smaller text">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="Default text">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="Larger text">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">Collapse</button></div></div><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Scope and limits</a></li><li><a href="#section-4">How to do it</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Acceptance</a></li><li><a href="#section-7">Same-site next reads</a></li></ol></nav>
+<article class="article-body"><!-- DIAGRAM_START -->
 <h2 id="section-1">Diagram</h2>
 <figure data-media-id="animation-walk-cycle-12-core" class="article-diagram" data-image-nature="editorial-illustration">
 <img src="../../../assets/notes/cr-animation-walk-cycle-12-en-en.svg" width="1280" height="720" alt="Four-step check diagram for A 12-frame walk cycle: ordering the four key poses" loading="lazy" decoding="async">
-<figcaption>See the walk cycle: contact, down, passing and up at three frames each, mirrored into a 24-frame one-second loop. <span class="fig-nature">Editorial diagram, not a project photograph.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+<figcaption>Follow the arrows for A 12-frame walk cycle: ordering the four key poses: begin with Draw contact: both feet touch down, front heel landing and rear toe lifting, locking ground contact points; move on to Draw down and passing: three frames after contact the body is lowest at down, three more bring the support leg straight and the other passing through. <span class="fig-nature">Editorial diagram, not a project photograph.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="animation-animation-walk-cycle-12-deep-check" class="article-diagram" data-image-nature="editorial-illustration">
 <img src="../../../assets/notes/animation-animation-walk-cycle-12-check-en-en.svg" width="1280" height="720" alt="A 12-frame walk cycle: ordering the four key poses three-step field check diagram" loading="lazy" decoding="async">
-<figcaption>Compare these three checks before starting: Draw contact; Draw down and passing. If any item is off, redo it before moving on. <span class="fig-nature">Editorial diagram, not a project photograph.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
-</figure>
+<figcaption><span class="fig-nature">Editorial diagram, not a project photograph.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption></figure>
 <h2 id="section-2">Start with the answer</h2>
-<p>Answer: Four walk poses fill 12 frames: contact three, down three, passing three and up three, mirrored into a 24-frame full cycle.</p>
-<h2 id="section-3">When to use it</h2>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">Condition</th><th scope="col">How to confirm</th><th scope="col">Not suitable</th></tr>
-</thead>
-<tbody>
-<tr><td>Creators and producers working on A 12-frame walk cycle: ordering the four key poses</td><td>Follow the four steps and recompute the worked example</td><td>Legal advice or hardware repair beyond this page</td></tr>
-<tr><td>About 300 seconds with A 12-frame walk cycle: ordering the four key poses</td><td>Recalculate inputs, formula and retest from the example</td><td>Projects without baseline inputs or a way to retest</td></tr>
-</tbody>
-</table></div>
+<p><strong>Four walk poses fill 12 frames: contact three, down three, passing three and up three, mirrored into a 24-frame full cycle.</strong></p>
+<h2 id="section-3">Scope and limits</h2>
+<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
 <h2 id="section-4">How to do it</h2>
-<ol>
-<li>Draw contact: both feet touch down, front heel landing and rear toe lifting, locking ground contact points.</li>
-<li>Draw down and passing: three frames after contact the body is lowest at down, three more bring the support leg straight and the other passing through.</li>
-<li>Draw up and mirror: three frames rise to the highest point, completing the half cycle, then mirror horizontally for the other 12 frames.</li>
-<li>Check the loop: play 24 frames end to end three times and check foot sliding and side-to-side weight shift.</li>
-</ol>
-<a href="../../../assets/templates/animation-walk-cycle-12-record.en.md" download>Download the record template (Markdown)</a>
+<ol><li>Draw contact: both feet touch down, front heel landing and rear toe lifting, locking ground contact points.</li><li>Draw down and passing: three frames after contact the body is lowest at down, three more bring the support leg straight and the other passing through.</li><li>Draw up and mirror: three frames rise to the highest point, completing the half cycle, then mirror horizontally for the other 12 frames.</li><li>Check the loop: play 24 frames end to end three times and check foot sliding and side-to-side weight shift.</li></ol>
 <h2 id="section-5">Worked example</h2>
-<p>Conditions: 12-frame half cycle, 24-frame full cycle, three frames per pose. Recalc: 4 x 3 = 12 frames and mirrored 12 x 2 = 24; at 24fps one loop is 24 / 24 = one second, two steps per second; an eight-frame half cycle gives 16 frames, faster at 0.67 seconds a loop. Retest: over three loops the planted foot moves no more than one pixel.</p>
-<h2 id="section-6">Decision table</h2>
+<p>Set-up: 12-frame half cycle, 24-frame full cycle, three frames per pose. Recalc: 4 x 3 = 12 frames and mirrored 12 x 2 = 24; at 24fps one loop is 24 / 24 = one second, two steps per second; an eight-frame half cycle gives 16 frames, faster at 0.67 seconds a loop. Retest: over three loops the planted foot moves no more than one pixel.</p>
+<h2 id="section-6">Acceptance</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
-<tr><th scope="col">Situation</th><th scope="col">First action</th><th scope="col">How to verify</th></tr>
+<tr><th scope="col">Check</th><th scope="col">Pass signal</th><th scope="col">Record</th></tr>
 </thead>
 <tbody>
-<tr><td>A 12-frame walk cycle: ordering the four key poses step 1: Draw contact: both feet touch down, front heel landing and rear toe li drifts off target</td><td>Stop at step 1, check inputs and logged evidence before continuing</td><td>Redo step 1 and record one recomputable result</td></tr>
-<tr><td>A 12-frame walk cycle: ordering the four key poses step 2: Draw down and passing: three frames after contact the body is lowest a drifts off target</td><td>Stop at step 2, check inputs and logged evidence before continuing</td><td>Redo step 2 and record one recomputable result</td></tr>
-<tr><td>A 12-frame walk cycle: ordering the four key poses step 3: Draw up and mirror: three frames rise to the highest point, completing drifts off target</td><td>Stop at step 3, check inputs and logged evidence before continuing</td><td>Redo step 3 and record one recomputable result</td></tr>
-<tr><td>A 12-frame walk cycle: ordering the four key poses step 4: Check the loop: play 24 frames end to end three times and check foot s drifts off target</td><td>Stop at step 4, check inputs and logged evidence before continuing</td><td>Redo step 4 and record one recomputable result</td></tr>
+<tr><td>Check 1</td><td>Draw contact: both feet touch down, front heel landing and rear toe lifting, locking ground contact points.</td><td>Pass / fail, with date</td></tr>
+<tr><td>Check 2</td><td>Draw down and passing: three frames after contact the body is lowest at down, three more bring the support leg straight and the other passing through.</td><td>Pass / fail, with date</td></tr>
+<tr><td>Check 3</td><td>Draw up and mirror: three frames rise to the highest point, completing the half cycle, then mirror horizontally for the other 12 frames.</td><td>Pass / fail, with date</td></tr>
+<tr><td>Check 4</td><td>Check the loop: play 24 frames end to end three times and check foot sliding and side-to-side weight shift.</td><td>Pass / fail, with date</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-7">Failure and fix</h2>
-<ul>
-<li>Symptom: Draw contact: both feet touch down, front heel landing and r leaves no checkable record; Cause: Step 1 inputs and criteria were skipped; Fix: Redo step 1 with one input, one calculation and one retest.</li>
-<li>Symptom: Draw down and passing: three frames after contact the body i leaves no checkable record; Cause: Step 2 inputs and criteria were skipped; Fix: Redo step 2 with one input, one calculation and one retest.</li>
-<li>Symptom: Draw up and mirror: three frames rise to the highest point,  leaves no checkable record; Cause: Step 3 inputs and criteria were skipped; Fix: Redo step 3 with one input, one calculation and one retest.</li>
-</ul>
-<h2 id="section-8">Deep read: limits and re-check</h2>
-<p>The first decision-table row describes &quot;A 12-frame walk cycle: ordering the four key poses step 1: Draw contact: both feet touch down, front heel landing and rear toe li drifts off target&quot;, with &quot;Stop at step 1, check inputs and logged evidence before continuing&quot; as the first action and &quot;Redo step 1 and record one recomputable result&quot; as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.</p>
-<p>The typical failure on this page is &quot;Skipping the input and scope check in step one and going straight to execution&quot;. Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with &quot;Step 1 done: Draw contact: both feet touch down, front heel landing and rear toe lifting, locking ground contact points.&quot; and note the date, conditions and observed result while running &quot;Draw contact: both feet touch down, front heel landing and rear toe lifting, locking ground contact points.&quot;. If any of the three items does not match, return to step one and write down why.</p>
-<h2 id="section-9">Acceptance</h2>
-<ul>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Step 1 done: Draw contact: both feet touch down, front heel landing and rear toe lifting, locking ground contact points.</span></label></li>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Step 2 done: Draw down and passing: three frames after contact the body is lowest at down, three more bring the support leg straight and the other passing through.</span></label></li>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Step 3 done: Draw up and mirror: three frames rise to the highest point, completing the half cycle, then mirror horizontally for the other 12 frames.</span></label></li>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Step 4 done: Check the loop: play 24 frames end to end three times and check foot sliding and side-to-side weight shift.</span></label></li>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Recompute the worked example once and retest within the stated tolerance</span></label></li>
-</ul>
-<h2 id="section-10">Same-site next reads</h2>
+<h2 id="section-7">Same-site next reads</h2>
 <a href="../../../en/article/animation-squash-stretch/">Squash and stretch: three deformation beats in a bouncing ball</a> · <a href="../../../en/article/animation-lip-sync-vowels/">Lip sync: how eight mouth shapes cover 90% of dialogue</a>
-<p>Further reading: <a href="https://learn.tvcn.org/en/article/2d-animation/">2D animation basics</a> · <a href="https://his.tvcn.org/en/article/animation-principles/">12 animation principles</a></p>
 <figure class="article-photo" data-media-id="photo-animation-michael-joseph-mcdonald-creating-stop-motion-ani" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="../../../assets/media/derived/photo-animation-michael-joseph-mcdonald-creating-stop-motion-ani-400.webp 640w, ../../../assets/media/derived/photo-animation-michael-joseph-mcdonald-creating-stop-motion-ani-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="../../../assets/media/derived/photo-animation-michael-joseph-mcdonald-creating-stop-motion-ani-800.webp" alt="Licensed stock context photo related to A 12-frame walk cycle: ordering the four key poses (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: A 12-frame walk cycle: ordering the four key poses. <span class="media-credit">Photo: CopperHerons35 · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -132,7 +97,7 @@
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">Sources</p><span class="mono">No external citations</span></div>
 <p class="source-types">This page separates field judgement from public sources; where no external source is cited it states experience limits only.</p>
-<p>Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.</p>
+<p>Experience note: &quot;A 12-frame walk cycle: ordering the four key poses&quot; is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.</p>
 </aside>
 
 <div class="related"><a href="../../../en/article/animation-principles/">The Twelve Principles: Use One at a Time</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../../en/article/2d-animation/">2D Animation: Keyframes, Breakdowns, Loops</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../../en/article/mg-rhythm/">Motion Rhythm: Music Beats and Frames</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></div>

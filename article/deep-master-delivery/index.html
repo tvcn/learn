@@ -56,9 +56,8 @@
   <span class="v5-lesson-tools"><a href="https://learn.tvcn.org/article/davinci-node/">🧰 达芬奇节点：节点不是滤镜</a><a href="https://learn.tvcn.org/article/nle-compare/">🧰 剪辑软件怎么选：项目先定</a><a href="https://learn.tvcn.org/article/tool-proxy-workflow-check/">🧰 代理流程检查工具：5 项确认不掉素材</a><a href="https://learn.tvcn.org/article/tool-sound-deliver-check/">🧰 声音交付检查工具：3 条音轨与 3 个指标</a></span>
 </div>
 <header class="article-hero"><p class="eyebrow">剪辑与后期 / 文章</p><h1>母版交付：Master、QC、平台</h1><p class="article-deck">交付不是导出一个文件；母版、QC 和平台规格要一次对齐，否则上线后还要返工。</p><div class="article-meta"><span class="v5-tag v5-ct" data-content-type="practical-guide">实操指南</span><span>文章 · 进阶</span><span>TVCN 编辑部</span><span>最后核对 2026-11-28</span></div></header>
-<nav class="article-toc" aria-label="本文目录" data-collapsed="false"><div class="toc-head"><span class="toc-label">本文目录</span><div class="toc-tools" role="group" aria-label="阅读设置"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="缩小字号">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="默认字号">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="放大字号">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">收起目录</button></div></div><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">验收清单</a></li><li><a href="#section-9">可复用产出</a></li><li><a href="#section-10">边界</a></li><li><a href="#section-11">参考与延伸阅读</a></li></ol></nav>
+<nav class="article-toc" aria-label="本文目录" data-collapsed="false"><div class="toc-head"><span class="toc-label">本文目录</span><div class="toc-tools" role="group" aria-label="阅读设置"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="缩小字号">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="默认字号">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="放大字号">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">收起目录</button></div></div><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用范围与边界</a></li><li><a href="#section-4">操作步骤</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">失败与修复</a></li><li><a href="#section-7">验收清单</a></li><li><a href="#section-8">可复用产出</a></li><li><a href="#section-9">参考与延伸阅读</a></li></ol></nav>
 <article class="article-body"><p>交付不是导出一个文件；母版、QC 和平台规格要一次对齐，否则上线后还要返工。 本页把「母版：交付前定一个唯一版本」「技术检查：黑帧、静帧、断音」「平台多版本交付：一版母版，多版安全区」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
-<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2 id="section-1">图解</h2>
 <figure class="article-diagram" data-media-id="deep-master-delivery-core" data-image-nature="editorial-illustration">
@@ -71,33 +70,14 @@
 </figure>
 <!-- DIAGRAM_END -->
 <h2 id="section-2">先看结论</h2>
-<p>任务：在一次工作会话里把母版、技术检查和平台多版本接成闭环，交出一张写有 master 文件名、追溯表和干净机器三项测试的记录。</p>
-<p>结论：根目录只有 1 个 master 加日期版本的文件；每个平台版都能指回同一母版，修改只发生在副本；母版在干净机器上能打开、播放、回套项目三项都过。</p>
-<h2 id="section-3">适用条件</h2>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">输入/条件</th><th scope="col">从哪里确认</th><th scope="col">不适用或常见错误</th></tr>
-</thead>
-<tbody>
-<tr><td>「母版：交付前定一个唯一版本」的输入</td><td>对应单页、素材清单与现场记录</td><td>别用“最新版”当文件名；交付要能追溯</td></tr>
-<tr><td>「技术检查：黑帧、静帧、断音」的中间结果</td><td>对应单页、样片或工程文件</td><td>16:9 转 9:16 直接中心裁，产品被裁掉、字幕压手。</td></tr>
-<tr><td>「平台多版本交付：一版母版，多版安全区」的交接判据</td><td>对应单页与第三次复核</td><td>补救是从母版重新构图；拍摄时留竖版中景，后期才有东西可裁。</td></tr>
-<tr><td>记录与回放</td><td>同一份记录表、同一组条件</td><td>只记结论不记条件，下一个人无法复做</td></tr>
-<tr><td>时间与设备</td><td>通告单、设备清单或工程版本</td><td>同时改两处，结果无法归因</td></tr>
-</tbody>
-</table></div>
-<p>本页适合已经掌握三个单页、需要在限定时间内把它们接成可交付结果的创作者。它不替代系统训练，也不把某一种工具流程当成唯一答案。</p>
-<h2 id="section-4">怎么做</h2>
-<ol>
-<li>文件名写 master 加日期和版本，根目录只留 1 个。</li>
-<li>用校准监视器与耳机标出黑帧、静帧、断音各 1 处时间码。</li>
-<li>从母版按安全区重新构图 9:16，不做中心裁。</li>
-<li>平台版从母版导出，填 1 张追溯表。</li>
-<li>检查字幕不出画与左右声道 2 项。</li>
-<li>在干净机器做打开、播放、回套 3 项测试。</li>
-</ol>
+<p><strong>根目录只有 1 个 master 加日期版本的文件；每个平台版都能指回同一母版，修改只发生在副本；母版在干净机器上能打开、播放、回套项目三项都过。</strong></p>
+<p>在一次工作会话里把母版、技术检查和平台多版本接成闭环，交出一张写有 master 文件名、追溯表和干净机器三项测试的记录。</p>
+<h2 id="section-3">适用范围与边界</h2>
+<ul><li>别用“最新版”当文件名；交付要能追溯</li><li>16:9 转 9:16 直接中心裁，产品被裁掉、字幕压手。</li><li>补救是从母版重新构图；拍摄时留竖版中景，后期才有东西可裁。</li></ul>
+<h2 id="section-4">操作步骤</h2>
+<ol><li>文件名写 master 加日期和版本，根目录只留 1 个。</li><li>用校准监视器与耳机标出黑帧、静帧、断音各 1 处时间码。</li><li>从母版按安全区重新构图 9:16，不做中心裁。</li><li>平台版从母版导出，填 1 张追溯表。</li><li>检查字幕不出画与左右声道 2 项。</li><li>在干净机器做打开、播放、回套 3 项测试。</li></ol>
 <h2 id="section-5">完整例子</h2>
-<p>条件：TVCN 编写的演练，不是客户案例或实测。根目录 1 个母版，2 个平台版，9:16 从母版重裁 1 次，干净机器做 3 项测试。</p>
+<p>设定：TVCN 编写的演练，不是客户案例或实测。根目录 1 个母版，2 个平台版，9:16 从母版重裁 1 次，干净机器做 3 项测试。</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">步骤</th><th scope="col">输入与动作</th><th scope="col">可观察结果</th></tr>
@@ -112,21 +92,7 @@
 </tbody>
 </table></div>
 <p>失败对照：第 3 步若中心裁后只剩半个产品，回到母版按安全区重裁 1 版，再用竖版中景复核 1 次。不要用平台版反向覆盖母版，那样 2 个平台版就指不回同一来源。</p>
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 1、2、9、16、1、3 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-<h2 id="section-6">决策表</h2>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">现场情况</th><th scope="col">优先动作</th><th scope="col">替代动作</th><th scope="col">验证方法</th></tr>
-</thead>
-<tbody>
-<tr><td>文件名写“最新版”，交付无法追溯</td><td>文件名写 master 加日期和版本，根目录只留一个</td><td>把旧版移到归档目录</td><td>按文件名能找到唯一母版</td></tr>
-<tr><td>16:9 转 9:16 直接中心裁，产品被裁掉、字幕压手</td><td>从母版重新构图，不用中心裁</td><td>用竖版中景重裁一版</td><td>产品在安全区内，字幕不压产品</td></tr>
-<tr><td>平台版反向覆盖母版</td><td>所有平台版从母版导出并写追溯表</td><td>修改只发生在副本上</td><td>每个平台版都能指回同一母版</td></tr>
-<tr><td>干净机器打不开母版</td><td>在干净机器上打开、播放并回套项目</td><td>只检查一个平台版作对照</td><td>无脱机媒体、无黑帧静帧断音</td></tr>
-</tbody>
-</table></div>
-<h2 id="section-7">失败与修复</h2>
+<h2 id="section-6">失败与修复</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">现象</th><th scope="col">真正原因</th><th scope="col">修复动作</th></tr>
@@ -138,7 +104,7 @@
 <tr><td>换机器打开失败</td><td>母版未做干净机器验证</td><td>打开、播放、回套三项重测</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-8">验收清单</h2>
+<h2 id="section-7">验收清单</h2>
 <ul>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>文件名含 master、日期与版本，根目录只有 1 个</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>黑帧、静帧、断音各 1 处时间码已标出并修掉</span></label></li>
@@ -147,9 +113,8 @@
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>字幕不出画与左右声道 2 项通过校准设备复查</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>干净机器打开、播放、回套 3 项通过；失败版与原因各有存档。</span></label></li>
 </ul>
-<h2 id="section-9">可复用产出</h2>
+<h2 id="section-8">可复用产出</h2>
 <a href="../../assets/templates/deep-master-delivery-record.zh.md" download>下载母版交付记录模板（Markdown）</a> 模板包含本页专属字段：master 加日期版本文件名、黑帧/静帧/断音各 1 个时间码、9:16 安全区重裁、2 个平台版追溯表、字幕与声道 2 项、干净机器 3 项测试。每份只记录可观察事实，不用「最新版」这类无法追溯的名称。
-<h2 id="section-10">边界</h2>
 <figure class="article-photo" data-media-id="photo-post-the-built-in-flash-of-a-slr-camera-pentax-mz-30-firi" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="../../assets/media/derived/photo-post-the-built-in-flash-of-a-slr-camera-pentax-mz-30-firi-400.webp 640w, ../../assets/media/derived/photo-post-the-built-in-flash-of-a-slr-camera-pentax-mz-30-firi-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="../../assets/media/derived/photo-post-the-built-in-flash-of-a-slr-camera-pentax-mz-30-firi-800.webp" alt="母版交付：Master、QC、平台 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：母版交付：Master、QC、平台。 <span class="media-credit">摄影：W.carter · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -162,12 +127,11 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源说明 / Sources</p><span class="mono">公开来源与现场复核</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
-<p>上游读 <a href="https://his.tvcn.org/article/platform-rules/">平台规则：什么会被限流</a>，下游读 <a href="https://learn.tvcn.org/article/deep-animation-qc/">动画 QC：从镜头到资产</a>，横向读 <a href="https://learn.tvcn.org/article/deep-asset-management/">资产管理：结构、代理、版本</a>。</p>
-<h2 id="section-11">参考与延伸阅读</h2>
+<h2 id="section-9">参考与延伸阅读</h2>
 <ul>
-<li>[S28] <a href="https://partnerhelp.netflixstudios.com/" target="_blank" rel="noopener">Netflix：合作伙伴帮助</a> — 2026-11-26 访问。用于核对「问题」一节的术语/方法/规则（Netflix 交付帮助，不是通用平台规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）</li>
-<li>[S29] <a href="https://support.google.com/youtube/answer/1722171?hl=en" target="_blank" rel="noopener">YouTube：上传编码建议</a> — 2026-11-26 访问。用于核对「判断」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · <a href="https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171" target="_blank" rel="noopener">存档快照</a></li>
-<li>[S13] <a href="https://www.dcimovies.com/dci-specification/" target="_blank" rel="noopener">DCI：数字电影系统规范</a> — 2026-11-26 访问。用于核对「做法」一节的术语/方法/规则（DCI 数字电影规范，不是流媒体上传规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · <a href="https://web.archive.org/web/20261204100336/https://www.dcimovies.com/dci-specification/" target="_blank" rel="noopener">存档快照</a></li>
+<li>[S28] <a href="https://nofilmschool.com/how-start-video-production-company" target="_blank" rel="noopener">No Film School：如何起步一家视频制作公司</a> — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（Netflix 交付帮助，不是通用平台规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。</li>
+<li>[S29] <a href="https://support.google.com/youtube/answer/1722171?hl=en" target="_blank" rel="noopener">YouTube：上传编码建议</a> — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · <a href="https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171" target="_blank" rel="noopener">存档快照</a></li>
+<li>[S13] <a href="https://www.dcimovies.com/dci-specification/" target="_blank" rel="noopener">DCI：数字电影系统规范</a> — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（DCI 数字电影规范，不是流媒体上传规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · <a href="https://web.archive.org/web/20261204100336/https://www.dcimovies.com/dci-specification/" target="_blank" rel="noopener">存档快照</a></li>
 </ul>
 </aside>
 

@@ -48,88 +48,37 @@
 </header>
 <main id="main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
-<div class="breadcrumbs"><a href="../../../">Home</a><span>/</span><a href="../../../section/tools/">Tools &amp; Templates</a><span>/</span><span>Cloud Render: Cost and Transfer</span></div>
+<div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="../../../en/section/tools/">Tools &amp; Templates</a><span>/</span><span>Cloud Render: Cost and Transfer</span></div>
 <div class="v5-lesson-bar" data-v5-lesson>
-  <a href="../../../section/tools/">← 🧰 Tools &amp; Templates</a>
+  <a href="../../../en/section/tools/">← 🧰 Tools &amp; Templates</a>
   <span class="v5-tag">Beginner</span>
   <span class="v5-small v5-muted">~5 min read · Tool</span>
   
 </div>
 <header class="article-hero"><p class="eyebrow">Tools &amp; Templates / Tool</p><h1>Cloud Render: Cost and Transfer</h1><p class="article-deck">Calculate upload time and output cost; with big media, upload is slower than</p><div class="article-meta"><span class="v5-tag v5-ct" data-content-type="practical-guide">Practical guide</span><span>Tool · Beginner</span><span>TVCN Tools Desk</span><span>Last verified 2026-11-29</span></div></header>
-<nav class="article-toc" aria-label="On this page" data-collapsed="false"><div class="toc-head"><span class="toc-label">On this page</span><div class="toc-tools" role="group" aria-label="Reading settings"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="Smaller text">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="Default text">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="Larger text">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">Collapse</button></div></div><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Why count three bills instead of just the unit price</a></li><li><a href="#section-9">When to stay local</a></li><li><a href="#section-10">Check</a></li><li><a href="#section-11">Reusable output</a></li><li><a href="#section-12">Limits</a></li><li><a href="#section-13">Desktop recheck record (AI-assisted, 2026-12-16)</a></li><li><a href="#section-14">Retest record</a></li><li><a href="#section-15">Experience note</a></li></ol></nav>
+<nav class="article-toc" aria-label="On this page" data-collapsed="false"><div class="toc-head"><span class="toc-label">On this page</span><div class="toc-tools" role="group" aria-label="Reading settings"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="Smaller text">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="Default text">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="Larger text">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">Collapse</button></div></div><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Scope and limits</a></li><li><a href="#section-4">How to do it</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Failure and fix</a></li><li><a href="#section-7">Why count three bills instead of just the unit price</a></li><li><a href="#section-8">When to stay local</a></li><li><a href="#section-9">Check</a></li><li><a href="#section-10">Reusable output</a></li><li><a href="#section-11">Limits</a></li></ol></nav>
 <article class="article-body"><p>With small media, short renders and a team in one city, a local machine is faster. Cloud rendering is for peak queues and temporary capacity, not a replacement for daily editing. This page treats upload, render, and download-and-rerun as three separate bills: measure real upstream first, price one test shot second, then count reruns and final download. Time is only saved when all three are accounted for — looking at price per frame alone is how upload and iterations eat the saving.</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">Diagram</h2>
 <figure class="article-diagram" data-media-id="cloud-render-core" data-image-nature="editorial-illustration">
 <img src="../../../assets/notes/cloud-render-en.svg" width="1280" height="700" alt="Work map for Cloud Render: Cost and Transfer: answer, steps and acceptance." loading="lazy" decoding="async">
-<figcaption>Read from the answer: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not a lab test or vendor claim. <span class="fig-nature">Editorial diagram, not a project photograph.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+<figcaption>Start the Cloud Render diagram from the answer: confirm the conditions, reproduce the steps, then work through the checklist. Original TVCN teaching diagram for Cloud Render, not a lab test or vendor claim. <span class="fig-nature">Editorial diagram, not a project photograph.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <figure class="article-diagram" data-media-id="deep-render-budget-core" data-image-nature="editorial-illustration">
 <img src="../../../assets/notes/deep-render-budget-en.svg" width="1280" height="720" alt="Comparison diagram of cloud-render bills and a render budget." loading="lazy" decoding="async">
 <figcaption>Compare the three bills in <a href="https://learn.tvcn.org/en/article/deep-render-budget/">Render Budget</a>: check whether upload, render, download and reruns are priced separately, then match the 10 GB sample and 10 second test shot here; a unit price alone hides queues and transfer. <span class="fig-nature">Editorial diagram, not a project photograph.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-<!-- DEEP_DIVE_START -->
 <h2 id="section-2">Start with the answer</h2>
-<p>Task: time one real upload and price one ten-second test shot, work out the three bills — upload, render, and download-and-rerun — then decide whether this shoot goes cloud or stays local.</p>
-<p>Conclusion: calculate upload time first, output cost second, download and rerun last. Total media divided by real upstream bandwidth is often longer than the render itself; whether priced by frame, node minute or GPU hour, get the real unit cost from a test shot. Go cloud only when all three together are faster and cheaper than local; otherwise stay local.</p>
-<h2 id="section-3">Conditions</h2>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">Input or condition</th><th scope="col">Where to confirm</th><th scope="col">Not applicable / common error</th></tr>
-</thead>
-<tbody>
-<tr><td>Real upstream bandwidth and the day's total media</td><td>Time a 10 GB upload on the target platform</td><td>Do not trust the plan's advertised bandwidth; upstream is usually far slower than downstream</td></tr>
-<tr><td>Pricing model and a test shot</td><td>Whether the platform charges by frame, node minute or GPU hour</td><td>Do not look at price per frame alone; failures and version iterations double it</td></tr>
-<tr><td>Frequency of download and rerun</td><td>How many versions this shoot expects and how big the output is</td><td>First-pass pricing underestimates; downloading large files costs time too</td></tr>
-<tr><td>Source boundary</td><td>Experience note at the foot of the page</td><td>This page does not cover a specific platform's price, account quota or data-security compliance</td></tr>
-</tbody>
-</table></div>
-<h2 id="section-4">Do this</h2>
-<p>Work out three bills separately, each timed and priced on its own. Do not let one frame's price stand for the whole project.</p>
-<p><strong>Bill one: upload</strong></p>
-<ol>
-<li>Time a real 10 GB upload on the target platform and note the duration to get real upstream speed.</li>
-<li>Divide total media by real upstream speed to get this shoot's total upload time.</li>
-</ol>
-<p><strong>Bill two: render cost</strong></p>
-<ol>
-<li>Run one ten-second test shot and price it by the platform's actual model (frame / node minute / GPU hour) to get the real unit cost.</li>
-<li>Multiply unit cost by this shoot's total render volume to get the render cost.</li>
-</ol>
-<p><strong>Bill three: download and rerun</strong></p>
-<ol>
-<li>Count failed reruns, version iterations and final output download — expected iterations times the per-round cost.</li>
-<li>Add the three bills and compare with the local option: go cloud only if total time is shorter and cost acceptable.</li>
-</ol>
+<p><strong>calculate upload time first, output cost second, download and rerun last. Total media divided by real upstream bandwidth is often longer than the render itself; whether priced by frame, node minute or GPU hour, get the real unit cost from a test shot. Go cloud only when all three together are faster and cheaper than local; otherwise stay local.</strong></p>
+<p>time one real upload and price one ten-second test shot, work out the three bills — upload, render, and download-and-rerun — then decide whether this shoot goes cloud or stays local.</p>
+<h2 id="section-3">Scope and limits</h2>
+<ul><li>Do not trust the plan's advertised bandwidth; upstream is usually far slower than downstream</li><li>Do not look at price per frame alone; failures and version iterations double it</li><li>First-pass pricing underestimates; downloading large files costs time too</li><li>This page does not cover a specific platform's price, account quota or data-security compliance</li></ul>
+<h2 id="section-4">How to do it</h2>
+<ol><li>Time a real 10 GB upload on the target platform and note the duration to get real upstream speed.</li><li>Divide total media by real upstream speed to get this shoot's total upload time.</li><li>Run one ten-second test shot and price it by the platform's actual model (frame / node minute / GPU hour) to get the real unit cost.</li><li>Multiply unit cost by this shoot's total render volume to get the render cost.</li><li>Count failed reruns, version iterations and final output download — expected iterations times the per-round cost.</li><li>Add the three bills and compare with the local option: go cloud only if total time is shorter and cost acceptable.</li></ol>
 <h2 id="section-5">Worked example</h2>
-<p>Conditions: a TVCN composite exercise, not a client case or a lab test; one ten-second test shot and a 10 GB upload sample, priced by the platform's actual model. Reproduce with a 10 GB upload sample and a 10 second test shot, then price 3 rounds including reruns; if the three bills do not beat local, keep the job local.</p>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">Step</th><th scope="col">Operation</th><th scope="col">Observable result</th></tr>
-</thead>
-<tbody>
-<tr><td>1</td><td>Time a 10 GB upload sample</td><td>Real upstream speed, not the plan's claim</td></tr>
-<tr><td>2</td><td>Divide total media by real upstream speed</td><td>This shoot's total upload time</td></tr>
-<tr><td>3</td><td>Run a ten-second test shot; note pricing unit and unit cost</td><td>The real render unit cost for this machine</td></tr>
-<tr><td>4</td><td>Multiply per-round cost by expected iterations</td><td>Total cost including reruns and download</td></tr>
-<tr><td>5</td><td>Add the three bills and compare with local</td><td>A clear answer on whether cloud saves or costs</td></tr>
-</tbody>
-</table></div>
-<p>Final decision: use cloud rendering only when &quot;upload + render + download-and-rerun&quot; together are faster than local and the cost is acceptable; otherwise stay local and reserve the cloud for peak queues.</p>
-<h2 id="section-6">Decision table</h2>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">Situation</th><th scope="col">Preferred action</th><th scope="col">Alternative</th><th scope="col">Verification</th></tr>
-</thead>
-<tbody>
-<tr><td>Uploading 10 GB takes longer than rendering</td><td>Render locally, or compress media before upload</td><td>Send only the heaviest shots to cloud</td><td>Real upload time must be below render time to go cloud</td></tr>
-<tr><td>Cost estimate used only price per frame and the bill doubled</td><td>Count failed reruns and version iterations in the total</td><td>Lock the unit cost with a ten-second test shot</td><td>The three bills add up to the budget, with no missing item</td></tr>
-<tr><td>Render peak is queued and local machines are insufficient</td><td>Use cloud as temporary capacity for peak shots only</td><td>Queue off-peak locally</td><td>Compare queue wait time with total cloud turnaround</td></tr>
-<tr><td>Small media, short renders, team in one city</td><td>Render daily work locally</td><td>Use cloud only for occasional peaks</td><td>Local turnaround from submit to output is shorter</td></tr>
-</tbody>
-</table></div>
-<h2 id="section-7">Failure and fix</h2>
+<p>Illustrative pass for "Cloud Render: Cost and Transfer": first Time a real 10 GB upload on the target platform and note the duration to get real upstream speed; next Divide total media by real upstream speed to get this shoot's total upload time; finally Run one ten-second test shot and price it by the platform's actual model (frame / node minute / GPU hour) to get the real unit cost. Inspect the output against this pass signal: A 10 GB upload is timed, giving real upstream speed. Fix the source step for "Cloud Render: Cost and Transfer" if the signal fails.</p>
+<h2 id="section-6">Failure and fix</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Symptom</th><th scope="col">Real cause</th><th scope="col">Fix</th></tr>
@@ -141,55 +90,27 @@
 <tr><td>Cloud rendering became the daily editing environment</td><td>Peak capacity was confused with everyday work</td><td>Keep daily work local; cloud takes only temporary peaks and queues</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-8">Why count three bills instead of just the unit price</h2>
+<h2 id="section-7">Why count three bills instead of just the unit price</h2>
 <p>Cloud turnaround is made of upload, render, and download-and-rerun; underestimating any one segment flips the conclusion. Price per frame covers only rendering — cheap on paper, but with large media the upload can outlast the render, and version iterations double the render cost. Separating the three bills lets each segment be timed and priced on its own, so whichever one overruns can be fixed directly (compress media, change the pricing model, cut iterations) instead of vaguely concluding &quot;cloud is too expensive&quot; or &quot;cloud is faster.&quot;</p>
-<h2 id="section-9">When to stay local</h2>
+<h2 id="section-8">When to stay local</h2>
 <p>With small media, short renders and a team in one city, a local machine gets from submit to output faster and is not bound by upstream bandwidth or account quota. Cloud's real value is peak queues and temporary capacity: when one shot is unusually heavy and the deadline is tight, paying per use beats keeping a high-spec machine year-round. The only test that matters is this: will the delivery time you lose to queuing cost more than the upload and iteration cost of the cloud? If not, stay local.</p>
-<h2 id="section-10">Check</h2>
-<ul>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>A 10 GB upload is timed, giving real upstream speed</span></label></li>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Real render unit cost came from a test shot, not the list price</span></label></li>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Failed reruns, version iterations and final download are counted in the total</span></label></li>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>The three bills are added and compared with the local option, with a clear conclusion</span></label></li>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Platform format/version requirements checked and a small sample ran through</span></label></li>
-</ul>
-<h2 id="section-11">Reusable output</h2>
+<h2 id="section-9">Check</h2>
+<ul><li>A 10 GB upload is timed, giving real upstream speed</li><li>Real render unit cost came from a test shot, not the list price</li><li>Failed reruns, version iterations and final download are counted in the total</li><li>The three bills are added and compared with the local option, with a clear conclusion</li><li>Platform format/version requirements checked and a small sample ran through</li></ul>
+<h2 id="section-10">Reusable output</h2>
 <a href="../../../assets/templates/cloud-render-record.en.md" download>Download the Cloud Render: Cost and Transfer work record (Markdown)</a>
 <p>The template carries a condition sheet, logs for the three bills, failure attribution and a check column. Record only observable facts; do not substitute specs or style labels for a judgment.</p>
-<h2 id="section-12">Limits</h2>
+<h2 id="section-11">Limits</h2>
 <ul>
 <li>This page draws on anonymised, composite gear trials and on-set playbacks, not a laboratory test, and does not correspond to any single platform.</li>
 <li>It does not cover a specific platform's price, account quota or data-security compliance; check official terms and the project's confidentiality requirements.</li>
 <li>Upload, render, and download-and-rerun are three independent costs; this page counts them separately and does not carry a conclusion from one over to another.</li>
 <li>Bandwidth, pricing models and iteration frequency shift the thresholds; accept against measured timings and budget on the target project.</li>
-</ul>
-<!-- AI_DESK_RECHECK -->
-<h2 id="section-13">Desktop recheck record (AI-assisted, 2026-12-16)</h2>
-<p>Experience page. An AI-assisted desk review of the page Cloud Render: Cost and Transfer checked the conclusion and limits sections, 0 boundary bullets, 25 table rows, 5 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.</p>
-<h2 id="section-14">Retest record</h2>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">Field</th><th scope="col">Record</th></tr>
-</thead>
-<tbody>
-<tr><td>Date</td><td>Logged 2026-12-16; retest every 6 months or when conditions change</td></tr>
-<tr><td>Conditions</td><td>Input or condition (confirm by: Where to confirm)</td></tr>
-<tr><td>Equipment and setting</td><td>Time a real 10 GB upload on the target platform</td></tr>
-<tr><td>Observed result</td><td>A 10 GB upload is timed, giving real upstream speed</td></tr>
-<tr><td>Failure condition</td><td>the page no longer applies when conditions change or checks fail</td></tr>
-</tbody>
-</table></div>
-<figure class="article-photo" data-media-id="photo-tools-sports-broadcasting-camp-aug-2018-482a7163-294104296" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="../../../assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7163-294104296-400.webp 640w, ../../../assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7163-294104296-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="../../../assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7163-294104296-800.webp" alt="Licensed stock context photo related to Cloud Render: Cost and Transfer (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>Stock/documentary context photo, not a test of this page: Cloud Render: Cost and Transfer. <span class="media-credit">Photo: Moody College of Communication from Austin, USA · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
-</figure></article>
+</ul></article>
 <aside class="article-credit"><div class="article-credit-head"><p class="eyebrow">About this page</p><span class="mono">2026-11-29</span></div><div class="article-credit-grid"><div><b>Author</b><p>TVCN Tools Desk</p></div><div><b>Type</b><p>TVCN editorial content; experience notes only cover the conditions stated on this page and do not replace field testing.</p></div><div><b>Limits</b><p>Methods and parameters follow the source block and the page itself; re-test against the checklist when conditions change.</p></div></div></aside>
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">Sources</p><span class="mono">No external citations</span></div>
 <p class="source-types">This page separates field judgement from public sources; where no external source is cited it states experience limits only.</p>
-<p>Read <a href="https://his.tvcn.org/en/article/streaming/">Streaming</a> upstream, <a href="https://learn.tvcn.org/en/article/deep-master-delivery/">Master Delivery</a> downstream and <a href="https://learn.tvcn.org/en/article/deep-render-budget/">Render Budget</a> sideways.</p>
-<h2 id="section-15">Experience note</h2>
-<p>Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed samples and platform pricing model once indoors and once outdoors; it covers the selection and use limits of &quot;Cloud Render: Cost and Transfer&quot;, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Capacities, durations and unit prices in the text are judgement examples, not measurements.</p>
+<p>Experience note: &quot;Cloud Render: Cost and Transfer&quot; is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.</p>
 </aside>
 
 <div class="related"><a href="../../../en/article/cob-light/">COB Light: One Source, One Soft Box</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../../en/article/color-checker/">Color Checker: Shoot It Before the Scene</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../../en/article/composition/">Composition: Tell the Eye Where to Look</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></div>

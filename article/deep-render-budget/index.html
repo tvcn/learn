@@ -56,9 +56,8 @@
   <span class="v5-lesson-tools"><a href="https://learn.tvcn.org/article/animation-software/">🧰 动画软件：2D、3D、定格</a><a href="https://learn.tvcn.org/article/template-animatic-sheet/">🧰 动画样片表：6 镜节奏检查模板</a><a href="https://learn.tvcn.org/article/template-mg-storyboard/">🧰 MG 动态分镜表：3 场景 4 图层模板</a><a href="https://learn.tvcn.org/article/template-rig-checklist/">🧰 绑定交付检查表：3 条骨骼链测试模板</a></span>
 </div>
 <header class="article-hero"><p class="eyebrow">动画 / 文章</p><h1>渲染预算：先算，再渲</h1><p class="article-deck">渲染时间不是最后才出现的问题；分辨率、采样、层数和返工次数要先算成预算。</p><div class="article-meta"><span class="v5-tag v5-ct" data-content-type="practical-guide">实操指南</span><span>文章 · 专业进阶</span><span>TVCN 编辑部</span><span>最后核对 2026-11-28</span></div></header>
-<nav class="article-toc" aria-label="本文目录" data-collapsed="false"><div class="toc-head"><span class="toc-label">本文目录</span><div class="toc-tools" role="group" aria-label="阅读设置"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="缩小字号">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="默认字号">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="放大字号">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">收起目录</button></div></div><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">验收清单</a></li><li><a href="#section-9">可复用产出</a></li><li><a href="#section-10">边界</a></li><li><a href="#section-11">参考与延伸阅读</a></li></ol></nav>
+<nav class="article-toc" aria-label="本文目录" data-collapsed="false"><div class="toc-head"><span class="toc-label">本文目录</span><div class="toc-tools" role="group" aria-label="阅读设置"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="缩小字号">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="默认字号">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="放大字号">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">收起目录</button></div></div><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用范围与边界</a></li><li><a href="#section-4">操作步骤</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">失败与修复</a></li><li><a href="#section-7">验收清单</a></li><li><a href="#section-8">可复用产出</a></li><li><a href="#section-9">参考与延伸阅读</a></li></ol></nav>
 <article class="article-body"><p>渲染时间不是最后才出现的问题；分辨率、采样、层数和返工次数要先算成预算。 本页把「渲染：采样与噪点」「云渲染：成本与传输」「资产交接：命名、版本、缓存」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
-<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2 id="section-1">图解</h2>
 <figure class="article-diagram" data-media-id="deep-render-budget-core" data-image-nature="editorial-illustration">
@@ -71,33 +70,14 @@
 </figure>
 <!-- DIAGRAM_END -->
 <h2 id="section-2">先看结论</h2>
-<p>任务：在一次工作会话里把采样定位、云渲染账单和资产交接接成闭环，交出一张写有 50% 低采样结论、10 GB 上传实测和 100 帧成本对比的记录。</p>
-<p>结论：先用 50% 低采样图指出噪点来自灯光还是材质；再实测上传 10 GB 与排队时间；最后把上传、排队、渲染三笔时间相加再和本地比。资产进共享路径并写清版本号，换人能按版本取到同一份。</p>
-<h2 id="section-3">适用条件</h2>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">输入/条件</th><th scope="col">从哪里确认</th><th scope="col">不适用或常见错误</th></tr>
-</thead>
-<tbody>
-<tr><td>「渲染：采样与噪点」的输入</td><td>对应单页、素材清单与现场记录</td><td>别用总采样硬压噪点；找不到来源，时间全烧在渲染上</td></tr>
-<tr><td>「云渲染：成本与传输」的中间结果</td><td>对应单页、样片或工程文件</td><td>别只看每帧单价；上传 10 GB 的时间可能比渲染还长</td></tr>
-<tr><td>「资产交接：命名、版本、缓存」的交接判据</td><td>对应单页与第三次复核</td><td>别把资产放在个人桌面；下一个人找不到</td></tr>
-<tr><td>记录与回放</td><td>同一份记录表、同一组条件</td><td>只记结论不记条件，下一个人无法复做</td></tr>
-<tr><td>时间与设备</td><td>通告单、设备清单或工程版本</td><td>同时改两处，结果无法归因</td></tr>
-</tbody>
-</table></div>
-<p>本页适合已经掌握三个单页、需要在限定时间内把它们接成可交付结果的创作者。它不替代系统训练，也不把某一种工具流程当成唯一答案。</p>
-<h2 id="section-4">怎么做</h2>
-<ol>
-<li>渲 1 张 50% 低采样图，分别看灯光和材质的噪点落点。</li>
-<li>只调材质采样 1 次，灯光采样不动，对比 2 张图。</li>
-<li>上传 10 GB 到云端，记下上传耗时和队列等待各 1 个数字。</li>
-<li>100 帧在本地与云端各跑 1 版，把上传、排队、渲染三笔时间相加。</li>
-<li>把工程、贴图和缓存移到共享路径，写清 1 个版本号。</li>
-<li>附采样参数与资产版本，请对方复渲 1 张 50% 图。</li>
-</ol>
+<p><strong>先用 50% 低采样图指出噪点来自灯光还是材质；再实测上传 10 GB 与排队时间；最后把上传、排队、渲染三笔时间相加再和本地比。资产进共享路径并写清版本号，换人能按版本取到同一份。</strong></p>
+<p>在一次工作会话里把采样定位、云渲染账单和资产交接接成闭环，交出一张写有 50% 低采样结论、10 GB 上传实测和 100 帧成本对比的记录。</p>
+<h2 id="section-3">适用范围与边界</h2>
+<ul><li>别用总采样硬压噪点；找不到来源，时间全烧在渲染上</li><li>别只看每帧单价；上传 10 GB 的时间可能比渲染还长</li><li>别把资产放在个人桌面；下一个人找不到</li></ul>
+<h2 id="section-4">操作步骤</h2>
+<ol><li>渲 1 张 50% 低采样图，分别看灯光和材质的噪点落点。</li><li>只调材质采样 1 次，灯光采样不动，对比 2 张图。</li><li>上传 10 GB 到云端，记下上传耗时和队列等待各 1 个数字。</li><li>100 帧在本地与云端各跑 1 版，把上传、排队、渲染三笔时间相加。</li><li>把工程、贴图和缓存移到共享路径，写清 1 个版本号。</li><li>附采样参数与资产版本，请对方复渲 1 张 50% 图。</li></ol>
 <h2 id="section-5">完整例子</h2>
-<p>条件：TVCN 编写的演练，不是客户案例或实测。低采样固定 50%，上传样本固定 10 GB，成本对比固定 100 帧，资产只留 1 个共享版本号。</p>
+<p>设定：TVCN 编写的演练，不是客户案例或实测。低采样固定 50%，上传样本固定 10 GB，成本对比固定 100 帧，资产只留 1 个共享版本号。</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">步骤</th><th scope="col">输入与动作</th><th scope="col">可观察结果</th></tr>
@@ -112,19 +92,7 @@
 </tbody>
 </table></div>
 <p>失败对照：第 4 步若云端每帧单价便宜，但 100 帧加上 10 GB 上传与排队后比本地多 10 分钟，回到「三笔账一起算」这条判据，按实测数字改写结论。不要把缓存留在个人桌面，换人打不开同一版本时，采样对照也无法复现。</p>
-<h2 id="section-6">决策表</h2>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">现场情况</th><th scope="col">优先动作</th><th scope="col">替代动作</th><th scope="col">验证方法</th></tr>
-</thead>
-<tbody>
-<tr><td>总采样翻倍仍压不住噪点</td><td>先跑 50% 低采样图，分别看灯光和材质落点</td><td>只调材质采样一版作对照</td><td>低采样图上能指认噪点来自哪一项，再决定预算花在哪</td></tr>
-<tr><td>云端每帧单价便宜，交期却更晚</td><td>把上传 10 GB 的耗时和队列等待一起记进报价表</td><td>用同一工程在本地跑一遍作对照</td><td>上传、排队、渲染三笔时间相加后仍比本地短</td></tr>
-<tr><td>资产在个人桌面，换人找不到缓存</td><td>把工程、贴图和缓存移到共享路径并写清版本</td><td>只给对方路径与命名规则，让他自己取一次</td><td>对方按路径能打开同一版本，不需要问文件名</td></tr>
-<tr><td>同一工程换人渲染，噪点落点不同</td><td>交接表附上灯光/材质采样参数与资产版本</td><td>让对方先渲一张 50% 低采样图</td><td>低采样结果与交接图指向同一来源</td></tr>
-</tbody>
-</table></div>
-<h2 id="section-7">失败与修复</h2>
+<h2 id="section-6">失败与修复</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">现象</th><th scope="col">真正原因</th><th scope="col">修复动作</th></tr>
@@ -136,7 +104,7 @@
 <tr><td>同一工程渲出不同噪点</td><td>采样参数和资产版本没进交接</td><td>附参数与版本，先复渲低采样图</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-8">验收清单</h2>
+<h2 id="section-7">验收清单</h2>
 <ul>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>50% 低采样图能指出噪点来自灯光或材质 1 项</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>材质采样单独调 1 次，总采样未翻倍</span></label></li>
@@ -145,9 +113,8 @@
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>工程、贴图、缓存在共享路径，版本号 1 份，对方按版本打开</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>对方复渲 1 张 50% 图指向同一来源；失败版与原因各有存档。</span></label></li>
 </ul>
-<h2 id="section-9">可复用产出</h2>
+<h2 id="section-8">可复用产出</h2>
 <a href="../../assets/templates/deep-render-budget-record.zh.md" download>下载渲染预算记录模板（Markdown）</a> 模板包含本页专属字段：50% 低采样噪点落点、材质采样 1 次调整、10 GB 上传与排队实测、100 帧两版成本、三笔时间合计、共享路径与 1 个版本号。每份只记录可观察事实，不用「更便宜」这类没有数字支撑的结论。
-<h2 id="section-10">边界</h2>
 <figure class="article-photo" data-media-id="photo-animation-animafilm-studio-2020-2022" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="../../assets/media/derived/photo-animation-animafilm-studio-2020-2022-400.webp 640w, ../../assets/media/derived/photo-animation-animafilm-studio-2020-2022-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="../../assets/media/derived/photo-animation-animafilm-studio-2020-2022-800.webp" alt="渲染预算：先算，再渲 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="591" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：渲染预算：先算，再渲。 <span class="media-credit">摄影：Alisahib2001 · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -160,11 +127,10 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源说明 / Sources</p><span class="mono">公开来源与现场复核</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
-<p>上游读 <a href="https://his.tvcn.org/article/screen-size/">屏幕尺寸与观看距离：先算，再定景别</a>，下游读 <a href="https://learn.tvcn.org/article/live-encoding/">直播编码：码率、推流、备份</a>，横向读 <a href="https://learn.tvcn.org/article/deep-loop-cycle-design/">循环动作：走、跑、呼吸的一次设计</a>。</p>
-<h2 id="section-11">参考与延伸阅读</h2>
+<h2 id="section-9">参考与延伸阅读</h2>
 <ul>
-<li>[S62] <a href="https://docs.blender.org/manual/en/latest/" target="_blank" rel="noopener">Blender：官方手册</a> — 2026-11-26 访问。用于核对「问题」一节的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · <a href="https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/" target="_blank" rel="noopener">存档快照</a></li>
-<li>[S59] <a href="https://helpx.adobe.com/after-effects/user-guide.html" target="_blank" rel="noopener">Adobe：After Effects 官方指南</a> — 2026-11-26 访问。用于核对「判断」一节的术语/方法/规则（After Effects 官方指南，不是合成美学结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · <a href="https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html" target="_blank" rel="noopener">存档快照</a></li>
+<li>[S62] <a href="https://docs.blender.org/manual/en/latest/" target="_blank" rel="noopener">Blender：官方手册</a> — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · <a href="https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/" target="_blank" rel="noopener">存档快照</a></li>
+<li>[S59] <a href="https://helpx.adobe.com/after-effects/user-guide.html" target="_blank" rel="noopener">Adobe：After Effects 官方指南</a> — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（After Effects 官方指南，不是合成美学结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · <a href="https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html" target="_blank" rel="noopener">存档快照</a></li>
 </ul>
 </aside>
 

@@ -48,105 +48,59 @@
 </header>
 <main id="main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
-<div class="breadcrumbs"><a href="../../../">Home</a><span>/</span><a href="../../../section/shoot/">Shooting</a><span>/</span><span>Exposure swaps: doubling ISO equals one stop of shutter</span></div>
+<div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="../../../en/section/shoot/">Shooting</a><span>/</span><span>Exposure swaps: doubling ISO equals one stop of shutter</span></div>
 <div class="v5-lesson-bar" data-v5-lesson>
-  <a href="../../../section/shoot/">← 📷 Shooting</a>
+  <a href="../../../en/section/shoot/">← 📷 Shooting</a>
   <span class="v5-tag">Intermediate</span>
   <span class="v5-small v5-muted">~9 min read · Article</span>
   
 </div>
 <header class="article-hero"><p class="eyebrow">Shooting / Article</p><h1>Exposure swaps: doubling ISO equals one stop of shutter</h1><p class="article-deck">One worked example of swapping exposure controls: ISO 100 to 200 adds 1 stop, shutter 1/50 to 1/100 removes 1 stop, and brightness stays the same.</p><div class="article-meta"><span class="v5-tag v5-ct" data-content-type="practical-guide">Practical guide</span><span>Article · Intermediate</span><span>TVCN editors</span><span>Last verified 2026-12-16</span></div></header>
-<nav class="article-toc" aria-label="On this page" data-collapsed="false"><div class="toc-head"><span class="toc-label">On this page</span><div class="toc-tools" role="group" aria-label="Reading settings"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="Smaller text">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="Default text">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="Larger text">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">Collapse</button></div></div><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">When to use it</a></li><li><a href="#section-4">How to do it</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Deep read: limits and re-check</a></li><li><a href="#section-9">Acceptance</a></li><li><a href="#section-10">Same-site next reads</a></li><li><a href="#section-11">Retest record</a></li></ol></nav>
-<article class="article-body"><!-- DEEP_DIVE_START -->
-<p>Task: indoors at 1/50 second and ISO 100 with normal exposure, you want 1/100 second to reduce motion blur; calculate what ISO restores brightness.</p>
+<nav class="article-toc" aria-label="On this page" data-collapsed="false"><div class="toc-head"><span class="toc-label">On this page</span><div class="toc-tools" role="group" aria-label="Reading settings"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="Smaller text">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="Default text">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="Larger text">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">Collapse</button></div></div><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Scope and limits</a></li><li><a href="#section-4">How to do it</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Failure and fix</a></li><li><a href="#section-7">Acceptance</a></li><li><a href="#section-8">Same-site next reads</a></li></ol></nav>
+<article class="article-body"><p>Task: indoors at 1/50 second and ISO 100 with normal exposure, you want 1/100 second to reduce motion blur; calculate what ISO restores brightness.</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">Diagram</h2>
 <figure data-media-id="article-exposure-swap-core" class="article-diagram" data-image-nature="editorial-illustration">
 <img src="../../../assets/notes/cr-article-exposure-swap-en-en.svg" width="1280" height="720" alt="Four-step check diagram for Exposure swaps: doubling ISO equals one stop of shutter" loading="lazy" decoding="async">
-<figcaption>See the one-stop swap: shutter 1/50 to 1/100 halves light, ISO 100 to 200 doubles gain, brightness holds. <span class="fig-nature">Editorial diagram, not a project photograph.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+<figcaption>This figure maps Exposure swaps: doubling ISO equals one stop of shutter in order — Shoot a baseline at 1/50 and ISO 100, confirm normal brightness and no clipped histogram; then Move shutter from 1/50 to 1/100, losing 1 stop, and take a frame to confirm it darkens. <span class="fig-nature">Editorial diagram, not a project photograph.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <h2 id="section-2">Start with the answer</h2>
-<p>Answer: shutter from 1/50 to 1/100 removes one stop of light and ISO 100 to 200 adds one stop back; brightness holds, at the cost of slightly more noise.</p>
-<h2 id="section-3">When to use it</h2>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">Condition</th><th scope="col">How to confirm</th><th scope="col">Not suitable</th></tr>
-</thead>
-<tbody>
-<tr><td>Indoor ambient or continuous light, one camera</td><td>One swap example and two comparison stills</td><td>ND filters and studio flash sync</td></tr>
-<tr><td>Normal exposure at 1/50 and ISO 100</td><td>Recalculate by the doubling rule</td><td>High-speed or long-exposure specialty work</td></tr>
-</tbody>
-</table></div>
+<p><strong>shutter from 1/50 to 1/100 removes one stop of light and ISO 100 to 200 adds one stop back; brightness holds, at the cost of slightly more noise.</strong></p>
+<h2 id="section-3">Scope and limits</h2>
+<ul><li>ND filters and studio flash sync</li><li>High-speed or long-exposure specialty work</li></ul>
 <h2 id="section-4">How to do it</h2>
-<ol>
-<li>Shoot a baseline at 1/50 and ISO 100, confirm normal brightness and no clipped histogram.</li>
-<li>Move shutter from 1/50 to 1/100, losing 1 stop, and take a frame to confirm it darkens.</li>
-<li>Double ISO from 100 to 200 for 1 stop back with aperture unchanged and take a comparison frame.</li>
-<li>Compare histograms and noise in both frames, logging shutter, ISO and the one-stop swap conclusion.</li>
-</ol>
-<a href="../../../assets/templates/article-exposure-swap-record.en.md" download>Download the record template (Markdown)</a>
+<ol><li>Shoot a baseline at 1/50 and ISO 100, confirm normal brightness and no clipped histogram.</li><li>Move shutter from 1/50 to 1/100, losing 1 stop, and take a frame to confirm it darkens.</li><li>Double ISO from 100 to 200 for 1 stop back with aperture unchanged and take a comparison frame.</li><li>Compare histograms and noise in both frames, logging shutter, ISO and the one-stop swap conclusion.</li></ol>
 <h2 id="section-5">Worked example</h2>
-<p>Conditions: baseline 1/50, ISO 100, aperture fixed. Recalc: shutter 1/50 to 1/100 is 1 stop or half the light; ISO 100 to 200 is 1 stop or double gain; 1/2 x 2 = 1, brightness unchanged. Retest: two frames differ in mean brightness by 5% or less, with slightly more noise at ISO 200.</p>
-<h2 id="section-6">Decision table</h2>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">Situation</th><th scope="col">First action</th><th scope="col">How to verify</th></tr>
-</thead>
-<tbody>
-<tr><td>In the exposure swap the frame darkens at 1/100</td><td>ISO left at 100</td><td>Double ISO to 200 to restore 1 stop</td></tr>
-<tr><td>ISO 200 shows visible noise</td><td>Indoor light too dim</td><td>Stay at 1/50 or add one lamp to return to ISO 100</td></tr>
-<tr><td>Histogram clips highlights</td><td>ISO reached 400 with exposure compensation added</td><td>Return to 200 with aperture fixed</td></tr>
-<tr><td>1/100 still shows motion blur</td><td>Subject moves fast</td><td>Move to 1/200 and double ISO again to 400</td></tr>
-</tbody>
-</table></div>
-<h2 id="section-7">Failure and fix</h2>
+<p>Set-up: baseline 1/50, ISO 100, aperture fixed. Recalc: shutter 1/50 to 1/100 is 1 stop or half the light; ISO 100 to 200 is 1 stop or double gain; 1/2 x 2 = 1, brightness unchanged. Retest: two frames differ in mean brightness by 5% or less, with slightly more noise at ISO 200.</p>
+<h2 id="section-6">Failure and fix</h2>
+<p>The failures below cover the most common ways Exposure swaps goes wrong; each symptom names its cause and the check that proves the fix.</p>
 <ul>
 <li>Symptom: Two controls change and frame overexposes; Cause: Aperture moved too; Fix: Lock aperture and swap only shutter and ISO.</li>
 <li>Symptom: Noise too heavy; Cause: ISO raised 2 stops; Fix: Add one lamp or drop shutter 1 stop instead.</li>
 <li>Symptom: Histogram unreliable; Cause: Auto exposure active; Fix: Switch to manual exposure and relock before comparing.</li>
 </ul>
-<h2 id="section-8">Deep read: limits and re-check</h2>
-<p>The first decision-table row describes &quot;In the exposure swap the frame darkens at 1/100&quot;, with &quot;ISO left at 100&quot; as the first action and &quot;Double ISO to 200 to restore 1 stop&quot; as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.</p>
-<p>The typical failure on this page is &quot;Symptom: Two controls change and frame overexposes; Cause: Aperture moved too; Fix: Lock aperture and swap only shutter and ISO.&quot;. Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with &quot;Baseline is 1/50, ISO 100, aperture fixed&quot; and note the date, conditions and observed result while running &quot;Shoot a baseline at 1/50 and ISO 100, confirm normal brightness and no clipped histogram.&quot;. If any of the three items does not match, return to step one and write down why.</p>
-<h2 id="section-9">Acceptance</h2>
-<ul>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Baseline is 1/50, ISO 100, aperture fixed</span></label></li>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Shutter 1/50 to 1/100 stated as 1 stop less light</span></label></li>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>ISO 100 to 200 stated as 1 stop more gain</span></label></li>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Recalc 1/2 x 2 = 1 for equal brightness</span></label></li>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Two frames differ in mean brightness by 5% or less</span></label></li>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Logs noise change at ISO 200 and a verdict</span></label></li>
-</ul>
-<h2 id="section-10">Same-site next reads</h2>
-<a href="../../../en/article/article-wind-sound/">Windproof location sound: 3 fixes and one 30-second test</a> · <a href="../../../en/article/history-weather-window/">Exterior shooting and weather windows: from watching the sky to 3-hour window sheets</a>
-<p>Further reading: <a href="https://learn.tvcn.org/en/article/exposure/">Exposure</a> · <a href="https://learn.tvcn.org/en/article/wireless-lav/">Wireless lav</a></p>
-<h2 id="section-11">Retest record</h2>
+<h2 id="section-7">Acceptance</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
-<tr><th scope="col">Field</th><th scope="col">Record</th></tr>
+<tr><th scope="col">Check</th><th scope="col">Pass signal</th><th scope="col">Record</th></tr>
 </thead>
 <tbody>
-<tr><td>Date</td><td>Logged 2026-12-16; retest every 6 months or when conditions change</td></tr>
-<tr><td>Conditions</td><td>Indoor ambient or continuous light, one camera (confirm by: One swap example and two comparison stills)</td></tr>
-<tr><td>Equipment and setting</td><td>Shoot a baseline at 1/50 and ISO 100</td></tr>
-<tr><td>Observed result</td><td>Baseline is 1/50, ISO 100, aperture fixed</td></tr>
-<tr><td>Failure condition</td><td>Symptom: Two controls change and frame overexposes; Cause: Aperture moved too; Fix: Lock aperture and swap only shutter and ISO.</td></tr>
+<tr><td>Check 1</td><td>Baseline is 1/50, ISO 100, aperture fixed</td><td>Pass / fail, with date</td></tr>
+<tr><td>Check 2</td><td>Shutter 1/50 to 1/100 stated as 1 stop less light</td><td>Pass / fail, with date</td></tr>
+<tr><td>Check 3</td><td>ISO 100 to 200 stated as 1 stop more gain</td><td>Pass / fail, with date</td></tr>
+<tr><td>Check 4</td><td>Recalc 1/2 x 2 = 1 for equal brightness</td><td>Pass / fail, with date</td></tr>
+<tr><td>Check 5</td><td>Two frames differ in mean brightness by 5% or less</td><td>Pass / fail, with date</td></tr>
+<tr><td>Check 6</td><td>Logs noise change at ISO 200 and a verdict</td><td>Pass / fail, with date</td></tr>
 </tbody>
 </table></div>
-<figure class="article-photo" data-media-id="photo-shoot-52nd-ces-conducts-large-scale-runway-lighting-restor" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="../../../assets/media/derived/photo-shoot-52nd-ces-conducts-large-scale-runway-lighting-restor-400.webp 640w, ../../../assets/media/derived/photo-shoot-52nd-ces-conducts-large-scale-runway-lighting-restor-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="../../../assets/media/derived/photo-shoot-52nd-ces-conducts-large-scale-runway-lighting-restor-800.webp" alt="Licensed stock context photo related to Exposure swaps: doubling ISO equals one stop of shutter (not a test of this page)" width="1280" height="851" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>Stock/documentary context photo, not a test of this page: Exposure swaps: doubling ISO equals one stop of shutter. <span class="media-credit">Photo: U.S. Air Force photo by Airman 1st Class Gretchen McCarty · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
-</figure>
-<figure class="article-photo" data-media-id="photo-shoot-track-up-to-dolly-lane-geograph-org-uk-7325643" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="../../../assets/media/derived/photo-shoot-track-up-to-dolly-lane-geograph-org-uk-7325643-400.webp 640w, ../../../assets/media/derived/photo-shoot-track-up-to-dolly-lane-geograph-org-uk-7325643-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="../../../assets/media/derived/photo-shoot-track-up-to-dolly-lane-geograph-org-uk-7325643-800.webp" alt="Licensed stock context photo related to Exposure swaps: doubling ISO equals one stop of shutter (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>Stock/documentary context photo, not a test of this page: Exposure swaps: doubling ISO equals one stop of shutter. <span class="media-credit">Photo: Bill Boaden · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
-</figure></article>
+<h2 id="section-8">Same-site next reads</h2>
+<a href="../../../en/article/article-wind-sound/">Windproof location sound: 3 fixes and one 30-second test</a> · <a href="../../../en/article/history-weather-window/">Exterior shooting and weather windows: from watching the sky to 3-hour window sheets</a></article>
 <aside class="article-credit"><div class="article-credit-head"><p class="eyebrow">About this page</p><span class="mono">2026-12-16</span></div><div class="article-credit-grid"><div><b>Author</b><p>TVCN editors</p></div><div><b>Type</b><p>TVCN editorial content; experience notes only cover the conditions stated on this page and do not replace field testing.</p></div><div><b>Limits</b><p>Methods and parameters follow the source block and the page itself; re-test against the checklist when conditions change.</p></div></div></aside>
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">Sources</p><span class="mono">No external citations</span></div>
 <p class="source-types">This page separates field judgement from public sources; where no external source is cited it states experience limits only.</p>
-<p>Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.</p>
+<p>Experience note: &quot;Exposure swaps: doubling ISO equals one stop of shutter&quot; is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.</p>
 </aside>
 
 <div class="related"><a href="../../../en/article/exposure/">The Exposure Triangle: Protect the Highlights First</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../../en/article/wireless-lav/">Wireless Lav: Hide It, Back It Up</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../../en/article/ratio/">Lighting Ratio: Measure the Relationship Before You Shoot</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></div>

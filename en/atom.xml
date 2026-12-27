@@ -4458,4 +4458,277 @@
     <updated>2026-12-18T00:00:00+08:00</updated>
     <summary>A teaching exercise, not a real race record: one camera, a 5km route and four safety checkpoints — practising low-light shooting, crew safety and a 90-second event recap.</summary>
   </entry>
+  <entry>
+    <title>The Local AI Film Set Path: Connecting Traditional Production to Local AI Output</title>
+    <id>https://learn.tvcn.org/en/article/path-local-ai-film/</id>
+    <link href="https://learn.tvcn.org/en/article/path-local-ai-film/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>A seven-station learning path from one-line story, boards and look cards, shot split, local generation, voice and subtitles to delivery records, with VRAM and schedule formulas for a 60-second sample.</summary>
+  </entry>
+  <entry>
+    <title>Teaching debrief: 60-second bookshop film with 6 live shots and 3 local AI inserts</title>
+    <id>https://learn.tvcn.org/en/article/case-local-ai-bookshop/</id>
+    <link href="https://learn.tvcn.org/en/article/case-local-ai-bookshop/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Two people, 24GB VRAM and two days: 6 live shots keep the shop real while local AI supplies 3 inserts; shot split, cost, hours and fixes for a first hybrid short.</summary>
+  </entry>
+  <entry>
+    <title>Teaching debrief: 30-second product film with live subject and local AI backgrounds</title>
+    <id>https://learn.tvcn.org/en/article/case-hybrid-product-30s/</id>
+    <link href="https://learn.tvcn.org/en/article/case-hybrid-product-30s/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>No studio and no model: 4 tabletop product shots live, 4 environment plates generated locally and composited; compares set building, talent and QA with an all-live plan and explains 2 reworked plates.</summary>
+  </entry>
+  <entry>
+    <title>Teaching debrief: one night scene across live, AI-generated and hybrid routes</title>
+    <id>https://learn.tvcn.org/en/article/case-one-scene-night/</id>
+    <link href="https://learn.tvcn.org/en/article/case-one-scene-night/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>The same 4 night shots made three ways: 2 hours live, 18 local AI tries, hybrid backgrounds only; compare light, identity, sound, hours and cost, then split shots by role.</summary>
+  </entry>
+  <entry>
+    <title>Teaching debrief: AI subtitles and a local narrated track for an 8-minute documentary</title>
+    <id>https://learn.tvcn.org/en/article/case-ai-subtitle-voice-doc/</id>
+    <link href="https://learn.tvcn.org/en/article/case-ai-subtitle-voice-doc/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Local transcription plus 37 human edits, subtitle QC at 16 characters per line and CPS 9, then a licensed local TTS accessible track labelled synthetic; five steps, fixes and delivery list.</summary>
+  </entry>
+  <entry>
+    <title>Local AI budget and schedule sheet template: VRAM first, hours second</title>
+    <id>https://learn.tvcn.org/en/article/tool-ai-budget-time/</id>
+    <link href="https://learn.tvcn.org/en/article/tool-ai-budget-time/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Put minutes per run × tries per shot × shots into the budget: 24GB, 16GB and under-12GB tiers with schedule factors, copyable fields and a 10-shot sample calculation.</summary>
+  </entry>
+  <entry>
+    <title>Live + AI hybrid call sheet template: one row says who does what and when</title>
+    <id>https://learn.tvcn.org/en/article/tool-ai-hybrid-call-sheet/</id>
+    <link href="https://learn.tvcn.org/en/article/tool-ai-hybrid-call-sheet/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>A call sheet for hybrid jobs: add four columns to the time slot and live unit rows — post/AI in parallel, contains AI, reviewer, record card number — with a filled four-slot example.</summary>
+  </entry>
+  <entry>
+    <title>Shot continuity checklist template: live baseline vs AI regeneration</title>
+    <id>https://learn.tvcn.org/en/article/tool-ai-shot-continuity/</id>
+    <link href="https://learn.tvcn.org/en/article/tool-ai-shot-continuity/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Six continuity items: light direction and ratio, colour temperature, focal length and perspective, motion and axis, wardrobe and props, sound; fill the live baseline first, then pass each AI shot item by item.</summary>
+  </entry>
+  <entry>
+    <title>Voice clearance checklist template: keep human, cloned and synthetic voices separate</title>
+    <id>https://learn.tvcn.org/en/article/tool-ai-voice-license/</id>
+    <link href="https://learn.tvcn.org/en/article/tool-ai-voice-license/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Five clearance rows — voice source, scope of use, term and territory, AI label, credit and buyout — with what to write, what goes wrong if missing, and a filled example.</summary>
+  </entry>
+  <entry>
+    <title>AI subtitle QC five-step checklist template: read it before viewers do</title>
+    <id>https://learn.tvcn.org/en/article/tool-ai-subtitle-qc/</id>
+    <link href="https://learn.tvcn.org/en/article/tool-ai-subtitle-qc/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Five checks — read-through, timing, line length and CPS, names and numbers, label and delivery — with measurable thresholds (1 to 6 seconds, 16 full-width chars, CPS 9) and an error table.</summary>
+  </entry>
+  <entry>
+    <title>Night-scene lighting sheet template: live settings next to prompt wording</title>
+    <id>https://learn.tvcn.org/en/article/tool-one-scene-night-lighting/</id>
+    <link href="https://learn.tvcn.org/en/article/tool-one-scene-night-lighting/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Five positions — key, rim, ambient, ratio and shadow, colour balance — each with a live example and matching prompt wording; fill the sheet before shooting and compare item by item after generation.</summary>
+  </entry>
+  <entry>
+    <title>Director path: from one line to a deliverable film</title>
+    <id>https://learn.tvcn.org/en/article/path-director/</id>
+    <link href="https://learn.tvcn.org/en/article/path-director/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Practise directing through four stages—story, shot list, set and delivery—with a deliverable and acceptance bar at each, for your first self-led short under 3 minutes.</summary>
+  </entry>
+  <entry>
+    <title>Cinematographer path: stabilise one scene before style</title>
+    <id>https://learn.tvcn.org/en/article/path-cinematographer/</id>
+    <link href="https://learn.tvcn.org/en/article/path-cinematographer/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Build camera judgement through exposure, lens, light and movement: one scene and one variable per stage, with measurement habits and an acceptance checklist.</summary>
+  </entry>
+  <entry>
+    <title>Sound path: clarity first, texture later</title>
+    <id>https://learn.tvcn.org/en/article/path-sound/</id>
+    <link href="https://learn.tvcn.org/en/article/path-sound/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>A 90-minute location sound routine across mic choice, levels, backup and room tone, with observable targets and failure notes for each stage.</summary>
+  </entry>
+  <entry>
+    <title>Editor-colourist path: make it clear, then make it look good</title>
+    <id>https://learn.tvcn.org/en/article/path-editor-colorist/</id>
+    <link href="https://learn.tvcn.org/en/article/path-editor-colorist/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Work through structure, rhythm, colour and delivery on a 1-minute film: rough cut, fine cut, grade and export, with a reusable acceptance checklist.</summary>
+  </entry>
+  <entry>
+    <title>Producer path: control scope, budget, schedule and delivery with four sheets</title>
+    <id>https://learn.tvcn.org/en/article/path-producer/</id>
+    <link href="https://learn.tvcn.org/en/article/path-producer/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Run small productions with a scope sheet, budget, call sheet and delivery list instead of verbal promises—built for 2–5 person crews shooting in one day.</summary>
+  </entry>
+  <entry>
+    <title>Screenwriter path: turn an idea into a shootable, actable script</title>
+    <id>https://learn.tvcn.org/en/article/path-screenwriter/</id>
+    <link href="https://learn.tvcn.org/en/article/path-screenwriter/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Four steps for short-film writing—one-line premise, three-act event cards, scene goal and turn, table read—each with a checkable deliverable.</summary>
+  </entry>
+  <entry>
+    <title>Unboxing and review videos: verdict first, evidence next</title>
+    <id>https://learn.tvcn.org/en/article/review-unboxing/</id>
+    <link href="https://learn.tvcn.org/en/article/review-unboxing/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>A complete 45–90 second review structure—3-second hook, unboxing detail, real use and verdict—with disclosure, drawbacks and acceptance checks.</summary>
+  </entry>
+  <entry>
+    <title>Video essay: make images argue, not just decorate</title>
+    <id>https://learn.tvcn.org/en/article/video-essay/</id>
+    <link href="https://learn.tvcn.org/en/article/video-essay/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>How to write a 4–10 minute video essay: one thesis, 6–8 pieces of evidence, a real counterargument and limits on quotation, with a table, steps and failure notes.</summary>
+  </entry>
+  <entry>
+    <title>Public service ad: one action in 30–60 seconds</title>
+    <id>https://learn.tvcn.org/en/article/psa/</id>
+    <link href="https://learn.tvcn.org/en/article/psa/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>The standard PSA structure—one concrete behaviour, one credible reason, one actionable next step—with timing, ethics limits and failure notes.</summary>
+  </entry>
+  <entry>
+    <title>Pitch video: problem, solution, proof and ask in 90 seconds</title>
+    <id>https://learn.tvcn.org/en/article/pitch-video/</id>
+    <link href="https://learn.tvcn.org/en/article/pitch-video/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>A four-part 90-second pitch—real problem, demonstrable solution, checkable proof, clear ask—with timing, number checks and overclaim warnings.</summary>
+  </entry>
+  <entry>
+    <title>Live commerce: one selling point and one objection per loop</title>
+    <id>https://learn.tvcn.org/en/article/live-commerce/</id>
+    <link href="https://learn.tvcn.org/en/article/live-commerce/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>A 20-minute live-selling loop—show, demo, answer, call to action—with compliance limits on claims, inventory and scarcity plus an acceptance checklist.</summary>
+  </entry>
+  <entry>
+    <title>Gameplay highlight: conflict in 3 seconds, payoff in 30</title>
+    <id>https://learn.tvcn.org/en/article/gameplay-highlight/</id>
+    <link href="https://learn.tvcn.org/en/article/gameplay-highlight/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>How to cut 30–60 second gameplay highlights: 60fps capture, selecting moments, keeping game audio, captioning play, with setup table and pitfalls.</summary>
+  </entry>
+  <entry>
+    <title>Industrial and auto films: process, craft and specs as evidence</title>
+    <id>https://learn.tvcn.org/en/article/industrial-auto/</id>
+    <link href="https://learn.tvcn.org/en/article/industrial-auto/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>A credible approach to factory, line and auto films—safety sign-off, process wides, key details and spec captions—with a shot table, pitfalls and checks.</summary>
+  </entry>
+  <entry>
+    <title>Local life and small-shop films: one person, one action, one change</title>
+    <id>https://learn.tvcn.org/en/article/local-life/</id>
+    <link href="https://learn.tvcn.org/en/article/local-life/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>How to make a 60-second local-life or shop film with daily action, relationship, small change and real sound—plus consent, interview limits and checks.</summary>
+  </entry>
+  <entry>
+    <title>Travel destination video: clear route, credible feeling</title>
+    <id>https://learn.tvcn.org/en/article/travel-destination/</id>
+    <link href="https://learn.tvcn.org/en/article/travel-destination/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>A four-part destination video—why go, how to move, on-site detail, practical info—with safety, budget, likeness and music boundaries.</summary>
+  </entry>
+  <entry>
+    <title>Employer brand video: real job stories recruit better than slogans</title>
+    <id>https://learn.tvcn.org/en/article/employer-brand/</id>
+    <link href="https://learn.tvcn.org/en/article/employer-brand/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>A 60–90 second employer brand film—real workday, concrete challenge, team or growth, job facts—with employee consent, anti-discrimination and checks.</summary>
+  </entry>
+  <entry>
+    <title>Course promo: show what learners can do, then how they get there</title>
+    <id>https://learn.tvcn.org/en/article/course-promo/</id>
+    <link href="https://learn.tvcn.org/en/article/course-promo/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>How to structure a 60–90 second course promo—outcome, modules, learning format, who it fits—with real assignment proof and outcome limits.</summary>
+  </entry>
+  <entry>
+    <title>Rainy outdoor interview: 1 camera, 2 audio paths, 3 checks</title>
+    <id>https://learn.tvcn.org/en/article/case-rain-interview/</id>
+    <link href="https://learn.tvcn.org/en/article/case-rain-interview/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>A 25-minute rainy interview debrief covering rain protection, camera placement, dual audio, three on-site checks and recovery lessons.</summary>
+  </entry>
+  <entry>
+    <title>Two-camera talk debrief: 15 minutes to shoot, 30 seconds to sync</title>
+    <id>https://learn.tvcn.org/en/article/case-two-camera-talk/</id>
+    <link href="https://learn.tvcn.org/en/article/case-two-camera-talk/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>A complete debrief for a 15-minute two-person talk: camera axis, matched settings, dual audio, sync and editing fixes.</summary>
+  </entry>
+  <entry>
+    <title>Mixed-light grading debrief: matching window, tungsten and LED</title>
+    <id>https://learn.tvcn.org/en/article/case-color-match-mixed/</id>
+    <link href="https://learn.tvcn.org/en/article/case-color-match-mixed/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>A grading debrief from a 5-shot mixed-light interior: grey card on set, scope matching, skin correction and 3 common failures.</summary>
+  </entry>
+  <entry>
+    <title>Sound rescue debrief: fixing noise, clipping and drift</title>
+    <id>https://learn.tvcn.org/en/article/case-sound-rescue/</id>
+    <link href="https://learn.tvcn.org/en/article/case-sound-rescue/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>A rescue order for three common audio failures—find backups first, then denoise and add room tone, finally sync and mix—with a 45-second example.</summary>
+  </entry>
+  <entry>
+    <title>Multi-platform cut checklist: one master, three versions</title>
+    <id>https://learn.tvcn.org/en/article/tool-multiplatform-cut-check/</id>
+    <link href="https://learn.tvcn.org/en/article/tool-multiplatform-cut-check/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>A checklist for cutting 16:9, 9:16 and 1:1 from one master: framing safe areas, first 3 seconds, captions and export specs.</summary>
+  </entry>
+  <entry>
+    <title>Vertical 9:16 safe-area template: caption placement on 1080×1920</title>
+    <id>https://learn.tvcn.org/en/article/tool-vertical-safe-area/</id>
+    <link href="https://learn.tvcn.org/en/article/tool-vertical-safe-area/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>A pixel-level safe-area template for vertical video: where to place titles, eyeline, captions and areas covered by app buttons, with specs and checks.</summary>
+  </entry>
+  <entry>
+    <title>Interview call-sheet template: 6 blocks, 8 questions, consent</title>
+    <id>https://learn.tvcn.org/en/article/tool-interview-call-sheet/</id>
+    <link href="https://learn.tvcn.org/en/article/tool-interview-call-sheet/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>A ready-to-copy interview call sheet covering prep, arrival, interview, inserts, backup and wrap, with 8 question slots and consent checks.</summary>
+  </entry>
+  <entry>
+    <title>Lighting power and safety plan</title>
+    <id>https://learn.tvcn.org/en/article/tool-lighting-power-plan/</id>
+    <link href="https://learn.tvcn.org/en/article/tool-lighting-power-plan/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>A power and circuit plan for small-crew interiors: watts, circuit splitting, extension cords and four safety checks to avoid tripping breakers and overheating.</summary>
+  </entry>
+  <entry>
+    <title>Location scout scorecard: six scores before shoot day</title>
+    <id>https://learn.tvcn.org/en/article/tool-location-scout/</id>
+    <link href="https://learn.tvcn.org/en/article/tool-location-scout/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>A printable location scout scorecard scoring light, sound, power, access, permits and backup from 1 to 5, with fixes for low scores.</summary>
+  </entry>
+  <entry>
+    <title>Image and voice release pack: six fields not to miss</title>
+    <id>https://learn.tvcn.org/en/article/tool-release-consent-pack/</id>
+    <link href="https://learn.tvcn.org/en/article/tool-release-consent-pack/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>A plain-language image and voice release checklist with purpose, platforms, term, territory, edits and withdrawal, plus notes on minors and guardians.</summary>
+  </entry>
+  <entry>
+    <title>Final delivery QC checklist: five minutes before export</title>
+    <id>https://learn.tvcn.org/en/article/tool-delivery-qc-check/</id>
+    <link href="https://learn.tvcn.org/en/article/tool-delivery-qc-check/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Eight pre-delivery QC checks—technical specs, loudness, captions, black frames, naming, licences and dual backup—with a copyable checklist.</summary>
+  </entry>
 </feed>

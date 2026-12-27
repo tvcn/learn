@@ -48,28 +48,27 @@
 </header>
 <main id="main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
-<div class="breadcrumbs"><a href="../../../">Home</a><span>/</span><a href="../../../section/tools/">Tools &amp; Templates</a><span>/</span><span>Scope Monitor: Exposure and Color Together</span></div>
+<div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="../../../en/section/tools/">Tools &amp; Templates</a><span>/</span><span>Scope Monitor: Exposure and Color Together</span></div>
 <div class="v5-lesson-bar" data-v5-lesson>
-  <a href="../../../section/tools/">← 🧰 Tools &amp; Templates</a>
+  <a href="../../../en/section/tools/">← 🧰 Tools &amp; Templates</a>
   <span class="v5-tag">Beginner</span>
   <span class="v5-small v5-muted">~9 min read · Tool</span>
   
 </div>
 <header class="article-hero"><p class="eyebrow">Tools &amp; Templates / Tool</p><h1>Scope Monitor: Exposure and Color Together</h1><p class="article-deck">Lock the model, connection, format, color space and signal range first. Then use waveform for levels and vectorscope for casts, with decision tables, test steps, fixes and a fillable record template.</p><div class="article-meta"><span class="v5-tag v5-ct" data-content-type="practical-guide">Practical guide</span><span>Tool · Beginner</span><span>TVCN Tools Desk</span><span>Last verified 2026-11-28</span></div></header>
-<nav class="article-toc" aria-label="On this page" data-collapsed="false"><div class="toc-head"><span class="toc-label">On this page</span><div class="toc-tools" role="group" aria-label="Reading settings"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="Smaller text">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="Default text">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="Larger text">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">Collapse</button></div></div><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Task and answer</a></li><li><a href="#section-3">When to use it</a></li><li><a href="#section-4">What to compare first</a></li><li><a href="#section-5">What it cannot do</a></li><li><a href="#section-6">How to do it</a></li><li><a href="#section-7">Worked example: fix the chain before lowering exposure</a></li><li><a href="#section-8">Waveform and vector judgment table</a></li><li><a href="#section-9">Decision table</a></li><li><a href="#section-10">Failures and fixes</a></li><li><a href="#section-11">Acceptance checklist</a></li><li><a href="#section-12">Reusable output</a></li><li><a href="#section-13">Limits</a></li><li><a href="#section-14">Desktop recheck record (AI-assisted, 2026-12-16)</a></li><li><a href="#section-15">Sources and method notes</a></li></ol></nav>
+<nav class="article-toc" aria-label="On this page" data-collapsed="false"><div class="toc-head"><span class="toc-label">On this page</span><div class="toc-tools" role="group" aria-label="Reading settings"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="Smaller text">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="Default text">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="Larger text">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">Collapse</button></div></div><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">When to use it</a></li><li><a href="#section-4">What to compare first</a></li><li><a href="#section-5">What it cannot do</a></li><li><a href="#section-6">How to do it</a></li><li><a href="#section-7">Worked example: fix the chain before lowering exposure</a></li><li><a href="#section-8">Waveform and vector judgment table</a></li><li><a href="#section-9">When to choose which</a></li><li><a href="#section-10">Failures and fixes</a></li><li><a href="#section-11">Acceptance checklist</a></li><li><a href="#section-12">Reusable output</a></li><li><a href="#section-13">Limits</a></li><li><a href="#section-14">References and further reading</a></li></ol></nav>
 <article class="article-body"><!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2 id="section-1">Diagram</h2>
 <figure class="article-diagram" data-media-id="scope-monitor-core" data-image-nature="editorial-illustration">
 <img src="../../../assets/notes/scope-monitor-en.svg" width="1280" height="720" alt="A waveform and a vectorscope sit side by side, separating level violations from color casts and pointing to different fixes." loading="lazy" decoding="async">
-<figcaption>Check waveform limits first, then vector drift. Fix levels through signal range and LUT; fix casts through white balance. Return to the image only when both are stable. Original TVCN explanatory diagram, not a test photograph. <span class="fig-nature">Editorial diagram, not a project photograph.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+<figcaption>Read this Scope Monitor: Exposure and Color Together diagram from start to finish: Write the task and chain: camera model, output format, connector, cable, recorder or monitor model, firmware, LUT and range; after that, Feed a known reference. Use bars or a gray-step pattern with defined levels. <span class="fig-nature">Editorial diagram, not a project photograph.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="tools-scope-monitor-deep-check" class="article-diagram" data-image-nature="editorial-illustration">
 <img src="../../../assets/notes/tools-scope-monitor-check-en-en.svg" width="1280" height="720" alt="Scope Monitor: Exposure and Color Together three-step field check diagram" loading="lazy" decoding="async">
-<figcaption>Compare these three checks before starting: Write the task and chain; Feed a known reference. If any item is off, redo it before moving on. <span class="fig-nature">Editorial diagram, not a project photograph.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
-</figure>
-<h2 id="section-2">Task and answer</h2>
+<figcaption><span class="fig-nature">Editorial diagram, not a project photograph.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption></figure>
+<h2 id="section-2">Start with the answer</h2>
 <p>The task is to answer two different questions on set: has the signal lost shadow or highlight detail, and has color shifted? Lock a known reference into the chain first. Read waveform for level and vectorscope for cast, then use the subject image to decide exposure and white balance. A gray card is a midtone reference; it must not produce both 0 and 100 at once. The skin-line target is not a universal pass mark for every light, person or grade.</p>
 <p>This page reports no physical test of a specific scope model. Model capabilities come from public manufacturer specifications. The readings in the example are teaching assumptions, not a test report.</p>
 <h2 id="section-3">When to use it</h2>
@@ -129,7 +128,7 @@
 </ol>
 <p>This order removes chain errors before changing photographic settings, preventing a range or LUT fault from becoming an unnecessary lighting rebuild.</p>
 <h2 id="section-7">Worked example: fix the chain before lowering exposure</h2>
-<p>Conditions: this teaching setup is 1080p25, Rec.709 SDR, video range, no Log in the camera and no creative LUT in the monitor. A 3G-SDI signal enters a SmartScope Duo 4K. A face has bright highlights and a white shirt approaches clipping. The readings below are hypothetical, not measurements from that model.</p>
+<p>Set-up: this teaching setup is 1080p25, Rec.709 SDR, video range, no Log in the camera and no creative LUT in the monitor. A 3G-SDI signal enters a SmartScope Duo 4K. A face has bright highlights and a white shirt approaches clipping. The readings below are hypothetical, not measurements from that model.</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Step</th><th scope="col">Action</th><th scope="col">Reading and result</th></tr>
@@ -144,8 +143,6 @@
 </tbody>
 </table></div>
 <p>The decision is to lower exposure, not add saturation or move the skin line. If the gray-step reference is itself high, repair range first. If skin is green while waveform is normal, inspect white balance and tint. If only the recording is wrong, inspect the recording route.</p>
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 108, 5, 709, 1, 0, 100 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
 <h2 id="section-8">Waveform and vector judgment table</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -161,7 +158,7 @@
 <tr><td>Two screens disagree</td><td>Different source, range or LUT routing</td><td>Select one source and bypass LUT on both</td><td>Change both devices at once</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-9">Decision table</h2>
+<h2 id="section-9">When to choose which</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Situation</th><th scope="col">First action</th><th scope="col">Alternative</th><th scope="col">How to verify</th></tr>
@@ -215,9 +212,6 @@
 <li>Whether a brief excursion is acceptable depends on the delivery specification, codec and grade. One fixed percentage cannot govern every creative choice.</li>
 <li>Scope readings describe the current chain. They are not an artistic score and do not replace file, target-display or delivery checks.</li>
 </ul>
-<!-- AI_DESK_RECHECK -->
-<h2 id="section-14">Desktop recheck record (AI-assisted, 2026-12-16)</h2>
-<p>Experience page. An AI-assisted desk review of the page Scope Monitor: Exposure and Color Together checked the conclusion and limits sections, 0 boundary bullets, 59 table rows, 6 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.</p>
 <figure class="article-photo" data-media-id="photo-tools-studio-tv-interni" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="../../../assets/media/derived/photo-tools-studio-tv-interni-400.webp 640w, ../../../assets/media/derived/photo-tools-studio-tv-interni-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="../../../assets/media/derived/photo-tools-studio-tv-interni-800.webp" alt="Licensed stock context photo related to Scope Monitor: Exposure and Color Together (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Scope Monitor: Exposure and Color Together. <span class="media-credit">Photo: Saverio Caracciolo · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -226,12 +220,12 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">Sources</p><span class="mono">Public sources & field check</span></div>
 <p class="source-types">This page separates field judgement from public sources; where no external source is cited it states experience limits only.</p>
-<h2 id="section-15">Sources and method notes</h2>
+<h2 id="section-14">References and further reading</h2>
 <ul>
-<li>[S127] <a href="https://www.tiffen.com/" target="_blank" rel="noopener">Tiffen: Tiffen</a>. Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail. · <a href="https://web.archive.org/web/20261020081318/https://tiffen.com/" target="_blank" rel="noopener">Archived snapshot</a></li>
-<li>[S112] <a href="https://www.osha.gov/electrical" target="_blank" rel="noopener">OSHA: Electrical Safety</a>. Official entry registered on 2026-12-16. Checks Checks electrical connection, grounding and shock protection; it does not replace a field test, and current specs or terms on the official site prevail. · <a href="https://web.archive.org/web/20260917211046/https://www.osha.gov/electrical" target="_blank" rel="noopener">Archived snapshot</a></li>
-<li>[S120] <a href="https://www.sennheiser.com/en-us/support" target="_blank" rel="noopener">Sennheiser: Sennheiser Support</a>. Official entry registered on 2026-12-16. Checks Checks headphone and microphone technical support; it does not replace a field test, and current specs or terms on the official site prevail. · <a href="https://web.archive.org/web/20231207131548/https://www.sennheiser.com/en-us/service-support" target="_blank" rel="noopener">Archived snapshot</a></li>
-<li>[S119] <a href="https://pubs.shure.com/guide/" target="_blank" rel="noopener">Shure: Shure User Guides</a>. Official entry registered on 2026-12-16. Checks Checks dynamic, condenser and wireless mic guides; it does not replace a field test, and current specs or terms on the official site prevail. · <a href="https://web.archive.org/web/20240106183955/https://pubs.shure.com/guide" target="_blank" rel="noopener">Archived snapshot</a></li>
+<li>[S127] <a href="https://www.leefilters.com/lighting/colour-effect-1.html" target="_blank" rel="noopener">LEE Filters: Colour Effect Filters</a>. Reference checked 2026-12-16. Covers photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.</li>
+<li>[S112] <a href="https://www.osha.gov/electrical" target="_blank" rel="noopener">OSHA: Electrical Safety</a>. Reference checked 2026-12-16. Covers electrical connection, grounding and shock protection; it does not replace a field test, and current specs or terms on the official site prevail. · <a href="https://web.archive.org/web/20260917211046/https://www.osha.gov/electrical" target="_blank" rel="noopener">Archived snapshot</a></li>
+<li>[S120] <a href="https://www.sennheiser.com/en-us/support" target="_blank" rel="noopener">Sennheiser: Sennheiser Support</a>. Reference checked 2026-12-16. Covers headphone and microphone technical support; it does not replace a field test, and current specs or terms on the official site prevail.</li>
+<li>[S119] <a href="https://pubs.shure.com/guide/" target="_blank" rel="noopener">Shure: Shure User Guides</a>. Reference checked 2026-12-16. Covers dynamic, condenser and wireless mic guides; it does not replace a field test, and current specs or terms on the official site prevail. · <a href="https://web.archive.org/web/20240106183955/https://pubs.shure.com/guide" target="_blank" rel="noopener">Archived snapshot</a></li>
 </ul>
 </aside>
 

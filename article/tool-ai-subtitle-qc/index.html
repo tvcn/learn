@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
+<title>AI 字幕 QC 五步检查表模板：读一遍再交给观众 · TVCN 学视频</title>
+<meta name="description" content="五步查字幕：通读、时间轴、行宽与 CPS、专名与数字、标注与交付；每步给出可量化的阈值（停留 1–6 秒、单行 ≤16 全角字、CPS ≤9）与一份错误示例表。">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="canonical" href="https://learn.tvcn.org/article/tool-ai-subtitle-qc/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AI 字幕 QC 五步检查表模板：读一遍再交给观众 · TVCN 学视频">
+<meta property="og:description" content="五步查字幕：通读、时间轴、行宽与 CPS、专名与数字、标注与交付；每步给出可量化的阈值（停留 1–6 秒、单行 ≤16 全角字、CPS ≤9）与一份错误示例表。">
+<meta property="og:url" content="https://learn.tvcn.org/article/tool-ai-subtitle-qc/">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"AI 字幕 QC 五步检查表模板：读一遍再交给观众","description":"五步查字幕：通读、时间轴、行宽与 CPS、专名与数字、标注与交付；每步给出可量化的阈值（停留 1–6 秒、单行 ≤16 全角字、CPS ≤9）与一份错误示例表。","inLanguage":"zh-CN","mainEntityOfPage":"https://learn.tvcn.org/article/tool-ai-subtitle-qc/","url":"https://learn.tvcn.org/article/tool-ai-subtitle-qc/","dateModified":"2026-12-27","datePublished":"2026-12-27","author":{"@type":"Organization","name":"TVCN 编辑部"},"publisher":{"@type":"Organization","@id":"https://tvcn.org/#organization","name":"TVCN","url":"https://tvcn.org/"},"image":"https://learn.tvcn.org/assets/og-cover.jpg"}</script>
+<link rel="stylesheet" href="../../assets/tokens.css">
+<link rel="stylesheet" href="../../assets/article.css">
+<link rel="stylesheet" href="../../assets/reading.css">
+<link rel="stylesheet" href="../../assets/v5.css">
+<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
+
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://learn.tvcn.org/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://learn.tvcn.org/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://learn.tvcn.org/feed.json">
+</head>
+<body class="v5-page v5-standalone v5-site-learn static-page">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="../../" aria-label="TVCN 学视频 首页">
+      <span class="v5-brand-badge" aria-hidden="true">🎓</span>
+      <span class="v5-brand-text">学视频<small>TVCN · 从第一条片到专业交付的完整视频课</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="全站导航"><a class="v5-nav-link" href="https://tvcn.org/"><span aria-hidden="true">☀</span>首页</a><a class="v5-nav-link" href="https://watch.tvcn.org/"><span aria-hidden="true">📺</span>看视频</a><a class="v5-nav-link" href="https://learn.tvcn.org/" aria-current="page"><span aria-hidden="true">🎓</span>学视频</a><a class="v5-nav-link" href="https://ai.tvcn.org/"><span aria-hidden="true">🤖</span>AI 做视频</a><a class="v5-nav-link" href="https://his.tvcn.org/"><span aria-hidden="true">🏛️</span>影像史</a><a class="v5-nav-link" href="https://res.tvcn.org/"><span aria-hidden="true">🧩</span>素材</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/search/" aria-label="搜索全站"><span aria-hidden="true">🔍</span><span class="v5-pill-label">搜索</span></a>
+      <a class="v5-pill-btn lang-btn" href="../../en/article/tool-ai-subtitle-qc/" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="切换明暗"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">明暗</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="wrap" data-content-v2="1">
+<div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="../../section/tools/">工具与模板</a><span>/</span><span>AI 字幕 QC 五步检查表模板：读一遍再交给观众</span></div>
+<div class="v5-lesson-bar" data-v5-lesson>
+  <a href="../../section/tools/">← 🧰 工具与模板</a>
+  <span class="v5-tag">入门友好</span>
+  <span class="v5-small v5-muted">约 8 分钟 · 模板</span>
+  <span class="v5-lesson-tools"><a href="https://learn.tvcn.org/article/tool-card-ai-kit/">🧰 AI 工作流</a><a href="https://learn.tvcn.org/article/method-ai-consistency/">🧰 AI 角色与镜头一致性</a><a href="https://his.tvcn.org/article/tool-release-check/">🧰 发布前版权与授权自检表：12 项逐条过</a></span>
+</div>
+<header class="article-hero"><p class="eyebrow">工具与模板 / 模板</p><h1>AI 字幕 QC 五步检查表模板：读一遍再交给观众</h1><p class="article-deck">五步查字幕：通读、时间轴、行宽与 CPS、专名与数字、标注与交付；每步给出可量化的阈值（停留 1–6 秒、单行 ≤16 全角字、CPS ≤9）与一份错误示例表。</p><div class="article-meta"><span class="v5-tag v5-ct" data-content-type="practical-guide">实操指南</span><span>模板 · 入门友好</span><span>TVCN 编辑部</span><span>最后核对 2026-12-27</span></div></header>
+<nav class="article-toc" aria-label="本文目录" data-collapsed="false"><div class="toc-head"><span class="toc-label">本文目录</span><div class="toc-tools" role="group" aria-label="阅读设置"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="缩小字号">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="默认字号">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="放大字号">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">收起目录</button></div></div><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">完整例子：一份错误对照表</a></li><li><a href="#section-3">边界</a></li><li><a href="#section-4">参考与延伸阅读</a></li></ol></nav>
+<article class="article-body"><!-- DEEP_DIVE_START -->
+<p>任务：把 AI 生成或 AI 翻译的字幕在交付前查一遍。读完拿走五步检查表、每步的量化阈值、一份常见错误对照表与交付清单。</p>
+<!-- DIAGRAM_START -->
+<h2 id="section-1">图解</h2>
+<figure class="article-diagram" data-media-id="tool-ai-subtitle-qc-core" data-image-nature="editorial-illustration">
+<img src="../../assets/notes/tool-ai-subtitle-qc.svg" width="1280" height="720" alt="AI 字幕 QC 五步流程图：通读一遍、查时间轴、查行宽与 CPS、查专名与数字、标注与交付。" loading="lazy" decoding="async">
+<figcaption>五步各留勾选记录；“读起来顺”和“改错了”分开记，便于回滚。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+<!-- DIAGRAM_END -->
+<p><strong>结论：</strong> AI 字幕最常见的三类错是<strong>时间轴偏移、单行过长、专名与数字错</strong>。交付前按五步过一遍：关声音通读、核对时间轴、量行宽与 CPS、对照原文查专名数字、补标注再交付。全部有阈值可量，不靠“看着差不多”。</p>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">步骤</th><th scope="col">查什么</th><th scope="col">阈值 / 标准</th><th scope="col">怎么查</th></tr>
+</thead>
+<tbody>
+<tr><td>1 通读</td><td>关声音看全片，标出看不懂与跳太快</td><td>无看不懂的句子</td><td>静音看一遍，记时间码</td></tr>
+<tr><td>2 时间轴</td><td>停留时长、重叠、与口型误差</td><td>单条 1 至 6 秒；不重叠；误差 ±3 帧</td><td>字幕软件校验 + 抽 5 条对画面</td></tr>
+<tr><td>3 行宽与 CPS</td><td>单行字数、每秒字数</td><td>单行 ≤16 全角字或 ≤42 半角字符；中文 CPS ≤9</td><td>字幕软件统计或脚本计算</td></tr>
+<tr><td>4 专名与数字</td><td>人名、地名、机构、年份、金额</td><td>与原文逐条一致</td><td>对照采访提纲与字幕原文</td></tr>
+<tr><td>5 标注与交付</td><td>AI 生成/翻译说明、文件格式</td><td>片尾或说明有标注；SRT + 校验表</td><td>清单逐项打勾</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-2">完整例子：一份错误对照表</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">错误类型</th><th scope="col">错误示例</th><th scope="col">改法</th><th scope="col">触发步骤</th></tr>
+</thead>
+<tbody>
+<tr><td>时间轴偏移</td><td>字幕比口型早 1 秒</td><td>整体偏移 +1 秒后抽 5 条复核</td><td>第 2 步</td></tr>
+<tr><td>单行过长</td><td>一行 24 个全角字铺满屏幕</td><td>按语义拆成两条，每条 ≤16 字</td><td>第 3 步</td></tr>
+<tr><td>CPS 过高</td><td>1 秒内出现 14 个字</td><td>拆条或延长停留到 2 秒以上</td><td>第 3 步</td></tr>
+<tr><td>专名错</td><td>“林记”写成“邻居”</td><td>对照片头招牌与采访提纲改正</td><td>第 4 步</td></tr>
+<tr><td>数字错</td><td>“3,000”写成“300”</td><td>对照画面与原文，补千位与单位</td><td>第 4 步</td></tr>
+</tbody>
+</table></div>
+<ol>
+<li><strong>静音通读。</strong> 关声音看全片，把所有看不懂或来不及看的地方记下时间码。</li>
+<li><strong>校验时间轴。</strong> 用字幕软件自带的校验功能查重叠与超短条，再抽 5 条对画面口型。</li>
+<li><strong>量行宽与 CPS。</strong> 用统计功能或脚本算出最长行与最高 CPS，超标的逐条改。</li>
+<li><strong>查专名与数字。</strong> 对照采访提纲、片头字幕与原文，把改动的处数记进校验表。</li>
+<li><strong>标注并交付。</strong> 在片尾或简介写明 AI 生成或翻译；交 SRT、ASS 与校验表。</li>
+</ol>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">失败现象</th><th scope="col">可能原因</th><th scope="col">修复动作</th></tr>
+</thead>
+<tbody>
+<tr><td>平台审核提示字幕可读性差</td><td>CPS 过高或单行过长</td><td>按阈值拆条，必要时把语速快的段落留更长停留</td></tr>
+<tr><td>观众说字幕挡画面</td><td>字幕位置压住字幕区外的关键信息</td><td>调整字幕位置或字号，避开人脸与产品</td></tr>
+<tr><td>改了字幕反而看不懂</td><td>拆句拆断语义</td><td>按语义单元拆，不按字数硬切</td></tr>
+<tr><td>双语字幕不同步</td><td>中英文断句方式不同</td><td>以一句对应一条，英文压缩到同行显示</td></tr>
+</tbody>
+</table></div>
+<ul>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>已静音通读一遍并修掉看不懂的句子。</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>无重叠、无超过 6 秒或不足 1 秒的字幕。</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>最长行与最高 CPS 都在阈值内。</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>专名与数字已对照原文逐条核对，改动处数已记录。</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>片尾或说明有 AI 生成/翻译标注，SRT、ASS 与校验表一并交付。</span></label></li>
+</ul>
+<h2 id="section-3">边界</h2>
+<ul>
+<li>本页阈值是通用起点，平台或客户有更严格规范时以对方规范为准。</li>
+<li>字幕标注按平台规则与《人工智能生成合成内容标识办法》执行。</li>
+</ul>
+<p>字幕不要一句句凭感觉改。按“时间 → 断句 → 内容 → 显示”四步过，返工最少：</p>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">顺序</th><th scope="col">查什么</th><th scope="col">常见错误</th><th scope="col">通过标准</th></tr>
+</thead>
+<tbody>
+<tr><td>1 时间</td><td>入场/出场是否卡在换气与切镜</td><td>一句字幕追着上一句跑，或提前消失</td><td>每句至少停留 1 秒，长句拆开后仍来得及读</td></tr>
+<tr><td>2 断句</td><td>是否按意群断开、不把名字和动作拆散</td><td>一行塞满或只剩 1 个字在下一行</td><td>每行不超过 16 个汉字，尽量 2 行以内</td></tr>
+<tr><td>3 内容</td><td>专名、数字、单位、否定词是否准确</td><td>同音错字、数字听错、漏掉“不”</td><td>与定稿旁白逐句对照，专名查一次来源</td></tr>
+<tr><td>4 显示</td><td>安全区、字号、描边、双语是否遮挡</td><td>竖屏底部被平台 UI 挡住</td><td>手机预览底部与顶部各留出安全区</td></tr>
+</tbody>
+</table></div>
+<p><strong>失败例：</strong> 自动转写把“十点”写成“时点”、把品牌名写错，若直接烧录进成片，重导出成本很高。流程上应先出可编辑的 SRT，人工校对完再烧录；同时保留未烧录版本，方便平台改字幕或后续多语言复用。<strong>验收：</strong> 关掉声音看一遍能否读懂，开声音再对一遍是否不同步；两个检查都过才交付。</p></article>
+<aside class="article-credit"><div class="article-credit-head"><p class="eyebrow">作者与编写说明</p><span class="mono">2026-12-27</span></div><div class="article-credit-grid"><div><b>作者</b><p>TVCN 编辑部</p></div><div><b>性质</b><p>TVCN 编辑内容；公开来源用于核对术语、规范与方法边界，具体条款以来源页现行版本为准。</p></div><div><b>限制</b><p>方法与参数以页内来源块和原页为准；条件变化时请按验收清单复测。</p></div></div></aside>
+<aside class="article-sources" data-source-kind="sourced">
+<div class="article-credit-head"><p class="eyebrow">来源说明 / Sources</p><span class="mono">公开来源与现场复核</span></div>
+<p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
+<h2 id="section-4">参考与延伸阅读</h2>
+<ul>
+<li>[S-EXT1] <a href="https://www.w3.org/TR/webvtt1/" target="_blank" rel="noopener">W3C：WebVTT 规范</a> — 2026-12-27 核对。用于支撑《AI 字幕 QC 五步检查表模板：读一遍再交给观众》中字幕时间码、cue 与轨道结构校验相关表述；具体条款与参数以官方现行页面为准。</li>
+<li><a href="https://ffmpeg.org/documentation.html" target="_blank" rel="noopener">2. FFmpeg 官方文档（字幕封装与检查）</a> — 官方公开页面</li>
+</ul>
+</aside>
+
+<div class="related"><a href="../../article/path-local-ai-film/">本地 AI 片场之路：把传统拍片流程接到本地 AI 出片</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../article/case-ai-subtitle-voice-doc/">教学复盘：8 分钟纪录短片的 AI 字幕与本地语音朗读版</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../article/tool-ai-voice-license/">配音与声音授权清单模板：真人、克隆、合成三件事分开写</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></div>
+</div>
+<nav class="article-pager" aria-label="上一篇下一篇">
+    <a href="../../article/tool-ai-voice-license/">← 上一篇</a>
+    <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
+    <button type="button" class="copy-link" data-copy-cite>复制引用</button>
+    <a class="report-link" href="https://github.com/tvcn/video-production-course/issues" rel="noopener" target="_blank">发现错误？反馈</a>
+    <a href="../../article/tool-one-scene-night-lighting/">下一篇 →</a>
+  </nav>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🎓</span><span>学视频 · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">从第一条片到专业交付的完整视频课</p>
+      <p class="v5-small v5-muted" style="margin:0">小光陪你从「想看」走到「会拍、会做、会判断」。</p>
+    </div>
+    <div><h3>全站分站</h3><ul><li><a href="https://tvcn.org/">首页</a></li><li><a href="https://watch.tvcn.org/">看视频</a></li><li><a href="https://learn.tvcn.org/">学视频</a></li><li><a href="https://ai.tvcn.org/">AI 做视频</a></li><li><a href="https://his.tvcn.org/">影像史</a></li><li><a href="https://res.tvcn.org/">素材</a></li></ul></div>
+    <div><h3>学习与工具</h3><ul>
+      <li><a href="https://learn.tvcn.org/articles/">全部视频课</a></li>
+      <li><a href="https://learn.tvcn.org/paths/">学习路径</a></li>
+      <li><a href="https://learn.tvcn.org/section/tools/">工具与模板</a></li>
+      <li><a href="https://ai.tvcn.org/">AI 做视频工作库</a></li>
+    </ul></div>
+    <div><h3>关于与帮助</h3><ul>
+      <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
+      <li><a href="https://tvcn.org/search/">全站搜索</a></li>
+      <li><a href="https://tvcn.org/photos/">真实图片库与版权台账</a></li>
+      <li><a href="https://tvcn.org/image-credits/">历史图片说明</a></li>
+      <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>开源内容仓</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 课程（学视频 + AI 做视频）</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ 影像史知识</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 免费视频资源与数据</a>
+    <span class="v5-small v5-muted">不用打开网站，也能在 GitHub 阅读、引用与提 PR。</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>内容与目录 CC BY-SA 4.0（三个开源内容仓）· 网站代码 MIT · 直播与短剧仅导航至官方来源</span>
+    <span>更新 2026-12-17 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/" aria-label="看视频"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab is-active" href="https://learn.tvcn.org/" aria-current="page" aria-label="学视频"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab" href="https://ai.tvcn.org/" aria-label="AI做视频"><b aria-hidden="true">🤖</b><span>AI做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true">🏛️</b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true">🧩</b><span>素材库</span></a></nav>
+<script src="../../assets/v5.js" defer></script>
+<button class="back-to-top" type="button" data-back-to-top aria-label="回到顶部">↑</button>
+<script src="../../assets/static-ui.zh.js" defer></script>
+<script src="../../assets/calculators.js" defer></script>
+</body>
+</html>

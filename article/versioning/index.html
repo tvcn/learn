@@ -56,7 +56,7 @@
   <span class="v5-lesson-tools"><a href="https://learn.tvcn.org/article/davinci-node/">🧰 达芬奇节点：节点不是滤镜</a><a href="https://learn.tvcn.org/article/nle-compare/">🧰 剪辑软件怎么选：项目先定</a><a href="https://learn.tvcn.org/article/tool-proxy-workflow-check/">🧰 代理流程检查工具：5 项确认不掉素材</a><a href="https://learn.tvcn.org/article/tool-sound-deliver-check/">🧰 声音交付检查工具：3 条音轨与 3 个指标</a></span>
 </div>
 <header class="article-hero"><p class="eyebrow">剪辑与后期 / 文章</p><h1>版本管理：别用“final 真的 final”</h1><p class="article-deck">版本管理用日期、平台、时长和改动原因命名，别用“final 真的 final”。</p><div class="article-meta"><span class="v5-tag v5-ct" data-content-type="practical-guide">实操指南</span><span>文章 · 进阶</span><span>TVCN 后期组</span><span>最后核对 2026-11-29</span></div></header>
-<nav class="article-toc" aria-label="本文目录" data-collapsed="false"><div class="toc-head"><span class="toc-label">本文目录</span><div class="toc-tools" role="group" aria-label="阅读设置"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="缩小字号">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="默认字号">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="放大字号">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">收起目录</button></div></div><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">验收</a></li><li><a href="#section-9">延伸</a></li><li><a href="#section-10">可复用产出</a></li><li><a href="#section-11">深读</a></li><li><a href="#section-12">参考与延伸阅读</a></li></ol></nav>
+<nav class="article-toc" aria-label="本文目录" data-collapsed="false"><div class="toc-head"><span class="toc-label">本文目录</span><div class="toc-tools" role="group" aria-label="阅读设置"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="缩小字号">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="默认字号">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="放大字号">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">收起目录</button></div></div><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">版本号只增不减，说明写“改了什么”</a></li><li><a href="#section-4">适用范围与边界</a></li><li><a href="#section-5">操作步骤</a></li><li><a href="#section-6">常见错误</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">验收</a></li><li><a href="#section-9">可复用产出</a></li><li><a href="#section-10">深读</a></li><li><a href="#section-11">参考与延伸阅读</a></li></ol></nav>
 <article class="article-body"><p>文件名用 v001、v002，不用“最终”“最终2”。每次输出写一行变更：改了哪一场、哪个镜头、为什么。没有变更说明，版本号只是数字。</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">图解</h2>
@@ -70,67 +70,32 @@
 </figure>
 <!-- DIAGRAM_END -->
 <h2 id="section-2">先看结论</h2>
-<p>任务：只保留当前版和上一版在工作目录，旧版归档</p>
-<p>结论：版本管理用日期、平台、时长和改动原因命名，别用“final 真的 final”。</p>
-<p><strong>版本号只增不减，说明写“改了什么”</strong></p>
+<p><strong>版本管理用日期、平台、时长和改动原因命名，别用“final 真的 final”。</strong></p>
+<h2 id="section-3">版本号只增不减，说明写“改了什么”</h2>
 <p>只保留当前版和上一版在工作目录，旧版归档；交付时明确哪一版是母版，避免客户打开错文件。</p>
-<h2 id="section-3">适用条件</h2>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">输入/条件</th><th scope="col">从哪里确认</th><th scope="col">不适用或常见错误</th></tr>
-</thead>
-<tbody>
-<tr><td>核心用途</td><td>摘要与现场说明：文件名用日期_平台_时长_v3，改动写进版本表：改了什么、为什么、谁批准</td><td>版本不是越多越好。每次改一个目的，改完立刻命名；一天出十个版本，等于没有版本</td></tr>
-<tr><td>现场条件</td><td>现场做法：文件名用日期_平台_时长_v3，例如 20261122_web_60s_v3</td><td>别用“最新版”当文件名；三个月后没人知道它最新在哪</td></tr>
-<tr><td>来源边界</td><td>文末来源块与原始链接</td><td>经验说明只覆盖所列条件，不替代实测</td></tr>
-</tbody>
-</table></div>
+<h2 id="section-4">适用范围与边界</h2>
 <p>版本不是越多越好。每次改一个目的，改完立刻命名；一天出十个版本，等于没有版本。</p>
-<h2 id="section-4">怎么做</h2>
-<p>工作目录里同时躺着 v1、v2、v3 和“最新版”，3 个月后没人说得清哪一版是母版。版本管理先写清日期_平台_时长_v3 这样的 4 个字段，每次改动写 1 行原因，工作目录只留当前版和上一版。</p>
+<ul><li>别用“最新版”当文件名；三个月后没人知道它最新在哪</li></ul>
+<h2 id="section-5">操作步骤</h2>
 <ol><li>第一次输出就命名 20261122_web_60s_v1，不用“最终”。</li><li>每次改动只做 1 个目的，改完立即输出下一版。</li><li>版本表写 3 行：改了什么、为什么、谁批准。</li><li>工作目录只留 v3 与 v2，v1 移进归档。</li><li>随机抽 v1 与 v3 各 1 份，说出 3 处差别。</li><li>交付时明确 v3 是母版，附 1 份版本表。</li></ol>
-<h2 id="section-5">完整例子</h2>
-<p>条件：一段 60 秒 web 片输出 v1、v2、v3 共 3 版、3 行改动表、工作目录只留 v3 与 v2、v1 归档的复合演练，不是客户案例。</p>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">步骤</th><th scope="col">操作</th><th scope="col">可观察结果</th></tr>
-</thead>
-<tbody>
-<tr><td>1</td><td>第一次输出就命名 20261122_web_60s_v1，不用“最终”</td><td>1 个文件名含日期、平台、时长、版本 4 个字段</td></tr>
-<tr><td>2</td><td>每次改动只做 1 个目的，改完立即输出下一版</td><td>3 次输出对应 3 个目的，0 次“顺手再改”</td></tr>
-<tr><td>3</td><td>版本表写 3 行：改了什么、为什么、谁批准</td><td>3 行都能回答 3 个问题，0 行只写“优化”</td></tr>
-<tr><td>4</td><td>工作目录只留 v3 与 v2，v1 移进归档</td><td>2 个当前文件 + 1 个归档，0 个“最新版”文件名</td></tr>
-<tr><td>5</td><td>随机抽 v1 与 v3 各 1 份，说出 3 处差别</td><td>3 处差别都能从版本表查到，0 处靠记忆</td></tr>
-<tr><td>6</td><td>交付时明确 v3 是母版，附 1 份版本表</td><td>1 个母版、1 张表，客户 0 次打开错文件</td></tr>
-</tbody>
-</table></div>
-<p>失败对照：第 4 步若把 v1、v2、v3 都留在工作目录并叫“最新版”，3 个月后 0 人能判断哪版是母版；只留 v3 与 v2，v1 归档，交付包附 1 张 3 行版本表。</p>
-<p>最终决定：文件名 4 个字段、版本表 3 行、2 个当前文件 + 1 份归档、客户 0 次打开错文件，4 条都过才算版本清楚；一天出 10 版没写原因，等于 0 版。</p>
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 60、3、3、1、20261122、6 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-<h2 id="section-6">决策表</h2>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">现场情况</th><th scope="col">优先动作</th><th scope="col">替代动作</th><th scope="col">验证方法</th></tr>
-</thead>
-<tbody>
-<tr><td>版本不是越多越好。每次改一个目的，改完立刻命名</td><td>文件名用日期_平台_时长_v3</td><td>改动写进版本表：改了什么、为什么、谁批准。</td><td>文件名包含日期、平台、时长和版本号，能直接排序。</td></tr>
-<tr><td>别用“最新版”当文件名；三个月后没人知道它最新在哪。</td><td>只保留一个当前交付版，旧版进归档，别靠记忆。</td><td>只做到“文件名包含日期、平台、时长和版本号</td><td>版本表能查出每次改动的原因和批准人。</td></tr>
-<tr><td>版本管理用日期、平台、时长和改动原因命名</td><td>只保留当前版和上一版在工作目录，旧版归档</td><td>别用“最新版”当文件名；三个月后没人知道它最新在哪。</td><td>随机拿一个旧版，能说出它和当前版的差别。</td></tr>
-</tbody>
-</table></div>
+<h2 id="section-6">常见错误</h2>
+<p>若「文件名包含日期、平台、时长和版本号，能直接排序」没过关，别急着交付。先修正问题，再重做这一步；失败留到后期只会更贵。</p>
 <h2 id="section-7">失败与修复</h2>
 <ul><li><strong>final 真的 final：</strong>文件名只剩情绪，3 个月后没人知道哪个最新；改成日期_平台_时长_v3。</li><li><strong>只写“优化”：</strong>3 行版本表都回答不了为什么改，批准人 0 个；每行写清改了什么、为什么、谁批准。</li><li><strong>所有版本都在工作目录：</strong>v1、v2、v3 并列，客户打开错文件；工作目录只留 2 版，v1 归档。</li></ul>
 <h2 id="section-8">验收</h2>
-<p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 文件名包含日期、平台、时长和版本号，能直接排序。</li><li><strong>2.</strong> 版本表能查出每次改动的原因和批准人。</li><li><strong>3.</strong> 随机拿一个旧版，能说出它和当前版的差别。</li></ul>
-<ul><li>文件名包含日期、平台、时长和版本号，能直接排序。</li><li>版本表能查出每次改动的原因和批准人。</li><li>随机拿一个旧版，能说出它和当前版的差别。</li></ul>
-<h2 id="section-9">延伸</h2>
-<p><strong>10 分钟练习：</strong>拿一段 30 秒素材做 A/B，只改“文件名用日期_平台_时长_v3，例如 20261122_web_60s_v3”；记下一个时间码和一处差异，再决定是否保留。</p>
-<h2 id="section-10">可复用产出</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">检查项</th><th scope="col">合格信号</th><th scope="col">记录</th></tr>
+</thead>
+<tbody>
+<tr><td>检查 1</td><td>文件名包含日期、平台、时长和版本号，能直接排序。</td><td>通过/不通过，记日期</td></tr>
+<tr><td>检查 2</td><td>版本表能查出每次改动的原因和批准人。</td><td>通过/不通过，记日期</td></tr>
+<tr><td>检查 3</td><td>随机拿一个旧版，能说出它和当前版的差别。</td><td>通过/不通过，记日期</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-9">可复用产出</h2>
 <a href="../../assets/templates/versioning-record.zh.md" download>下载versioning工作记录模板（Markdown）</a>
-<p>模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。</p>
-<!-- DEEP_DIVE_START -->
-<h2 id="section-11">深读</h2>
+<h2 id="section-10">深读</h2>
 <p><strong>约 5 分钟。</strong> 版本管理不是多存几个文件，是让三个月后还知道哪个能交、哪个只是草稿。</p>
 <h3>命名先定规则</h3>
 <p>项目名_日期_版本_状态：tvcn_20261121_v03_review。不要用 final、final2、真的final，这些词最后都会说谎。</p><p>同一天多个版本用字母，v03a、v03b，别覆盖。覆盖之后，客户说的“上一版”就永远找不回来。</p>
@@ -159,12 +124,11 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源说明 / Sources</p><span class="mono">公开来源与现场复核</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
-<p>上游读 <a href="https://learn.tvcn.org/article/path-producing/">制片与项目管理</a>，下游读 <a href="https://learn.tvcn.org/article/asset-handoff/">资产交接：命名、版本、缓存</a>，横向读 <a href="https://learn.tvcn.org/article/rough-cut/">粗剪：先让片子成立</a>。</p>
-<h2 id="section-12">参考与延伸阅读</h2>
+<h2 id="section-11">参考与延伸阅读</h2>
 <ul>
 <li>[S34] <a href="https://helpx.adobe.com/premiere-pro/user-guide.html" target="_blank" rel="noopener">Adobe：Premiere Pro 官方指南</a> — 2026-11-26 访问。用于核对「版本号只增不减，说明写“改了什么”」一节的术语/方法/规则（Premiere Pro 官方指南，不是工作流优劣结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · <a href="https://web.archive.org/web/20250821095308/https://helpx.adobe.com/premiere-pro/user-guide.html" target="_blank" rel="noopener">存档快照</a></li>
-<li>[S60] <a href="https://support.apple.com/guide/final-cut-pro/welcome/mac" target="_blank" rel="noopener">Apple：Final Cut Pro 官方指南</a> — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Final Cut Pro 官方指南，不是工作流优劣结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · <a href="https://web.archive.org/web/20261013053118/https://support.apple.com/guide/final-cut-pro/welcome/mac" target="_blank" rel="noopener">存档快照</a></li>
-<li>[S30] <a href="https://www.blackmagicdesign.com/products/davinciresolve" target="_blank" rel="noopener">DaVinci Resolve：官方文档</a> — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（Resolve 官方产品/文档入口，不是第三方教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · <a href="https://web.archive.org/web/20261215135509/https://www.blackmagicdesign.com/products/davinciresolve" target="_blank" rel="noopener">存档快照</a></li>
+<li>[S60] <a href="https://support.apple.com/guide/final-cut-pro/welcome/mac" target="_blank" rel="noopener">Apple：Final Cut Pro 官方指南</a> — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（Final Cut Pro 官方指南，不是工作流优劣结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · <a href="https://web.archive.org/web/20261013053118/https://support.apple.com/guide/final-cut-pro/welcome/mac" target="_blank" rel="noopener">存档快照</a></li>
+<li>[S30] <a href="https://www.blackmagicdesign.com/products/davinciresolve" target="_blank" rel="noopener">DaVinci Resolve：官方文档</a> — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（Resolve 官方产品/文档入口，不是第三方教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · <a href="https://web.archive.org/web/20261215135509/https://www.blackmagicdesign.com/products/davinciresolve" target="_blank" rel="noopener">存档快照</a></li>
 </ul>
 </aside>
 

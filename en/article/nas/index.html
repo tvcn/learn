@@ -48,53 +48,36 @@
 </header>
 <main id="main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
-<div class="breadcrumbs"><a href="../../../">Home</a><span>/</span><a href="../../../section/tools/">Tools &amp; Templates</a><span>/</span><span>NAS: Shared Storage, Shared Rules</span></div>
+<div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="../../../en/section/tools/">Tools &amp; Templates</a><span>/</span><span>NAS: Shared Storage, Shared Rules</span></div>
 <div class="v5-lesson-bar" data-v5-lesson>
-  <a href="../../../section/tools/">← 🧰 Tools &amp; Templates</a>
+  <a href="../../../en/section/tools/">← 🧰 Tools &amp; Templates</a>
   <span class="v5-tag">Beginner</span>
   <span class="v5-small v5-muted">~5 min read · Tool</span>
   
 </div>
 <header class="article-hero"><p class="eyebrow">Tools &amp; Templates / Tool</p><h1>NAS: Shared Storage, Shared Rules</h1><p class="article-deck">NAS shares media, so set naming, permissions, and trash rules first; otherwise</p><div class="article-meta"><span class="v5-tag v5-ct" data-content-type="practical-guide">Practical guide</span><span>Tool · Beginner</span><span>TVCN Tools Desk</span><span>Last verified 2026-11-29</span></div></header>
-<nav class="article-toc" aria-label="On this page" data-collapsed="false"><div class="toc-head"><span class="toc-label">On this page</span><div class="toc-tools" role="group" aria-label="Reading settings"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="Smaller text">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="Default text">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="Larger text">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">Collapse</button></div></div><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Why a NAS is not a backup</a></li><li><a href="#section-9">When not to use a NAS</a></li><li><a href="#section-10">Check</a></li><li><a href="#section-11">Reusable output</a></li><li><a href="#section-12">Limits</a></li><li><a href="#section-13">Retest record</a></li><li><a href="#section-14">Experience note</a></li></ol></nav>
+<nav class="article-toc" aria-label="On this page" data-collapsed="false"><div class="toc-head"><span class="toc-label">On this page</span><div class="toc-tools" role="group" aria-label="Reading settings"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="Smaller text">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="Default text">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="Larger text">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">Collapse</button></div></div><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Scope and limits</a></li><li><a href="#section-4">How to do it</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Failure and fix</a></li><li><a href="#section-7">Why a NAS is not a backup</a></li><li><a href="#section-8">When not to use a NAS</a></li><li><a href="#section-9">Check</a></li><li><a href="#section-10">Reusable output</a></li><li><a href="#section-11">Limits</a></li></ol></nav>
 <article class="article-body"><p>For one person and one project, power and management cost exceed a direct SSD. Do not buy complex storage early for a "team" feeling. This page splits "is sharing safe" into three checkable things: permissions, conflicts and backup.</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">Diagram</h2>
 <figure data-media-id="nas-core" class="article-diagram" data-image-nature="editorial-illustration">
 <img src="../../../assets/notes/nas-en.svg" alt="Structure diagram for NAS: Shared Storage, Shared Rules." loading="lazy" decoding="async" width="1280" height="700">
-<figcaption>Watch "whether two writers to one file conflict" and "whether an offline copy opens with the NAS unplugged"; judge whether this NAS can carry team sharing. <span class="fig-nature">Editorial diagram, not a project photograph.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+<figcaption>This figure maps NAS: Shared Storage, Shared Rules in order — Create user groups by project: editors read/write, clients read-only; remove departing staff the same day; then Enable the recycle bin and snapshots (7–30 days); check a snapshot before deleting; never empty the bin directly. <span class="fig-nature">Editorial diagram, not a project photograph.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <figure class="article-diagram" data-media-id="storage-core" data-image-nature="editorial-illustration">
 <img src="../../../assets/notes/storage-en.svg" width="1280" height="720" alt="Comparison diagram of NAS: Shared Storage, Shared Rules and Media Management: Back Up Today, Name for Finding." loading="lazy" decoding="async">
 <figcaption>Compare <a href="https://learn.tvcn.org/en/article/storage/">Media Management: Back Up Today, Name for Finding</a>: check whether A card is copied to a work drive, then verify NAS shares media here; if the two do not match, return to the source record. <span class="fig-nature">Editorial diagram, not a project photograph.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-<!-- DEEP_DIVE_START -->
 <h2 id="section-2">Start with the answer</h2>
-<p>Task: create user groups and read-only permissions, enable the recycle bin and snapshots, have two people write the same file to test conflict, then unplug the NAS to confirm an offline copy.</p>
-<p>Conclusion: NAS shares media, but naming, permissions and trash rules come first — otherwise sharing means overwriting. NAS solves sharing and versions, not backup: fire, accidental deletion and ransomware will take every copy on it. Add at least one offline drive and one offsite copy, and restore a version from a snapshot before calling it a backup.</p>
-<h2 id="section-3">Conditions</h2>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">Input or condition</th><th scope="col">Where to confirm</th><th scope="col">Not applicable / common error</th></tr>
-</thead>
-<tbody>
-<tr><td>Permissions and naming rules</td><td>User groups by project: editors read/write, clients read-only; remove departing staff the same day</td><td>Everyone read-write; two simultaneous edits erase the version</td></tr>
-<tr><td>Recycle bin and snapshots</td><td>Recycle bin on, snapshots kept 7–30 days</td><td>Emptying the bin or deleting without checking a snapshot loses the file</td></tr>
-<tr><td>Bays, redundancy and network</td><td>At least two bays in mirror; multitrack editing needs 2.5GbE or faster</td><td>A single-drive NAS is not backup; gigabit suits proxies only</td></tr>
-<tr><td>Source boundary</td><td>Experience note at the end</td><td>No pricing, firmware compatibility or unit-level QC here</td></tr>
-</tbody>
-</table></div>
-<h2 id="section-4">Do this</h2>
-<p>In order, leaving a checkable record at each step:</p>
-<ol>
-<li>Create user groups by project: editors read/write, clients read-only; remove departing staff the same day.</li>
-<li>Enable the recycle bin and snapshots (7–30 days); check a snapshot before deleting; never empty the bin directly.</li>
-<li>Have two people write the same file at once and see whether a conflict warning or lock appears.</li>
-<li>Restore a version from last week from a snapshot; unplug the NAS and confirm an offline copy still opens.</li>
-</ol>
+<p><strong>NAS shares media, but naming, permissions and trash rules come first — otherwise sharing means overwriting. NAS solves sharing and versions, not backup: fire, accidental deletion and ransomware will take every copy on it. Add at least one offline drive and one offsite copy, and restore a version from a snapshot before calling it a backup.</strong></p>
+<p>create user groups and read-only permissions, enable the recycle bin and snapshots, have two people write the same file to test conflict, then unplug the NAS to confirm an offline copy.</p>
+<h2 id="section-3">Scope and limits</h2>
+<ul><li>Everyone read-write; two simultaneous edits erase the version</li><li>Emptying the bin or deleting without checking a snapshot loses the file</li><li>A single-drive NAS is not backup; gigabit suits proxies only</li><li>No pricing, firmware compatibility or unit-level QC here</li></ul>
+<h2 id="section-4">How to do it</h2>
+<ol><li>Create user groups by project: editors read/write, clients read-only; remove departing staff the same day.</li><li>Enable the recycle bin and snapshots (7–30 days); check a snapshot before deleting; never empty the bin directly.</li><li>Have two people write the same file at once and see whether a conflict warning or lock appears.</li><li>Restore a version from last week from a snapshot; unplug the NAS and confirm an offline copy still opens.</li></ol>
 <h2 id="section-5">Worked example</h2>
-<p>Conditions: a TVCN composite drill, not a client case or lab test. A 3-person team with 2 editors and 1 client, 1 NAS with 2 mirrored disks, 30-day snapshots and 1 offline drive; 2 people write 1 file at once and power is unplugged in 1 check.</p>
+<p>Set-up: a TVCN composite drill, not a client case or lab test. A 3-person team with 2 editors and 1 client, 1 NAS with 2 mirrored disks, 30-day snapshots and 1 offline drive; 2 people write 1 file at once and power is unplugged in 1 check.</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Step</th><th scope="col">Input and action</th><th scope="col">Observable result</th></tr>
@@ -108,22 +91,8 @@
 <tr><td>6</td><td>Check the 2-disk mirror and rehearse 1 failed-disk rebuild</td><td>2 disks mirror correctly and 1 rebuild finishes</td></tr>
 </tbody>
 </table></div>
-<p>Failure contrast: if step 3 shows no conflict when 2 people write 1 file, write access is too broad. Revoke the extra write permissions and retest in 1 pass; do not leave it for later. Final decision: all 5 checks, permissions, bin, conflict, snapshot and offline copy, must pass before the NAS serves as a collaboration drive; fix any failing item first.</p>
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 3, 2, 1, 1, 2, 30 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-<h2 id="section-6">Decision table</h2>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">Situation</th><th scope="col">Preferred action</th><th scope="col">Alternative</th><th scope="col">Verification</th></tr>
-</thead>
-<tbody>
-<tr><td>Two people edit one file and overwrite each other's changes</td><td>Set permissions by role; give write access only to those who need it</td><td>Switch to a tool with file locking</td><td>A two-writer test produces a conflict warning, not a silent overwrite</td></tr>
-<tr><td>A deleted file cannot be recovered</td><td>Enable the bin and 7–30 day snapshots; check a snapshot before deleting</td><td>Restore from the offline copy</td><td>A deleted file is recoverable from the bin or a snapshot</td></tr>
-<tr><td>Multicam editing stutters on the NAS</td><td>Use 2.5G/10G NICs, switches and cabling</td><td>Keep only proxies on gigabit and originals locally</td><td>The same multitrack timeline plays back without stuttering</td></tr>
-<tr><td>There is one NAS and no independent backup</td><td>Add an offline drive and an offsite copy</td><td>At least mirror two bays</td><td>An offline copy opens with the NAS unplugged</td></tr>
-</tbody>
-</table></div>
-<h2 id="section-7">Failure and fix</h2>
+<p>What goes wrong: if step 3 shows no conflict when 2 people write 1 file, write access is too broad. Revoke the extra write permissions and retest in 1 pass; do not leave it for later. Final decision: all 5 checks, permissions, bin, conflict, snapshot and offline copy, must pass before the NAS serves as a collaboration drive; fix any failing item first.</p>
+<h2 id="section-6">Failure and fix</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Symptom</th><th scope="col">Real cause</th><th scope="col">Fix</th></tr>
@@ -135,54 +104,27 @@
 <tr><td>Unplugging the NAS took all the media offline</td><td>The collaboration drive was the only storage</td><td>Add an offline drive and an offsite copy, then verify it opens unplugged</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-8">Why a NAS is not a backup</h2>
+<h2 id="section-7">Why a NAS is not a backup</h2>
 <p>Sharing and backup are two different jobs. A NAS lets many people access the same file and keep versions, but fire, accidental deletion and ransomware will take every copy on it at once — including the mirror in RAID. Backup means another copy in another place: a powered-off offline drive, an offsite copy, and snapshots that can actually be restored. The test is blunt: unplug the NAS and can you still open the media? If yes, you have a backup; if not, you have put all your eggs in a more expensive basket.</p>
-<h2 id="section-9">When not to use a NAS</h2>
+<h2 id="section-8">When not to use a NAS</h2>
 <p>For one person, one project and a modest amount of media, a NAS costs more in power, management and maintenance than a directly attached SSD. Copy a drive or use a cloud link when someone needs the media. One test: is the time saved by team collaboration worth more than the time spent setting up the NAS, managing permissions and doing backups? If not, keep the flow simple with an SSD.</p>
-<h2 id="section-10">Check</h2>
-<ul>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>User groups and read-only permissions are set, not open write for all</span></label></li>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>The recycle bin is on and deleted files are recoverable</span></label></li>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>A two-writer test produces a conflict warning or lock</span></label></li>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>A random version from last week restores from a snapshot</span></label></li>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>An offline copy opens with the NAS unplugged</span></label></li>
-</ul>
-<h2 id="section-11">Reusable output</h2>
+<h2 id="section-9">Check</h2>
+<ul><li>User groups and read-only permissions are set, not open write for all</li><li>The recycle bin is on and deleted files are recoverable</li><li>A two-writer test produces a conflict warning or lock</li><li>A random version from last week restores from a snapshot</li><li>An offline copy opens with the NAS unplugged</li></ul>
+<h2 id="section-10">Reusable output</h2>
 <a href="../../../assets/templates/nas-record.en.md" download>Download the NAS: Shared Storage, Shared Rules work record (Markdown)</a>
 <p>The template has a permission sheet, conflict and restore logs, failure attribution and an acceptance column. Record only observable facts, not spec labels.</p>
-<h2 id="section-12">Limits</h2>
+<h2 id="section-11">Limits</h2>
 <ul>
-<li>This page draws on anonymous composite gear trials and on-set playbacks, not a lab test, and does not match any single model.</li>
 <li>No pricing, warranty, firmware compatibility or unit-level QC; check official specs, rental-house tests and return terms.</li>
 <li>Permissions, recovery and backup are three independent judgements; each has its own test here and one conclusion is not transferred to another.</li>
 <li>Team size and network conditions shift the thresholds; acceptance is always on the target project's real collaboration and restore drill.</li>
 </ul>
-<blockquote class="v5-quote"><p>Intent split: this page covers the practical details of &quot;NAS: Shared Storage, Shared Rules&quot;; start with <a href="https://learn.tvcn.org/article/buy-storage/">Buying Project Storage: Speed, Capacity, and Backup</a> for the cluster-level judgement, then return here.</p></blockquote>
-<!-- INTENT_SCOPE -->
-<h2 id="section-13">Retest record</h2>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">Field</th><th scope="col">Record</th></tr>
-</thead>
-<tbody>
-<tr><td>Date</td><td>Logged 2026-12-16; retest every 6 months or when conditions change</td></tr>
-<tr><td>Conditions</td><td>Input or condition (confirm by: Where to confirm)</td></tr>
-<tr><td>Equipment and setting</td><td>Create user groups by project: editors read/writ</td></tr>
-<tr><td>Observed result</td><td>User groups and read-only permissions are set, not open write for all</td></tr>
-<tr><td>Failure condition</td><td>the page no longer applies when conditions change or checks fail</td></tr>
-</tbody>
-</table></div>
-<figure class="article-photo" data-media-id="photo-tools-pixelmusica-video-production-behind-the-scenes-corri" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="../../../assets/media/derived/photo-tools-pixelmusica-video-production-behind-the-scenes-corri-400.webp 640w, ../../../assets/media/derived/photo-tools-pixelmusica-video-production-behind-the-scenes-corri-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="../../../assets/media/derived/photo-tools-pixelmusica-video-production-behind-the-scenes-corri-800.webp" alt="Licensed stock context photo related to NAS: Shared Storage, Shared Rules (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>Stock/documentary context photo, not a test of this page: NAS: Shared Storage, Shared Rules. <span class="media-credit">Photo: Le Martel · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
-</figure></article>
+<blockquote class="v5-quote"><p>Intent split: this page covers the practical details of &quot;NAS: Shared Storage, Shared Rules&quot;; start with <a href="https://learn.tvcn.org/en/article/buy-storage/">Buying Project Storage: Speed, Capacity, and Backup</a> for the cluster-level judgement, then return here.</p></blockquote></article>
 <aside class="article-credit"><div class="article-credit-head"><p class="eyebrow">About this page</p><span class="mono">2026-11-29</span></div><div class="article-credit-grid"><div><b>Author</b><p>TVCN Tools Desk</p></div><div><b>Type</b><p>TVCN editorial content; experience notes only cover the conditions stated on this page and do not replace field testing.</p></div><div><b>Limits</b><p>Methods and parameters follow the source block and the page itself; re-test against the checklist when conditions change.</p></div></div></aside>
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">Sources</p><span class="mono">No external citations</span></div>
 <p class="source-types">This page separates field judgement from public sources; where no external source is cited it states experience limits only.</p>
-<p>Read <a href="https://his.tvcn.org/en/article/data-security/">Data Security: Client Privacy and Leaks</a> upstream, <a href="https://learn.tvcn.org/en/article/project-structure/">Project Structure: Folders Beat Software</a> downstream and <a href="https://learn.tvcn.org/en/article/nle-compare/">Choosing an NLE: Start With the Project</a> sideways.</p>
-<h2 id="section-14">Experience note</h2>
-<p>Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed NAS configuration, user groups and one restore drill; it covers the selection and use limits of &quot;NAS: Shared Storage, Shared Rules&quot;, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The 7–30 days and 2.5GbE figures are example criteria, not measurements.</p>
+<p>Experience note: &quot;NAS: Shared Storage, Shared Rules&quot; is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.</p>
 </aside>
 
 <div class="related"><a href="../../../en/article/nd-calculate/">ND Calculation: Wide Open in Daylight</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../../en/article/nd-calculator/">ND Calculator: Change Filters Without Guessing</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../../en/article/composition/">Composition: Tell the Eye Where to Look</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></div>

@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
+<title>本地 AI 出片预算与工期表模板：先算显存，再算工时 · TVCN 学视频</title>
+<meta name="description" content="把“单次耗时 × 尝试次数 × 镜头数”写进预算表：按 24GB、16GB、12GB 以下三档给建议档位与工期系数，附可直接抄用的栏位和 10 镜样片算例。">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="canonical" href="https://learn.tvcn.org/article/tool-ai-budget-time/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="本地 AI 出片预算与工期表模板：先算显存，再算工时 · TVCN 学视频">
+<meta property="og:description" content="把“单次耗时 × 尝试次数 × 镜头数”写进预算表：按 24GB、16GB、12GB 以下三档给建议档位与工期系数，附可直接抄用的栏位和 10 镜样片算例。">
+<meta property="og:url" content="https://learn.tvcn.org/article/tool-ai-budget-time/">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"本地 AI 出片预算与工期表模板：先算显存，再算工时","description":"把“单次耗时 × 尝试次数 × 镜头数”写进预算表：按 24GB、16GB、12GB 以下三档给建议档位与工期系数，附可直接抄用的栏位和 10 镜样片算例。","inLanguage":"zh-CN","mainEntityOfPage":"https://learn.tvcn.org/article/tool-ai-budget-time/","url":"https://learn.tvcn.org/article/tool-ai-budget-time/","dateModified":"2026-12-27","datePublished":"2026-12-27","author":{"@type":"Organization","name":"TVCN 编辑部"},"publisher":{"@type":"Organization","@id":"https://tvcn.org/#organization","name":"TVCN","url":"https://tvcn.org/"},"image":"https://learn.tvcn.org/assets/og-cover.jpg"}</script>
+<link rel="stylesheet" href="../../assets/tokens.css">
+<link rel="stylesheet" href="../../assets/article.css">
+<link rel="stylesheet" href="../../assets/reading.css">
+<link rel="stylesheet" href="../../assets/v5.css">
+<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
+
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://learn.tvcn.org/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://learn.tvcn.org/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://learn.tvcn.org/feed.json">
+</head>
+<body class="v5-page v5-standalone v5-site-learn static-page">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="../../" aria-label="TVCN 学视频 首页">
+      <span class="v5-brand-badge" aria-hidden="true">🎓</span>
+      <span class="v5-brand-text">学视频<small>TVCN · 从第一条片到专业交付的完整视频课</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="全站导航"><a class="v5-nav-link" href="https://tvcn.org/"><span aria-hidden="true">☀</span>首页</a><a class="v5-nav-link" href="https://watch.tvcn.org/"><span aria-hidden="true">📺</span>看视频</a><a class="v5-nav-link" href="https://learn.tvcn.org/" aria-current="page"><span aria-hidden="true">🎓</span>学视频</a><a class="v5-nav-link" href="https://ai.tvcn.org/"><span aria-hidden="true">🤖</span>AI 做视频</a><a class="v5-nav-link" href="https://his.tvcn.org/"><span aria-hidden="true">🏛️</span>影像史</a><a class="v5-nav-link" href="https://res.tvcn.org/"><span aria-hidden="true">🧩</span>素材</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/search/" aria-label="搜索全站"><span aria-hidden="true">🔍</span><span class="v5-pill-label">搜索</span></a>
+      <a class="v5-pill-btn lang-btn" href="../../en/article/tool-ai-budget-time/" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="切换明暗"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">明暗</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="wrap" data-content-v2="1">
+<div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="../../section/tools/">工具与模板</a><span>/</span><span>本地 AI 出片预算与工期表模板：先算显存，再算工时</span></div>
+<div class="v5-lesson-bar" data-v5-lesson>
+  <a href="../../section/tools/">← 🧰 工具与模板</a>
+  <span class="v5-tag">入门友好</span>
+  <span class="v5-small v5-muted">约 8 分钟 · 模板</span>
+  <span class="v5-lesson-tools"><a href="https://learn.tvcn.org/article/tool-card-ai-kit/">🧰 AI 工作流</a><a href="https://learn.tvcn.org/article/method-ai-consistency/">🧰 AI 角色与镜头一致性</a><a href="https://his.tvcn.org/article/tool-release-check/">🧰 发布前版权与授权自检表：12 项逐条过</a></span>
+</div>
+<header class="article-hero"><p class="eyebrow">工具与模板 / 模板</p><h1>本地 AI 出片预算与工期表模板：先算显存，再算工时</h1><p class="article-deck">把“单次耗时 × 尝试次数 × 镜头数”写进预算表：按 24GB、16GB、12GB 以下三档给建议档位与工期系数，附可直接抄用的栏位和 10 镜样片算例。</p><div class="article-meta"><span class="v5-tag v5-ct" data-content-type="practical-guide">实操指南</span><span>模板 · 入门友好</span><span>TVCN 编辑部</span><span>最后核对 2026-12-27</span></div></header>
+<nav class="article-toc" aria-label="本文目录" data-collapsed="false"><div class="toc-head"><span class="toc-label">本文目录</span><div class="toc-tools" role="group" aria-label="阅读设置"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="缩小字号">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="默认字号">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="放大字号">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">收起目录</button></div></div><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">完整例子：10 镜 60 秒样片的预算</a></li><li><a href="#section-3">验收清单</a></li><li><a href="#section-4">参考与延伸阅读</a></li></ol></nav>
+<article class="article-body"><!-- DEEP_DIVE_START -->
+<p>任务：给本地 AI 出片项目做一张能签字确认的预算与工期表。读完拿走三样东西：显存档位对照、工期计算公式、可直接抄进表格的栏位。</p>
+<!-- DIAGRAM_START -->
+<h2 id="section-1">图解</h2>
+<figure class="article-diagram" data-media-id="tool-ai-budget-time-core" data-image-nature="editorial-illustration">
+<img src="../../assets/notes/tool-ai-budget-time.svg" width="1280" height="720" alt="本地 AI 出片预算与工期三档对照图：24GB、16GB、12GB 以下的建议任务与工期算法。" loading="lazy" decoding="async">
+<figcaption>先按显存档位选任务，再用“单次耗时 × 尝试次数 × 镜头数”算工期。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+<!-- DIAGRAM_END -->
+<p><strong>结论：</strong> 工期不是“问模型要多久”，而是算出来的：<strong>总时长 = 单次耗时 × 每镜尝试次数 × 镜头数 × 1.3（加载与重试系数）</strong>。先按显存定档位，再把算出来的数字写进预算表，最后才谈交片日期。</p>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">显存档位</th><th scope="col">建议先跑</th><th scope="col">工期算法</th></tr>
+</thead>
+<tbody>
+<tr><td>24GB</td><td>5 秒 480P 一镜，单次 2 至 5 分钟</td><td>每镜 3 次尝试；10 镜 = 30 次 ≈ 2 小时出片</td></tr>
+<tr><td>16GB</td><td>小参数或量化模型，降分辨率或帧数</td><td>尝试次数上调到每镜 4 次，预算至少加 33%</td></tr>
+<tr><td>12GB 以下</td><td>只做参考图与短视频试验，不进正式片</td><td>正式镜头改实拍，AI 只做分镜预览</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-2">完整例子：10 镜 60 秒样片的预算</h2>
+<p>设定：24GB 显存，10 个镜头，单次 4 分钟，每镜 3 次，系数 1.3。</p>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">项目</th><th scope="col">计算</th><th scope="col">结果</th></tr>
+</thead>
+<tbody>
+<tr><td>纯生成时长</td><td>4 分钟 × 3 次 × 10 镜</td><td>120 分钟</td></tr>
+<tr><td>含加载与重试</td><td>120 × 1.3</td><td>156 分钟（约 2.6 小时）</td></tr>
+<tr><td>加剪辑与字幕</td><td>156 分钟 + 4 小时</td><td>约 6.6 小时</td></tr>
+<tr><td>两人并行实拍日</td><td>另计 1 天</td><td>总计约 2 个工作日</td></tr>
+</tbody>
+</table></div>
+<ol>
+<li><strong>先测单次耗时。</strong> 用最小档位跑 1 次 5 秒样片，把分钟数写进表格第一栏。</li>
+<li><strong>定尝试次数。</strong> 第一次做设 3 次/镜；人物正脸或复杂动作设 4 至 5 次。</li>
+<li><strong>算总时长。</strong> 按公式算，再加 30% 系数留给加载、报错与重启。</li>
+<li><strong>写进合同或排期。</strong> 把“显存、镜数、尝试次数、单次耗时、总时长”五行并列，双方确认后再开工。</li>
+</ol>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">失败现象</th><th scope="col">可能原因</th><th scope="col">修复动作</th></tr>
+</thead>
+<tbody>
+<tr><td>工期估短一半</td><td>没算失败重试</td><td>用 1.3 系数并记录实际失败率，下个项目修正</td></tr>
+<tr><td>中途显存不够</td><td>档位选高了</td><td>立刻降分辨率或换小模型，保住交付节点</td></tr>
+<tr><td>半天都在等加载</td><td>频繁切换模型</td><td>一次加载连续跑同模型镜头，再换模型</td></tr>
+<tr><td>报价被压</td><td>没把记录与验收工时算进去</td><td>把记录卡、字幕 QC、标识检查单独列工时</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-3">验收清单</h2>
+<ul>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>预算表写明显存、模型、分辨率、单次耗时。</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>每镜尝试次数与镜头数已填，总时长按公式算出。</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>加载与重试系数（建议 1.3）已单列。</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>剪辑、字幕、记录与验收工时单独列出。</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>排期表与实测记录能互相对照。</span></label></li>
+</ul>
+<ul>
+<li>表内耗时为教学算法示例，不是本机实测；请用你自己的样片实测值替换。</li>
+<li>显存口径以官方仓库与模型卡为准；模型许可差异见 https://his.tvcn.org/article/open-video-model-history/ 。</li>
+</ul>
+<p>预算表不是算一次就完，至少要做一次敏感性测试：把分辨率从 480P 提到 720P、单镜从 5 秒加到 8 秒、每镜尝试次数从 3 次加到 5 次、打开量化或低显存卸载模式，各算一遍总工期。</p>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">变量</th><th scope="col">变化</th><th scope="col">对工期的影响</th><th scope="col">怎么记在表里</th></tr>
+</thead>
+<tbody>
+<tr><td>分辨率</td><td>480P → 720P</td><td>单次耗时明显上升，24GB 以下更容易爆显存</td><td>单列“分辨率档”，不要把 480P 的耗时直接套到 720P</td></tr>
+<tr><td>单镜时长</td><td>5 秒 → 8 秒</td><td>单次耗时和失败重试一起涨</td><td>每镜写清目标时长，不按“一条 5 秒”估全部</td></tr>
+<tr><td>尝试次数</td><td>3 次 → 5 次</td><td>总次数按比例增加</td><td>把“失败率”写进工期，不默认一次过</td></tr>
+<tr><td>显存策略</td><td>全量加载 / 量化 / 卸载</td><td>单次可能变慢，但能避免 OOM 停机</td><td>表头写清模型版本与量化方式，换配置重新估</td></tr>
+</tbody>
+</table></div>
+<p><strong>失败预警：</strong> 表算出来只够 1 天，却把补拍、字幕、客户改稿排在第二天，十有八九会翻车。工期表至少留出“验收与改稿”一栏；如果显存只有 12GB 以下，正式镜头不要硬上，先用参考图与 3 秒样片试水，把成片镜头改实拍或降低镜头数。</p></article>
+<aside class="article-credit"><div class="article-credit-head"><p class="eyebrow">作者与编写说明</p><span class="mono">2026-12-27</span></div><div class="article-credit-grid"><div><b>作者</b><p>TVCN 编辑部</p></div><div><b>性质</b><p>TVCN 编辑内容；公开来源用于核对术语、规范与方法边界，具体条款以来源页现行版本为准。</p></div><div><b>限制</b><p>方法与参数以页内来源块和原页为准；条件变化时请按验收清单复测。</p></div></div></aside>
+<aside class="article-sources" data-source-kind="sourced">
+<div class="article-credit-head"><p class="eyebrow">来源说明 / Sources</p><span class="mono">公开来源与现场复核</span></div>
+<p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
+<h2 id="section-4">参考与延伸阅读</h2>
+<ul>
+<li>[S-EXT1] <a href="https://huggingface.co/docs/diffusers/index" target="_blank" rel="noopener">Hugging Face Diffusers 官方文档</a> — 2026-12-27 核对。用于支撑《本地 AI 出片预算与工期表模板：先算显存，再算工时》中本地扩散模型管线的显存与耗时边界相关表述；具体条款与参数以官方现行页面为准。</li>
+<li><a href="https://github.com/Wan-Video/Wan2.1" target="_blank" rel="noopener">2. Wan2.1 官方仓库（模型档位与显存口径）</a> — 官方公开页面</li>
+</ul>
+</aside>
+
+<div class="related"><a href="../../article/path-local-ai-film/">本地 AI 片场之路：把传统拍片流程接到本地 AI 出片</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../article/tool-ai-hybrid-call-sheet/">实拍加 AI 混合通告单模板：一行写清谁在什么时间做什么</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../article/tool-ai-shot-continuity/">镜头连续性核对表模板：实拍基准与 AI 再生成逐项对照</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></div>
+</div>
+<nav class="article-pager" aria-label="上一篇下一篇">
+    <a href="../../article/case-ai-subtitle-voice-doc/">← 上一篇</a>
+    <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
+    <button type="button" class="copy-link" data-copy-cite>复制引用</button>
+    <a class="report-link" href="https://github.com/tvcn/video-production-course/issues" rel="noopener" target="_blank">发现错误？反馈</a>
+    <a href="../../article/tool-ai-hybrid-call-sheet/">下一篇 →</a>
+  </nav>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🎓</span><span>学视频 · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">从第一条片到专业交付的完整视频课</p>
+      <p class="v5-small v5-muted" style="margin:0">小光陪你从「想看」走到「会拍、会做、会判断」。</p>
+    </div>
+    <div><h3>全站分站</h3><ul><li><a href="https://tvcn.org/">首页</a></li><li><a href="https://watch.tvcn.org/">看视频</a></li><li><a href="https://learn.tvcn.org/">学视频</a></li><li><a href="https://ai.tvcn.org/">AI 做视频</a></li><li><a href="https://his.tvcn.org/">影像史</a></li><li><a href="https://res.tvcn.org/">素材</a></li></ul></div>
+    <div><h3>学习与工具</h3><ul>
+      <li><a href="https://learn.tvcn.org/articles/">全部视频课</a></li>
+      <li><a href="https://learn.tvcn.org/paths/">学习路径</a></li>
+      <li><a href="https://learn.tvcn.org/section/tools/">工具与模板</a></li>
+      <li><a href="https://ai.tvcn.org/">AI 做视频工作库</a></li>
+    </ul></div>
+    <div><h3>关于与帮助</h3><ul>
+      <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
+      <li><a href="https://tvcn.org/search/">全站搜索</a></li>
+      <li><a href="https://tvcn.org/photos/">真实图片库与版权台账</a></li>
+      <li><a href="https://tvcn.org/image-credits/">历史图片说明</a></li>
+      <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>开源内容仓</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 课程（学视频 + AI 做视频）</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ 影像史知识</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 免费视频资源与数据</a>
+    <span class="v5-small v5-muted">不用打开网站，也能在 GitHub 阅读、引用与提 PR。</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>内容与目录 CC BY-SA 4.0（三个开源内容仓）· 网站代码 MIT · 直播与短剧仅导航至官方来源</span>
+    <span>更新 2026-12-17 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/" aria-label="看视频"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab is-active" href="https://learn.tvcn.org/" aria-current="page" aria-label="学视频"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab" href="https://ai.tvcn.org/" aria-label="AI做视频"><b aria-hidden="true">🤖</b><span>AI做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true">🏛️</b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true">🧩</b><span>素材库</span></a></nav>
+<script src="../../assets/v5.js" defer></script>
+<button class="back-to-top" type="button" data-back-to-top aria-label="回到顶部">↑</button>
+<script src="../../assets/static-ui.zh.js" defer></script>
+<script src="../../assets/calculators.js" defer></script>
+</body>
+</html>

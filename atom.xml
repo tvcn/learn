@@ -4458,4 +4458,277 @@
     <updated>2026-12-18T00:00:00+08:00</updated>
     <summary>教学演练，非真实赛事记录：1 台机位、5 公里路线、4 个安全检查点，练习夜间低照度、安全拍摄与 90 秒活动回顾片。</summary>
   </entry>
+  <entry>
+    <title>本地 AI 片场之路：把传统拍片流程接到本地 AI 出片</title>
+    <id>https://learn.tvcn.org/article/path-local-ai-film/</id>
+    <link href="https://learn.tvcn.org/article/path-local-ai-film/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>七站学习路径：从一句话故事、分镜定妆、镜头分工到本地出片、配音字幕与交付台账；每站给出交付物、验收标准、显存与工时算法，照着流程就能做出一条 60 秒样片。</summary>
+  </entry>
+  <entry>
+    <title>教学复盘：独立书店 60 秒片，6 个实拍镜加 3 个本地 AI 空镜</title>
+    <id>https://learn.tvcn.org/article/case-local-ai-bookshop/</id>
+    <link href="https://learn.tvcn.org/article/case-local-ai-bookshop/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>两人、24GB 显存、两天做完：实拍 6 镜保真实感，本地 AI 补 3 个插入空镜；含镜头分工表、成本工时与踩坑修复，适合第一次做混合短片的小团队。</summary>
+  </entry>
+  <entry>
+    <title>教学复盘：30 秒产品片，实拍主体加本地 AI 环境背景</title>
+    <id>https://learn.tvcn.org/article/case-hybrid-product-30s/</id>
+    <link href="https://learn.tvcn.org/article/case-hybrid-product-30s/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>不租棚不搭景：桌面实拍 4 个产品镜头，本地 AI 生成 4 个环境背景板再合成；含纯实拍与混合方案的搭景、人物、合成验收对比，以及 2 个背景返工的原因。</summary>
+  </entry>
+  <entry>
+    <title>教学复盘：同一场夜戏，实拍、AI 生成、混合三条路线怎么选</title>
+    <id>https://learn.tvcn.org/article/case-one-scene-night/</id>
+    <link href="https://learn.tvcn.org/article/case-one-scene-night/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>4 个夜戏镜头用三种方式各做一遍：实拍 2 小时、本地 AI 试 18 次、混合只补背景；从光向一致、人物一致、声音、工时成本四个维度对比，给出按镜头分工的选择表。</summary>
+  </entry>
+  <entry>
+    <title>教学复盘：8 分钟纪录短片的 AI 字幕与本地语音朗读版</title>
+    <id>https://learn.tvcn.org/article/case-ai-subtitle-voice-doc/</id>
+    <link href="https://learn.tvcn.org/article/case-ai-subtitle-voice-doc/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>本地转写加人工校对 37 处，字幕按行宽 16 字、CPS 9 做 QC，再用已获授权的本地 TTS 生成无障碍朗读音轨并标识为合成语音；含五步流程、失败修复与交付清单。</summary>
+  </entry>
+  <entry>
+    <title>本地 AI 出片预算与工期表模板：先算显存，再算工时</title>
+    <id>https://learn.tvcn.org/article/tool-ai-budget-time/</id>
+    <link href="https://learn.tvcn.org/article/tool-ai-budget-time/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>把“单次耗时 × 尝试次数 × 镜头数”写进预算表：按 24GB、16GB、12GB 以下三档给建议档位与工期系数，附可直接抄用的栏位和 10 镜样片算例。</summary>
+  </entry>
+  <entry>
+    <title>实拍加 AI 混合通告单模板：一行写清谁在什么时间做什么</title>
+    <id>https://learn.tvcn.org/article/tool-ai-hybrid-call-sheet/</id>
+    <link href="https://learn.tvcn.org/article/tool-ai-hybrid-call-sheet/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>给混合项目用的通告单：在原有时段、实拍组两栏之外，新增“后期/AI 并行、是否含 AI、谁复核、记录卡编号”四栏，附一份四时段填好的示例。</summary>
+  </entry>
+  <entry>
+    <title>镜头连续性核对表模板：实拍基准与 AI 再生成逐项对照</title>
+    <id>https://learn.tvcn.org/article/tool-ai-shot-continuity/</id>
+    <link href="https://learn.tvcn.org/article/tool-ai-shot-continuity/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>六项连续性：光向与光比、色温、焦段透视、运动与轴线、服化道、声音；先填实拍基准并拍照存档，每个 AI 镜头逐项过关，不过就回炉或改实拍。</summary>
+  </entry>
+  <entry>
+    <title>配音与声音授权清单模板：真人、克隆、合成三件事分开写</title>
+    <id>https://learn.tvcn.org/article/tool-ai-voice-license/</id>
+    <link href="https://learn.tvcn.org/article/tool-ai-voice-license/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>五行授权清单：声音来源、使用范围、期限与地域、AI 标识、署名与买断；每行写清要填什么、没写会怎样，并给一份真人配音加本地 TTS 的填表示例。</summary>
+  </entry>
+  <entry>
+    <title>AI 字幕 QC 五步检查表模板：读一遍再交给观众</title>
+    <id>https://learn.tvcn.org/article/tool-ai-subtitle-qc/</id>
+    <link href="https://learn.tvcn.org/article/tool-ai-subtitle-qc/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>五步查字幕：通读、时间轴、行宽与 CPS、专名与数字、标注与交付；每步给出可量化的阈值（停留 1–6 秒、单行 ≤16 全角字、CPS ≤9）与一份错误示例表。</summary>
+  </entry>
+  <entry>
+    <title>夜戏布光单模板：实拍参数与 AI 提示写法对照</title>
+    <id>https://learn.tvcn.org/article/tool-one-scene-night-lighting/</id>
+    <link href="https://learn.tvcn.org/article/tool-one-scene-night-lighting/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>五个灯位：主光、轮廓光、环境光、光比与阴影、色温统一；每行给出实拍参数示例与对应的 AI 提示写法，拍前填表、生成后逐项对照。</summary>
+  </entry>
+  <entry>
+    <title>导演成长路径：从一句话到能交的成片</title>
+    <id>https://learn.tvcn.org/article/path-director/</id>
+    <link href="https://learn.tvcn.org/article/path-director/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>按“故事—分镜—现场—交付”四站练习导演基本功；每站都有交付物和验收标准，适合第一次独立带 1 条 3 分钟以内短片的创作者。</summary>
+  </entry>
+  <entry>
+    <title>摄影成长路径：把 1 个场景拍稳，再谈风格</title>
+    <id>https://learn.tvcn.org/article/path-cinematographer/</id>
+    <link href="https://learn.tvcn.org/article/path-cinematographer/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>按曝光、镜头、光线、运动四站建立摄影判断：每站只练 1 个场景、1 个参数变化，给出可复用的测量方法与验收清单。</summary>
+  </entry>
+  <entry>
+    <title>录音成长路径：先保清晰，再求质感</title>
+    <id>https://learn.tvcn.org/article/path-sound/</id>
+    <link href="https://learn.tvcn.org/article/path-sound/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>90 分钟能学会的现场录音流程：麦克风选择、电平、备份与环境声四站，每站给出可观察指标与失败复盘。</summary>
+  </entry>
+  <entry>
+    <title>剪辑与调色路径：让观众看懂，再让画面好看</title>
+    <id>https://learn.tvcn.org/article/path-editor-colorist/</id>
+    <link href="https://learn.tvcn.org/article/path-editor-colorist/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>按结构、节奏、色彩、交付四站练习：用 1 分钟短片跑通粗剪、精剪、调色与导出，并附可复用的验收清单。</summary>
+  </entry>
+  <entry>
+    <title>制片成长路径：用四张表管住范围、预算、排期与交付</title>
+    <id>https://learn.tvcn.org/article/path-producer/</id>
+    <link href="https://learn.tvcn.org/article/path-producer/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>不靠口头承诺，靠范围表、预算表、通告单和交付清单做小项目制片；适合 2–5 人团队拍 1 天内完成的短片。</summary>
+  </entry>
+  <entry>
+    <title>编剧成长路径：把想法写成能拍、能演的剧本</title>
+    <id>https://learn.tvcn.org/article/path-screenwriter/</id>
+    <link href="https://learn.tvcn.org/article/path-screenwriter/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>用四步练短片编剧：一句话 premise、三幕事件、每场戏的目标与转折、围读修改；每步都有可检查交付物。</summary>
+  </entry>
+  <entry>
+    <title>开箱与评测视频：先给结论，再给证据</title>
+    <id>https://learn.tvcn.org/article/review-unboxing/</id>
+    <link href="https://learn.tvcn.org/article/review-unboxing/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>45–90 秒开箱评测的完整结构：3 秒钩子、开箱细节、真实使用与结论；含缺点披露、利益声明与验收清单。</summary>
+  </entry>
+  <entry>
+    <title>视频论文：让画面成为论证，不是素材拼盘</title>
+    <id>https://learn.tvcn.org/article/video-essay/</id>
+    <link href="https://learn.tvcn.org/article/video-essay/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>4–10 分钟视频论文的写法：1 句论点、6–8 段证据、反方回应与引用边界；含结构表、脚本步骤与失败复盘。</summary>
+  </entry>
+  <entry>
+    <title>公益广告（PSA）：30–60 秒只推一个行动</title>
+    <id>https://learn.tvcn.org/article/psa/</id>
+    <link href="https://learn.tvcn.org/article/psa/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>公益短片的标准结构：一个具体行为、一个可信理由、一个可执行动作；含 30/60 秒配时、失败案例与伦理边界。</summary>
+  </entry>
+  <entry>
+    <title>路演/融资短片：90 秒讲清问题、方案、证据与请求</title>
+    <id>https://learn.tvcn.org/article/pitch-video/</id>
+    <link href="https://learn.tvcn.org/article/pitch-video/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>90 秒 pitch 视频的四段结构：真实问题、可演示方案、可核对证据、明确请求；含配时、数字核对与常见夸大风险。</summary>
+  </entry>
+  <entry>
+    <title>直播带货：讲清 1 个卖点，回答 1 个顾虑</title>
+    <id>https://learn.tvcn.org/article/live-commerce/</id>
+    <link href="https://learn.tvcn.org/article/live-commerce/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>直播带货的 20 分钟循环结构：产品展示、真实试用、常见疑虑回应、明确下单步骤；含合规禁止项与验收清单。</summary>
+  </entry>
+  <entry>
+    <title>游戏高光：3 秒进冲突，30 秒给结果</title>
+    <id>https://learn.tvcn.org/article/gameplay-highlight/</id>
+    <link href="https://learn.tvcn.org/article/gameplay-highlight/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>30–60 秒游戏高光或实况片段的剪法：60fps 采集、选段、保留原声与操作字幕，附配置表与避坑清单。</summary>
+  </entry>
+  <entry>
+    <title>工业/汽车片：把流程、工艺与参数拍成可信证据</title>
+    <id>https://learn.tvcn.org/article/industrial-auto/</id>
+    <link href="https://learn.tvcn.org/article/industrial-auto/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>工厂、产线与汽车评测片的可信拍法：安全确认、流程全景、关键细节与参数字幕；含拍摄表、避坑与验收标准。</summary>
+  </entry>
+  <entry>
+    <title>在地生活/小店片：1 个人、1 个动作、1 个变化</title>
+    <id>https://learn.tvcn.org/article/local-life/</id>
+    <link href="https://learn.tvcn.org/article/local-life/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>60 秒在地生活或小店短片的拍法：日常动作、关系、变化与真实环境声；含授权、采访边界与验收清单。</summary>
+  </entry>
+  <entry>
+    <title>旅行目的地视频：路线清楚，感受才可信</title>
+    <id>https://learn.tvcn.org/article/travel-destination/</id>
+    <link href="https://learn.tvcn.org/article/travel-destination/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>旅行目的地短片的四段结构：为什么来、怎么走、现场细节、实用信息；含安全、预算、肖像与音乐版权边界。</summary>
+  </entry>
+  <entry>
+    <title>雇主品牌视频：真实岗位故事，比口号更能招人</title>
+    <id>https://learn.tvcn.org/article/employer-brand/</id>
+    <link href="https://learn.tvcn.org/article/employer-brand/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>60–90 秒雇主品牌短片：真实工作日、具体挑战、同事与成长、岗位信息；含员工授权、反歧视与验收清单。</summary>
+  </entry>
+  <entry>
+    <title>课程宣传片：先给“学完能做到什么”，再给路径</title>
+    <id>https://learn.tvcn.org/article/course-promo/</id>
+    <link href="https://learn.tvcn.org/article/course-promo/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>60–90 秒课程宣传片的写法：学习成果、内容模块、学习方式、适合人群；含学员作品授权、效果边界与验收清单。</summary>
+  </entry>
+  <entry>
+    <title>雨天户外采访：1 机位、2 路麦、3 次检查</title>
+    <id>https://learn.tvcn.org/article/case-rain-interview/</id>
+    <link href="https://learn.tvcn.org/article/case-rain-interview/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>一次 25 分钟雨中采访的教学复盘：雨具与机位、双路收音、3 次现场检查与返工教训，附可复用表格。</summary>
+  </entry>
+  <entry>
+    <title>双机对谈复盘：15 分钟录完，30 秒对上口型</title>
+    <id>https://learn.tvcn.org/article/case-two-camera-talk/</id>
+    <link href="https://learn.tvcn.org/article/case-two-camera-talk/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>一次双人 15 分钟对谈的完整复盘：机位与轴线、双机参数统一、声音与备份、剪辑同步与返工点。</summary>
+  </entry>
+  <entry>
+    <title>混合光调色复盘：窗光、钨丝灯与 LED 怎么统一</title>
+    <id>https://learn.tvcn.org/article/case-color-match-mixed/</id>
+    <link href="https://learn.tvcn.org/article/case-color-match-mixed/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>一次室内 5 镜混合光拍摄的调色复盘：现场灰卡、示波器匹配、肤色校正与 3 个常见失败。</summary>
+  </entry>
+  <entry>
+    <title>声音抢救复盘：噪声大、爆音、不同步怎么救</title>
+    <id>https://learn.tvcn.org/article/case-sound-rescue/</id>
+    <link href="https://learn.tvcn.org/article/case-sound-rescue/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>3 类常见音频事故的抢救顺序：先找备份，再降噪与补环境声，最后对齐与混音；附 45 秒素材实例和失败教训。</summary>
+  </entry>
+  <entry>
+    <title>多平台一稿多剪检查表：1 条主片拆成 3 版</title>
+    <id>https://learn.tvcn.org/article/tool-multiplatform-cut-check/</id>
+    <link href="https://learn.tvcn.org/article/tool-multiplatform-cut-check/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>把 1 条横屏主片拆成 16:9、9:16、1:1 三个版本的检查表：构图安全区、前 3 秒、字幕与导出参数逐项核对。</summary>
+  </entry>
+  <entry>
+    <title>竖屏 9:16 安全区模板：1080×1920 怎么摆字幕</title>
+    <id>https://learn.tvcn.org/article/tool-vertical-safe-area/</id>
+    <link href="https://learn.tvcn.org/article/tool-vertical-safe-area/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>短视频竖屏构图的像素级安全区模板：标题、人物眼睛、字幕与按钮遮挡区怎么摆，附参数表和验收清单。</summary>
+  </entry>
+  <entry>
+    <title>采访通告单模板：6 段流程 + 8 个问题 + 授权确认</title>
+    <id>https://learn.tvcn.org/article/tool-interview-call-sheet/</id>
+    <link href="https://learn.tvcn.org/article/tool-interview-call-sheet/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>直接复制使用的采访通告单：拍摄前准备、到场、采访、补镜、备份、收工六段流程，含 8 个问题位与授权核对。</summary>
+  </entry>
+  <entry>
+    <title>灯光功率与用电安全计划表</title>
+    <id>https://learn.tvcn.org/article/tool-lighting-power-plan/</id>
+    <link href="https://learn.tvcn.org/article/tool-lighting-power-plan/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>小团队室内布光的功率与用电计划：设备功率、回路分配、延长线规格与 4 步安全检查，避免跳闸和过热。</summary>
+  </entry>
+  <entry>
+    <title>场地勘景评分表：6 项打分，拍前心里有数</title>
+    <id>https://learn.tvcn.org/article/tool-location-scout/</id>
+    <link href="https://learn.tvcn.org/article/tool-location-scout/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>一张可直接打印的勘景评分表：光线、声音、电源、动线、许可、备选 6 项各 1–5 分，并给出低分应对方案。</summary>
+  </entry>
+  <entry>
+    <title>肖像与声音授权包：6 个字段别漏</title>
+    <id>https://learn.tvcn.org/article/tool-release-consent-pack/</id>
+    <link href="https://learn.tvcn.org/article/tool-release-consent-pack/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>一份可直接给受访者看的肖像/声音授权清单：用途、平台、期限、地域、剪辑改动与撤回方式，另附未成年人签署提示。</summary>
+  </entry>
+  <entry>
+    <title>成片交付 QC 检查表：导出前 5 分钟过一遍</title>
+    <id>https://learn.tvcn.org/article/tool-delivery-qc-check/</id>
+    <link href="https://learn.tvcn.org/article/tool-delivery-qc-check/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>成片导出与交付前的 8 项 QC：技术参数、声音响度、字幕、黑帧、命名、授权与双备份，附可直接复制的检查表。</summary>
+  </entry>
 </feed>

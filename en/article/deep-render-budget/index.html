@@ -48,55 +48,34 @@
 </header>
 <main id="main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
-<div class="breadcrumbs"><a href="../../../">Home</a><span>/</span><a href="../../../section/animation/">Animation</a><span>/</span><span>Render budget: count before you render</span></div>
+<div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="../../../en/section/animation/">Animation</a><span>/</span><span>Render budget: count before you render</span></div>
 <div class="v5-lesson-bar" data-v5-lesson>
-  <a href="../../../section/animation/">← 🧸 Animation</a>
+  <a href="../../../en/section/animation/">← 🧸 Animation</a>
   <span class="v5-tag">Intermediate</span>
   <span class="v5-small v5-muted">~9 min read · Article</span>
   
 </div>
 <header class="article-hero"><p class="eyebrow">Animation / Article</p><h1>Render budget: count before you render</h1><p class="article-deck">Render time is not a final-stage surprise; resolution, samples, layers and retries are a budget.</p><div class="article-meta"><span class="v5-tag v5-ct" data-content-type="practical-guide">Practical guide</span><span>Article · Intermediate</span><span>TVCN Editorial</span><span>Last verified 2026-11-28</span></div></header>
-<nav class="article-toc" aria-label="On this page" data-collapsed="false"><div class="toc-head"><span class="toc-label">On this page</span><div class="toc-tools" role="group" aria-label="Reading settings"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="Smaller text">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="Default text">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="Larger text">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">Collapse</button></div></div><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">How to do it</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Acceptance checklist</a></li><li><a href="#section-9">Reusable output</a></li><li><a href="#section-10">Boundaries</a></li><li><a href="#section-11">References and further reading</a></li></ol></nav>
+<nav class="article-toc" aria-label="On this page" data-collapsed="false"><div class="toc-head"><span class="toc-label">On this page</span><div class="toc-tools" role="group" aria-label="Reading settings"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="Smaller text">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="Default text">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="Larger text">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">Collapse</button></div></div><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Scope and limits</a></li><li><a href="#section-4">How to do it</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Failure and fix</a></li><li><a href="#section-7">Acceptance checklist</a></li><li><a href="#section-8">Reusable output</a></li><li><a href="#section-9">References and further reading</a></li></ol></nav>
 <article class="article-body"><p>Render time is not a final-stage surprise; resolution, samples, layers and retries are a budget. This page joins Render: Samples and Noise, Cloud Render: Cost and Transfer and Asset Handoff: Names, Versions, Cache into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
-<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2 id="section-1">Diagram</h2>
 <figure class="article-diagram" data-media-id="deep-render-budget-core" data-image-nature="editorial-illustration">
 <img src="../../../assets/notes/deep-render-budget-en.svg" width="1280" height="720" alt="Decision map for Render budget: count before you render: conditions, three gates, same-condition comparison and acceptance." loading="lazy" decoding="async">
-<figcaption>Read from Render: Samples and Noise on the left: set the input with A 50 percent low-sample pass shows whether noise comes from light or material, act with Light and material samples were adjusted separately, and accept with Final noise is traced to a specific source, not brute-forced. Return to the single page when a gate fails. Original TVCN diagram, not a photograph. <span class="fig-nature">Editorial diagram, not a project photograph.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
-</figure>
+<figcaption><span class="fig-nature">Editorial diagram, not a project photograph.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption></figure>
 <figure class="article-diagram" data-media-id="deep-motion-graphics-core" data-image-nature="editorial-illustration">
 <img src="../../../assets/notes/deep-motion-graphics-en.svg" width="1280" height="720" alt="Comparison diagram of Render budget: count before you render and Motion Graphics Systems: From One Line to a Grammar." loading="lazy" decoding="async">
-<figcaption>Compare <a href="https://learn.tvcn.org/en/article/deep-motion-graphics/">Motion Graphics Systems: From One Line to a Grammar</a>: check whether Four layers of motion grammar Structure diagram: follow the orde, then verify Render time is not a final-stage surprise here; if the two do not match, return to the source record. <span class="fig-nature">Editorial diagram, not a project photograph.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+<figcaption>Follow the arrows for Render budget: count before you render: begin with Render 1 image at 50% sampling and inspect noise from light and material separately; move on to Adjust material sampling once with light sampling fixed, then compare 2 images. <span class="fig-nature">Editorial diagram, not a project photograph.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <h2 id="section-2">Start with the answer</h2>
-<p>Task: connect noise location, cloud cost and asset hand-off in one session, and deliver a sheet with a 50% low-sample verdict, a 10 GB upload measurement and a 100-frame cost comparison.</p>
-<p>Conclusion: use a 50% low-sample image to name light or material as the noise source; measure upload of 10 GB and queue time; add upload, queue and render before comparing with local. Put assets on a shared path with 1 version number so the next person fetches the same set.</p>
-<h2 id="section-3">Conditions</h2>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">Input or condition</th><th scope="col">Where to confirm</th><th scope="col">Not applicable / common error</th></tr>
-</thead>
-<tbody>
-<tr><td>Input for Render: Samples and Noise</td><td>Single page, material list and on-site record</td><td>Do not brute-force noise with total samples; without the source, render time is spent in the wrong place.</td></tr>
-<tr><td>Intermediate result of Cloud Render: Cost and Transfer</td><td>Single page, sample or project file</td><td>Do not look at price per frame alone; uploading 10 GB can take longer than the render.</td></tr>
-<tr><td>Hand-off gate of Asset Handoff: Names, Versions, Cache</td><td>Single page and a third review</td><td>Do not leave assets on a personal desktop; the next person cannot repeat the result</td></tr>
-<tr><td>Record and playback</td><td>Same record sheet, same conditions</td><td>Recording only conclusions makes the result irreproducible</td></tr>
-<tr><td>Time and equipment</td><td>Call sheet, equipment list or project version</td><td>Changing two things at once prevents attribution</td></tr>
-</tbody>
-</table></div>
+<p><strong>use a 50% low-sample image to name light or material as the noise source; measure upload of 10 GB and queue time; add upload, queue and render before comparing with local. Put assets on a shared path with 1 version number so the next person fetches the same set.</strong></p>
+<p>connect noise location, cloud cost and asset hand-off in one session, and deliver a sheet with a 50% low-sample verdict, a 10 GB upload measurement and a 100-frame cost comparison.</p>
+<h2 id="section-3">Scope and limits</h2>
+<ul><li>Do not brute-force noise with total samples; without the source, render time is spent in the wrong place.</li><li>Do not look at price per frame alone; uploading 10 GB can take longer than the render.</li><li>Do not leave assets on a personal desktop; the next person cannot repeat the result</li></ul>
 <h2 id="section-4">How to do it</h2>
-<ol>
-<li>Render 1 image at 50% sampling and inspect noise from light and material separately.</li>
-<li>Adjust material sampling once with light sampling fixed, then compare 2 images.</li>
-<li>Upload 10 GB and record 1 measured figure each for transfer and queue wait.</li>
-<li>Run 100 frames locally and in the cloud, once each, and add upload, queue and render time.</li>
-<li>Move project, textures and cache to a shared path with 1 version number.</li>
-<li>Attach sampling values and the asset version; ask for 1 re-render at 50% sampling.</li>
-</ol>
+<ol><li>Render 1 image at 50% sampling and inspect noise from light and material separately.</li><li>Adjust material sampling once with light sampling fixed, then compare 2 images.</li><li>Upload 10 GB and record 1 measured figure each for transfer and queue wait.</li><li>Run 100 frames locally and in the cloud, once each, and add upload, queue and render time.</li><li>Move project, textures and cache to a shared path with 1 version number.</li><li>Attach sampling values and the asset version; ask for 1 re-render at 50% sampling.</li></ol>
 <h2 id="section-5">Worked example</h2>
-<p>Conditions: TVCN-written drill, not a client case or a field test. Sampling is fixed at 50%, the upload sample at 10 GB, the cost comparison at 100 frames, and assets carry 1 shared version number.</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Step</th><th scope="col">Input and action</th><th scope="col">Observable result</th></tr>
@@ -110,20 +89,8 @@
 <tr><td>6</td><td>Attach sampling values and asset version; ask for 1 render at 50%</td><td>The low-sample result points to the same 1 source</td></tr>
 </tbody>
 </table></div>
-<p>Failure contrast: if the cloud frame price looks cheaper but 100 frames plus 10 GB upload and queue costs 10 minutes more than local in step 4, return to the 3-cost rule and rewrite the verdict from measured numbers. Do not leave cache on a personal desktop: when the next person cannot open the same version, the sampling comparison cannot be reproduced either.</p>
-<h2 id="section-6">Decision table</h2>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">Situation</th><th scope="col">Preferred action</th><th scope="col">Alternative</th><th scope="col">Verification</th></tr>
-</thead>
-<tbody>
-<tr><td>Total samples doubled and noise is still there</td><td>Render a 50 percent pass and locate noise in light and material separately</td><td>Adjust material samples only as a control</td><td>The low-sample pass names the source before more budget is spent</td></tr>
-<tr><td>Cloud price per frame is lower but the delivery is later</td><td>Add the time to upload 10 GB and queue waiting to the quote</td><td>Run the same project locally as a control</td><td>Upload, queue and render together still beat the local run</td></tr>
-<tr><td>Assets sit on a personal desktop and a colleague cannot find the cache</td><td>Move scene, textures and cache to a shared path with a version note</td><td>Give only the path and naming rule, then ask them to fetch it</td><td>They open the same version from the path without asking for filenames</td></tr>
-<tr><td>A colleague renders the same file with a different noise pattern</td><td>Attach light and material sample values and the asset version to the hand-off</td><td>Ask them to render one 50 percent pass first</td><td>The low-sample result points to the same source as the hand-off image</td></tr>
-</tbody>
-</table></div>
-<h2 id="section-7">Failure and fix</h2>
+<p>What goes wrong: if the cloud frame price looks cheaper but 100 frames plus 10 GB upload and queue costs 10 minutes more than local in step 4, return to the 3-cost rule and rewrite the verdict from measured numbers. Do not leave cache on a personal desktop: when the next person cannot open the same version, the sampling comparison cannot be reproduced either.</p>
+<h2 id="section-6">Failure and fix</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Symptom</th><th scope="col">Real cause</th><th scope="col">Fix</th></tr>
@@ -135,7 +102,7 @@
 <tr><td>The same file renders with different noise</td><td>Sample values and asset version never entered the hand-off</td><td>Add both and re-render the low-sample pass</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-8">Acceptance checklist</h2>
+<h2 id="section-7">Acceptance checklist</h2>
 <ul>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>1 image at 50% sampling names light or material as the noise source</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Material sampling is adjusted once and total samples do not double</span></label></li>
@@ -144,9 +111,8 @@
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Project, textures and cache sit on a shared path with 1 version number</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>A 50% re-render points to the same source; failures are archived with reasons.</span></label></li>
 </ul>
-<h2 id="section-9">Reusable output</h2>
+<h2 id="section-8">Reusable output</h2>
 <a href="../../../assets/templates/deep-render-budget-record.en.md" download>Download the render budget record template (Markdown)</a> Page-specific fields: noise source on 1 image at 50% sampling, 1 material-sampling change, measured 10 GB transfer and queue time, 2 versions of 100 frames, 3-cost total, and 1 shared asset version. Record only measured facts, not "cheaper" without numbers.
-<h2 id="section-10">Boundaries</h2>
 <figure class="article-photo" data-media-id="photo-animation-animafilm-studio-2020-2022" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="../../../assets/media/derived/photo-animation-animafilm-studio-2020-2022-400.webp 640w, ../../../assets/media/derived/photo-animation-animafilm-studio-2020-2022-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="../../../assets/media/derived/photo-animation-animafilm-studio-2020-2022-800.webp" alt="Licensed stock context photo related to Render budget: count before you render (not a test of this page)" width="1280" height="591" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Render budget: count before you render. <span class="media-credit">Photo: Alisahib2001 · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -159,15 +125,14 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">Sources</p><span class="mono">Public sources & field check</span></div>
 <p class="source-types">This page separates field judgement from public sources; where no external source is cited it states experience limits only.</p>
-<p>Read <a href="https://his.tvcn.org/en/article/screen-size/">Screen Size and Viewing Distance: Calculate Before Framing</a> upstream, <a href="https://learn.tvcn.org/en/article/live-encoding/">Live Encoding: Bitrate, Uplink, Backup</a> downstream and <a href="https://learn.tvcn.org/en/article/deep-loop-cycle-design/">Loop design: walk, run and breathing</a> sideways.</p>
-<h2 id="section-11">References and further reading</h2>
+<h2 id="section-9">References and further reading</h2>
 <ul>
-<li>[S62] <a href="https://docs.blender.org/manual/en/latest/" target="_blank" rel="noopener">Blender: Official Manual</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the &quot;Problem&quot; section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · <a href="https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/" target="_blank" rel="noopener">Archived snapshot</a></li>
-<li>[S59] <a href="https://helpx.adobe.com/after-effects/user-guide.html" target="_blank" rel="noopener">Adobe: After Effects Guide</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the &quot;Judgement&quot; section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · <a href="https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html" target="_blank" rel="noopener">Archived snapshot</a></li>
+<li>[S62] <a href="https://docs.blender.org/manual/en/latest/" target="_blank" rel="noopener">Blender: Official Manual</a> — Accessed 2026-11-26. Used to check terminology and method against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · <a href="https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/" target="_blank" rel="noopener">Archived snapshot</a></li>
+<li>[S59] <a href="https://helpx.adobe.com/after-effects/user-guide.html" target="_blank" rel="noopener">Adobe: After Effects Guide</a> — Accessed 2026-11-26. Used to check terminology and method against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · <a href="https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html" target="_blank" rel="noopener">Archived snapshot</a></li>
 </ul>
 </aside>
 
-<div class="related"><a href="../../../article/deep-rig-handoff/">绑定交接：把“能拉”做成“能交”</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../../en/article/layout/">Layout: Camera and Asset Handoff</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../../article/deep-brand-film/">品牌片：模板、拆解、企业结构</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></div>
+<div class="related"><a href="../../../en/article/deep-rig-handoff/">Rig handoff: from movable to deliverable</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../../en/article/layout/">Layout: Camera and Asset Handoff</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../../en/article/deep-brand-film/">Brand film: template, breakdown, corporate structure</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></div>
 </div>
 <nav class="article-pager" aria-label="Previous and next">
     <a href="../../../en/article/deep-loop-cycle-design/">← Previous</a>

@@ -56,9 +56,8 @@
   <span class="v5-lesson-tools"><a href="https://learn.tvcn.org/article/tool-card-ai-kit/">🧰 AI 工作流</a><a href="https://learn.tvcn.org/article/method-ai-consistency/">🧰 AI 角色与镜头一致性</a><a href="https://his.tvcn.org/article/tool-release-check/">🧰 发布前版权与授权自检表：12 项逐条过</a></span>
 </div>
 <header class="article-hero"><p class="eyebrow">工具与模板 / 文章</p><h1>后期工作站：NLE、代理、节点</h1><p class="article-deck">工作站不是配置单，而是 NLE、代理、缓存和节点在同一个项目里不打架。</p><div class="article-meta"><span class="v5-tag v5-ct" data-content-type="practical-guide">实操指南</span><span>文章 · 进阶</span><span>TVCN 编辑部</span><span>最后核对 2026-11-28</span></div></header>
-<nav class="article-toc" aria-label="本文目录" data-collapsed="false"><div class="toc-head"><span class="toc-label">本文目录</span><div class="toc-tools" role="group" aria-label="阅读设置"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="缩小字号">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="默认字号">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="放大字号">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">收起目录</button></div></div><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">验收清单</a></li><li><a href="#section-9">可复用产出</a></li><li><a href="#section-10">边界</a></li><li><a href="#section-11">参考与延伸阅读</a></li></ol></nav>
+<nav class="article-toc" aria-label="本文目录" data-collapsed="false"><div class="toc-head"><span class="toc-label">本文目录</span><div class="toc-tools" role="group" aria-label="阅读设置"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="缩小字号">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="默认字号">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="放大字号">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">收起目录</button></div></div><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用范围与边界</a></li><li><a href="#section-4">操作步骤</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">失败与修复</a></li><li><a href="#section-7">验收清单</a></li><li><a href="#section-8">可复用产出</a></li><li><a href="#section-9">参考与延伸阅读</a></li></ol></nav>
 <article class="article-body"><p>工作站不是配置单，而是 NLE、代理、缓存和节点在同一个项目里不打架。 本页把「剪辑软件怎么选：项目先定」「代理生成：剪辑不卡」「达芬奇节点：节点不是滤镜」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
-<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2 id="section-1">图解</h2>
 <figure class="article-diagram" data-media-id="deep-post-workstation-core" data-image-nature="editorial-illustration">
@@ -71,33 +70,14 @@
 </figure>
 <!-- DIAGRAM_END -->
 <h2 id="section-2">先看结论</h2>
-<p>任务：在同一段素材上试出适合本项目的后期流程，交出一份别人能照着复现的时间线记录。</p>
-<p>结论：输入以「同一段素材在三个软件里各剪了 1 分钟」锁定；动作以「代理、协作、字幕、导出四项有对比记录」检查；交接以「选择理由来自项目最缺的一项，不是软件热度」判定。三项中任何一项不成立，就回到对应单页修那个点，不要拿整条链掩盖它。</p>
-<h2 id="section-3">适用条件</h2>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">输入/条件</th><th scope="col">从哪里确认</th><th scope="col">不适用或常见错误</th></tr>
-</thead>
-<tbody>
-<tr><td>「剪辑软件怎么选：项目先定」的输入</td><td>对应单页、素材清单与现场记录</td><td>别按教程数量选软件；你的项目缺协作，教程再多也补不上</td></tr>
-<tr><td>「代理生成：剪辑不卡」的中间结果</td><td>对应单页、样片或工程文件</td><td>别用代理做最终导出；一换回原片，字幕位置全偏</td></tr>
-<tr><td>「达芬奇节点：节点不是滤镜」的交接判据</td><td>对应单页与第三次复核</td><td>别叠二十个节点；出问题时，你不知道该关哪一个</td></tr>
-<tr><td>记录与回放</td><td>同一份记录表、同一组条件</td><td>只记结论不记条件，下一个人无法复做</td></tr>
-<tr><td>时间与设备</td><td>通告单、设备清单或工程版本</td><td>同时改两处，结果无法归因</td></tr>
-</tbody>
-</table></div>
-<p>本页适合已经掌握三个单页、需要在限定时间内把它们接成可交付结果的创作者。它不替代系统训练，也不把某一种工具流程当成唯一答案。</p>
-<h2 id="section-4">怎么做</h2>
-<ol>
-<li>取同一段 1 分钟素材，在三个候选软件里各剪同一个 10 秒片段。</li>
-<li>逐项记录代理是否顺、协作是否冲突、字幕是否对位、导出是否需回套原片。</li>
-<li>写出项目最缺的一项（协作、色彩或速度），用它作为选择理由。</li>
-<li>用四分之一分辨率 ProRes Proxy 放在独立 SSD 上剪辑，时间线与代理命名对应回原片。</li>
-<li>回套原片后核对时间码和构图与代理版一致；字幕位置要在原片上重新核对。</li>
-<li>把节点拆成一节点一任务，逐个关掉对比，定位引入问题的节点后存档。</li>
-</ol>
+<p><strong>输入以「同一段素材在三个软件里各剪了 1 分钟」锁定；动作以「代理、协作、字幕、导出四项有对比记录」检查；交接以「选择理由来自项目最缺的一项，不是软件热度」判定。三项中任何一项不成立，就回到对应单页修那个点，不要拿整条链掩盖它。</strong></p>
+<p>在同一段素材上试出适合本项目的后期流程，交出一份别人能照着复现的时间线记录。</p>
+<h2 id="section-3">适用范围与边界</h2>
+<ul><li>别按教程数量选软件；你的项目缺协作，教程再多也补不上</li><li>别用代理做最终导出；一换回原片，字幕位置全偏</li><li>别叠二十个节点；出问题时，你不知道该关哪一个</li></ul>
+<h2 id="section-4">操作步骤</h2>
+<ol><li>取同一段 1 分钟素材，在三个候选软件里各剪同一个 10 秒片段。</li><li>逐项记录代理是否顺、协作是否冲突、字幕是否对位、导出是否需回套原片。</li><li>写出项目最缺的一项（协作、色彩或速度），用它作为选择理由。</li><li>用四分之一分辨率 ProRes Proxy 放在独立 SSD 上剪辑，时间线与代理命名对应回原片。</li><li>回套原片后核对时间码和构图与代理版一致；字幕位置要在原片上重新核对。</li><li>把节点拆成一节点一任务，逐个关掉对比，定位引入问题的节点后存档。</li></ol>
 <h2 id="section-5">完整例子</h2>
-<p>条件：TVCN 编写的演练，不是客户案例或实测。对象是同一段 1 分钟素材、三个候选软件；代理为四分之一分辨率 ProRes Proxy，放在独立 SSD 上。</p>
+<p>设定：TVCN 编写的演练，不是客户案例或实测。对象是同一段 1 分钟素材、三个候选软件；代理为四分之一分辨率 ProRes Proxy，放在独立 SSD 上。</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">步骤</th><th scope="col">输入与动作</th><th scope="col">可观察结果</th></tr>
@@ -112,21 +92,7 @@
 </tbody>
 </table></div>
 <p>失败对照：第 5 步若回套原片后字幕位置全偏，回到「代理与原片导出字幕位置一致」。在原片上重新核对1 处字幕位置并记下偏移量；不要继续用代理直接导出，因为一换回原片字幕就偏。</p>
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 1、1、3、10、2、4 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-<h2 id="section-6">决策表</h2>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">现场情况</th><th scope="col">优先动作</th><th scope="col">替代动作</th><th scope="col">验证方法</th></tr>
-</thead>
-<tbody>
-<tr><td>按教程多少选软件，项目缺的协作还是没补上</td><td>按项目最缺的一项选（协作/色彩/速度）</td><td>先退回「剪辑软件怎么选：项目先定」单页</td><td>同一段素材在候选软件里各剪 1 分钟，能看出差别</td></tr>
-<tr><td>用代理导出，换回原片后字幕位置全偏</td><td>最终导出一定换回原片并重新核对字幕</td><td>缩短到 10 分钟，只验证一处字幕位置</td><td>代理与原片导出字幕位置一致</td></tr>
-<tr><td>叠了二十个节点，出问题不知道关哪个</td><td>一节点一任务，能说出每个节点在做什么</td><td>关掉可疑节点对比，定位哪一步引入问题</td><td>每关一个节点画面都有可解释的变化</td></tr>
-<tr><td>交接后对方接不出同样的工作站流程</td><td>补齐软件、代理设置与节点顺序记录</td><td>约定同条件复核时间，当场核对一次</td><td>对方按记录独立复现同一条时间线</td></tr>
-</tbody>
-</table></div>
-<h2 id="section-7">失败与修复</h2>
+<h2 id="section-6">失败与修复</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">现象</th><th scope="col">真正原因</th><th scope="col">修复动作</th></tr>
@@ -138,7 +104,7 @@
 <tr><td>下一个人接不出同样的工作站流程</td><td>软件版本、代理设置与节点顺序没记录</td><td>存档失败版本并补写流程日志，让对方独立复现</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-8">验收清单</h2>
+<h2 id="section-7">验收清单</h2>
 <ul>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>同一段素材在三个软件里各剪了 1 分钟</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>代理、协作、字幕、导出四项有对比记录</span></label></li>
@@ -148,9 +114,8 @@
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>回套后时间码和构图与代理版一致</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>每项判据与演练结果都已勾选记录；软件版本、代理设置、字幕核对与节点顺序各有存档，失败原因可追溯。</span></label></li>
 </ul>
-<h2 id="section-9">可复用产出</h2>
+<h2 id="section-8">可复用产出</h2>
 <a href="../../assets/templates/deep-post-workstation-record.zh.md" download>下载后期工作站：NLE、代理、节点记录模板（Markdown）</a> 模板包含本页专属字段：同一段 1 分钟素材在三个软件的四项对比、项目最缺的一项、四分之一 ProRes Proxy 与独立 SSD、回套后的时间码与字幕位置、一节点一任务的拆分记录。每场复制一份，只记录可观察事实，不用「自然」「不对」这类无法复核的结论。
-<h2 id="section-10">边界</h2>
 <figure class="article-photo" data-media-id="photo-tools-sports-broadcasting-camp-aug-2018-482a7129-436062653" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="../../assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7129-436062653-400.webp 640w, ../../assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7129-436062653-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="../../assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7129-436062653-800.webp" alt="后期工作站：NLE、代理、节点 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：后期工作站：NLE、代理、节点。 <span class="media-credit">摄影：Moody College of Communication from Austin, USA · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -163,11 +128,10 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源说明 / Sources</p><span class="mono">公开来源与现场复核</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
-<p>上游读 <a href="https://learn.tvcn.org/article/tool-card-ai-kit/">AI 工作流</a>，下游读 <a href="https://learn.tvcn.org/article/deep-asset-management/">资产管理：结构、代理、版本</a>，横向读 <a href="https://learn.tvcn.org/article/deep-storage-chain/">存储链：卡、SSD、NAS 与 LTO</a>。</p>
-<h2 id="section-11">参考与延伸阅读</h2>
+<h2 id="section-9">参考与延伸阅读</h2>
 <ul>
-<li>[S23] <a href="https://www.smpte.org/standards" target="_blank" rel="noopener">SMPTE：标准入口</a> — 2026-11-26 访问。用于核对「问题」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · <a href="https://web.archive.org/web/20200927191524/https://www.smpte.org/standards" target="_blank" rel="noopener">存档快照</a></li>
-<li>[S29] <a href="https://support.google.com/youtube/answer/1722171?hl=en" target="_blank" rel="noopener">YouTube：上传编码建议</a> — 2026-11-26 访问。用于核对「判断」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · <a href="https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171" target="_blank" rel="noopener">存档快照</a></li>
+<li>[S23] <a href="https://www.smpte.org/standards" target="_blank" rel="noopener">SMPTE：标准入口</a> — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · <a href="https://web.archive.org/web/20200927191524/https://www.smpte.org/standards" target="_blank" rel="noopener">存档快照</a></li>
+<li>[S29] <a href="https://support.google.com/youtube/answer/1722171?hl=en" target="_blank" rel="noopener">YouTube：上传编码建议</a> — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · <a href="https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171" target="_blank" rel="noopener">存档快照</a></li>
 </ul>
 </aside>
 

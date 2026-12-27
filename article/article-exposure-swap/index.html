@@ -56,7 +56,7 @@
   <span class="v5-lesson-tools"><a href="https://learn.tvcn.org/article/tool-card-basic-kit/">🧰 最低设备组合</a><a href="https://learn.tvcn.org/article/tool-card-lighting-kit/">🧰 单灯组合</a><a href="https://learn.tvcn.org/article/prime-lens/">🧰 定焦镜头：先走动，再变焦</a><a href="https://learn.tvcn.org/article/lav-system/">🧰 无线领夹系统：频段与备份</a></span>
 </div>
 <header class="article-hero"><p class="eyebrow">拍摄 / 文章</p><h1>曝光换算：ISO 翻倍等于 1 档快门怎么换</h1><p class="article-deck">用 1 个算例讲清曝光三要素怎么互换：ISO 100 到 200 加 1 档，快门从 1/50 改 1/100 减 1 档，画面亮度不变。</p><div class="article-meta"><span class="v5-tag v5-ct" data-content-type="practical-guide">实操指南</span><span>文章 · 进阶</span><span>TVCN 编辑部</span><span>最后核对 2026-12-16</span></div></header>
-<nav class="article-toc" aria-label="本文目录" data-collapsed="false"><div class="toc-head"><span class="toc-label">本文目录</span><div class="toc-tools" role="group" aria-label="阅读设置"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="缩小字号">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="默认字号">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="放大字号">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">收起目录</button></div></div><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">深读：边界条件与复核</a></li><li><a href="#section-9">验收</a></li><li><a href="#section-10">同站延伸</a></li><li><a href="#section-11">复测记录</a></li></ol></nav>
+<nav class="article-toc" aria-label="本文目录" data-collapsed="false"><div class="toc-head"><span class="toc-label">本文目录</span><div class="toc-tools" role="group" aria-label="阅读设置"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="缩小字号">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="默认字号">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="放大字号">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">收起目录</button></div></div><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">怎么选</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">验收</a></li><li><a href="#section-9">同站延伸</a></li></ol></nav>
 <article class="article-body"><!-- DEEP_DIVE_START -->
 <p>任务：在室内 1/50 秒、ISO 100 曝光正常时，想把快门提到 1/100 秒减少运动模糊，需要算出 ISO 应调到多少并确认画面亮度不变。</p>
 <!-- DIAGRAM_START -->
@@ -87,8 +87,8 @@
 </ol>
 <a href="../../assets/templates/article-exposure-swap-record.zh.md" download>下载本页记录模板（Markdown）</a>
 <h2 id="section-5">完整例子</h2>
-<p>条件：基准 1/50 秒、ISO 100、光圈不变。复算：快门 1/50 → 1/100 为 1 档（光量 ×1/2）；ISO 100 → 200 为 1 档（增益 ×2）；1/2 × 2 = 1，亮度不变。复测：对照 2 张平均亮度差不超过 5%，且 ISO 200 噪点略高。</p>
-<h2 id="section-6">决策表</h2>
+<p>设定：基准 1/50 秒、ISO 100、光圈不变。复算：快门 1/50 → 1/100 为 1 档（光量 ×1/2）；ISO 100 → 200 为 1 档（增益 ×2）；1/2 × 2 = 1，亮度不变。复测：对照 2 张平均亮度差不超过 5%，且 ISO 200 噪点略高。</p>
+<h2 id="section-6">怎么选</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">现场情况</th><th scope="col">优先动作</th><th scope="col">验证方式</th></tr>
@@ -101,15 +101,13 @@
 </tbody>
 </table></div>
 <h2 id="section-7">失败与修复</h2>
+<p>下面逐条列出「曝光换算」在现场最容易出现的失败与误读；每一条都写明怎么改、改完看什么，不用只背术语。</p>
 <ul>
 <li>症状：两要素同时改导致过亮；原因：又调了光圈；修复：锁定光圈，只留快门与 ISO 互换。</li>
 <li>症状：噪点太多；原因：连换 2 档 ISO；修复：改补 1 盏灯或降 1 档快门。</li>
 <li>症状：直方图看不准；原因：用了自动曝光；修复：改手动曝光锁定后再拍对照。</li>
 </ul>
-<h2 id="section-8">深读：边界条件与复核</h2>
-<p>决策表第一行给的情形是“曝光换算中快门改 1/100 后画面变暗”，优先动作是“ISO 仍留在 100”，验证时看“把 ISO 翻倍到 200 补 1 档”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。</p>
-<p>本页列出的典型失败是“症状：两要素同时改导致过亮；原因：又调了光圈；修复：锁定光圈，只留快门与 ISO 互换。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“基准曝光为 1/50 秒、ISO 100、光圈固定”作为第一项，配合“先拍 1 张 1/50 秒、ISO 100 的基准图，确认亮度正常、直方图不过曝。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。</p>
-<h2 id="section-9">验收</h2>
+<h2 id="section-8">验收</h2>
 <ul>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>基准曝光为 1/50 秒、ISO 100、光圈固定</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>快门 1/50→1/100 说明为 1 档减光</span></label></li>
@@ -118,35 +116,13 @@
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>2 张对照照平均亮度差不超过 5%</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>记录 ISO 200 噪点变化并写结论</span></label></li>
 </ul>
-<h2 id="section-10">同站延伸</h2>
-<a href="../../article/article-wind-sound/">外景抗风录声：3 招与 1 次 30 秒测试</a> · <a href="../../article/history-weather-window/">外景拍摄与天气窗口：从看天出工到 3 小时窗口表</a>
-<p>延伸阅读：<a href="https://learn.tvcn.org/article/exposure/">曝光</a> · <a href="https://learn.tvcn.org/article/wireless-lav/">无线领夹</a></p>
-<h2 id="section-11">复测记录</h2>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">项目</th><th scope="col">记录</th></tr>
-</thead>
-<tbody>
-<tr><td>时间</td><td>2026-12-16 登记；每 6 个月或条件变化时复测</td></tr>
-<tr><td>条件</td><td>室内自然光或常亮灯、1 台相机（确认方式：1 个互换算例与 2 张对照照）</td></tr>
-<tr><td>设备与环境</td><td>先拍 1 张 1/50 秒、ISO 100 的基准图</td></tr>
-<tr><td>观测结果</td><td>基准曝光为 1/50 秒、ISO 100、光圈固定</td></tr>
-<tr><td>失效条件</td><td>症状：两要素同时改导致过亮；原因：又调了光圈；修复：锁定光圈，只留快门与 ISO 互换。</td></tr>
-</tbody>
-</table></div>
-<figure class="article-photo" data-media-id="photo-shoot-52nd-ces-conducts-large-scale-runway-lighting-restor" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="../../assets/media/derived/photo-shoot-52nd-ces-conducts-large-scale-runway-lighting-restor-400.webp 640w, ../../assets/media/derived/photo-shoot-52nd-ces-conducts-large-scale-runway-lighting-restor-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="../../assets/media/derived/photo-shoot-52nd-ces-conducts-large-scale-runway-lighting-restor-800.webp" alt="曝光换算：ISO 翻倍等于 1 档快门怎么换 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="851" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：曝光换算：ISO 翻倍等于 1 档快门怎么换。 <span class="media-credit">摄影：U.S. Air Force photo by Airman 1st Class Gretchen McCarty · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
-<figure class="article-photo" data-media-id="photo-shoot-track-up-to-dolly-lane-geograph-org-uk-7325643" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="../../assets/media/derived/photo-shoot-track-up-to-dolly-lane-geograph-org-uk-7325643-400.webp 640w, ../../assets/media/derived/photo-shoot-track-up-to-dolly-lane-geograph-org-uk-7325643-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="../../assets/media/derived/photo-shoot-track-up-to-dolly-lane-geograph-org-uk-7325643-800.webp" alt="曝光换算：ISO 翻倍等于 1 档快门怎么换 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：曝光换算：ISO 翻倍等于 1 档快门怎么换。 <span class="media-credit">摄影：Bill Boaden · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure></article>
+<h2 id="section-9">同站延伸</h2>
+<a href="../../article/article-wind-sound/">外景抗风录声：3 招与 1 次 30 秒测试</a> · <a href="../../article/history-weather-window/">外景拍摄与天气窗口：从看天出工到 3 小时窗口表</a></article>
 <aside class="article-credit"><div class="article-credit-head"><p class="eyebrow">作者与编写说明</p><span class="mono">2026-12-16</span></div><div class="article-credit-grid"><div><b>作者</b><p>TVCN 编辑部</p></div><div><b>性质</b><p>TVCN 编辑内容；经验说明只覆盖页内注明条件，不替代实测。</p></div><div><b>限制</b><p>方法与参数以页内来源块和原页为准；条件变化时请按验收清单复测。</p></div></div></aside>
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">来源说明 / Sources</p><span class="mono">无外部引用</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
-<p>经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。</p>
+<p>关于《曝光换算：ISO 翻倍等于 1 档快门怎么换》，这是 TVCN 编辑部基于制作经验整理的页面，不是受控实测或行业标准。数字只当起点，请先按自己的设备条件实测一次。</p>
 </aside>
 
 <div class="related"><a href="../../article/exposure/">曝光三角：先把高光保住</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../article/wireless-lav/">无线领夹：藏麦与备份</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../article/ratio/">灯比记录：把亮度差测清楚，再决定怎么拍</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></div>

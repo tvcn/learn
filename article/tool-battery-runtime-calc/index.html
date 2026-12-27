@@ -56,9 +56,8 @@
   <span class="v5-lesson-tools"><a href="https://learn.tvcn.org/article/tool-card-ai-kit/">🧰 AI 工作流</a><a href="https://learn.tvcn.org/article/method-ai-consistency/">🧰 AI 角色与镜头一致性</a><a href="https://his.tvcn.org/article/tool-release-check/">🧰 发布前版权与授权自检表：12 项逐条过</a></span>
 </div>
 <header class="article-hero"><p class="eyebrow">工具与模板 / 工具</p><h1>电池续航计算：4 块 50Wh 能撑几小时怎么算</h1><p class="article-deck">外拍电池按功率算时长：每块 50Wh 可用 80%，相机加监视器加无线麦总功率 28W，4 块能撑约 5.7 小时，低温再打 8 折。</p><div class="article-meta"><span class="v5-tag v5-ct" data-content-type="practical-guide">实操指南</span><span>工具 · 入门友好</span><span>TVCN 编辑部</span><span>最后核对 2026-12-16</span></div></header>
-<nav class="article-toc" aria-label="本文目录" data-collapsed="false"><div class="toc-head"><span class="toc-label">本文目录</span><div class="toc-tools" role="group" aria-label="阅读设置"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="缩小字号">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="默认字号">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="放大字号">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">收起目录</button></div></div><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">深读：边界条件与复核</a></li><li><a href="#section-9">验收</a></li><li><a href="#section-10">同站延伸</a></li></ol></nav>
+<nav class="article-toc" aria-label="本文目录" data-collapsed="false"><div class="toc-head"><span class="toc-label">本文目录</span><div class="toc-tools" role="group" aria-label="阅读设置"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="缩小字号">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="默认字号">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="放大字号">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">收起目录</button></div></div><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">怎么选</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">验收</a></li><li><a href="#section-9">同站延伸</a></li></ol></nav>
 <article class="article-body"><!-- DEEP_DIVE_START -->
-<p>任务：围绕“电池续航计算：4 块 50Wh 能撑几小时怎么算”，电池总可用能量除以设备总功率等于理论时长；每块 50Wh 按 80% 可用、4 块共 160Wh 除 28W 约 5.7 小时，低温乘 0.8。 读完能按 4 步执行并用一个数值算例复算结果。</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">图解</h2>
 <figure data-media-id="tool-battery-runtime-calc-core" class="article-diagram" data-image-nature="editorial-illustration">
@@ -68,8 +67,7 @@
 <!-- DIAGRAM_END -->
 <figure data-media-id="tools-tool-battery-runtime-calc-deep-check" class="article-diagram" data-image-nature="editorial-illustration">
 <img src="../../assets/notes/tools-tool-battery-runtime-calc-check-zh.svg" width="1280" height="720" alt="电池续航计算：4 块 50Wh 能撑几小时怎么算 开工前三步现场核对示意图" loading="lazy" decoding="async">
-<figcaption>开工前对照这三步现场核对：列负载；算可用能量。任一项对不上就先返工，不靠印象放行。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
-</figure>
+<figcaption><span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption></figure>
 <h2 id="section-2">先看结论</h2>
 <p>结论：电池总可用能量除以设备总功率等于理论时长；每块 50Wh 按 80% 可用、4 块共 160Wh 除 28W 约 5.7 小时，低温乘 0.8。</p>
 <h2 id="section-3">适用条件</h2>
@@ -79,7 +77,6 @@
 </thead>
 <tbody>
 <tr><td>电池续航计算：4 块 50Wh 能撑几小时怎么算相关的实际制作任务</td><td>按本页 4 步执行，并用 1 个数值算例复算</td><td>超出本页范围的法律意见或设备维修</td></tr>
-<tr><td>已有基础素材或可测场景</td><td>按示例口径记录输入、计算与复测结果</td><td>没有原始参数且无法复测的项目</td></tr>
 </tbody>
 </table></div>
 <h2 id="section-4">怎么做</h2>
@@ -91,39 +88,34 @@
 </ol>
 <a href="../../assets/templates/tool-battery-runtime-calc-record.zh.md" download>下载本页记录模板（Markdown）</a>
 <h2 id="section-5">完整例子</h2>
-<p>条件：4 块 50Wh、可用率 80%、相机 15W + 监视器 8W + 无线接收 5W。复算：总功率 15 + 8 + 5 = 28W；可用能量 4 × 50 × 0.8 = 160Wh；时长 160 ÷ 28 ≈ 5.71 小时；低温 0.8 修正后 5.71 × 0.8 ≈ 4.57 小时，再留 20% 余量约 3.66 小时。复测：单块运行 30 分钟对比预测下降 8.3%。</p>
-<h2 id="section-6">决策表</h2>
+<p>设定：4 块 50Wh、可用率 80%、相机 15W + 监视器 8W + 无线接收 5W。复算：总功率 15 + 8 + 5 = 28W；可用能量 4 × 50 × 0.8 = 160Wh；时长 160 ÷ 28 ≈ 5.71 小时；低温 0.8 修正后 5.71 × 0.8 ≈ 4.57 小时，再留 20% 余量约 3.66 小时。复测：单块运行 30 分钟对比预测下降 8.3%。</p>
+<h2 id="section-6">怎么选</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">现场情况</th><th scope="col">优先动作</th><th scope="col">验证方式</th></tr>
 </thead>
 <tbody>
-<tr><td>电池续航计算：4 块 50Wh 能撑几小时怎么算第1步：列负载出现偏差</td><td>停在第1步核对输入与记录，再决定是否继续</td><td>按第1步“列负载”重做并留下 1 条可复算结果</td></tr>
-<tr><td>电池续航计算：4 块 50Wh 能撑几小时怎么算第2步：算可用能量出现偏差</td><td>停在第2步核对输入与记录，再决定是否继续</td><td>按第2步“算可用能量”重做并留下 1 条可复算结果</td></tr>
-<tr><td>电池续航计算：4 块 50Wh 能撑几小时怎么算第3步：求理论时长出现偏差</td><td>停在第3步核对输入与记录，再决定是否继续</td><td>按第3步“求理论时长”重做并留下 1 条可复算结果</td></tr>
-<tr><td>电池续航计算：4 块 50Wh 能撑几小时怎么算第4步：做环境修正出现偏差</td><td>停在第4步核对输入与记录，再决定是否继续</td><td>按第4步“做环境修正”重做并留下 1 条可复算结果</td></tr>
+<tr><td>「列负载」这一步没有达到记录要求</td><td>先停下核对「列负载」的输入与记录，确认问题来源后再继续</td><td>重做「列负载」并留下 1 条可复算结果</td></tr>
+<tr><td>「算可用能量」这一步没有达到记录要求</td><td>先停下核对「算可用能量」的输入与记录，确认问题来源后再继续</td><td>重做「算可用能量」并留下 1 条可复算结果</td></tr>
+<tr><td>「求理论时长」这一步没有达到记录要求</td><td>先停下核对「求理论时长」的输入与记录，确认问题来源后再继续</td><td>重做「求理论时长」并留下 1 条可复算结果</td></tr>
+<tr><td>「做环境修正」这一步没有达到记录要求</td><td>先停下核对「做环境修正」的输入与记录，确认问题来源后再继续</td><td>重做「做环境修正」并留下 1 条可复算结果</td></tr>
 </tbody>
 </table></div>
 <h2 id="section-7">失败与修复</h2>
 <ul>
-<li>症状：列负载没有留下可核对记录；原因：跳过了第1步的输入与口径确认；修复：回到第1步重做，补 1 个输入、1 次计算与 1 次复测。</li>
-<li>症状：算可用能量没有留下可核对记录；原因：跳过了第2步的输入与口径确认；修复：回到第2步重做，补 1 个输入、1 次计算与 1 次复测。</li>
-<li>症状：求理论时长没有留下可核对记录；原因：跳过了第3步的输入与口径确认；修复：回到第3步重做，补 1 个输入、1 次计算与 1 次复测。</li>
+<li>「列负载」没有留下可核对的输入、结果或复测记录：通常是为了赶进度跳过该步的确认；回到「列负载」按步骤重做，把 1 个输入、1 次计算和 1 次复测补齐，再往下走。</li>
+<li>「算可用能量」没有留下可核对的输入、结果或复测记录：通常是为了赶进度跳过该步的确认；回到「算可用能量」按步骤重做，把 1 个输入、1 次计算和 1 次复测补齐，再往下走。</li>
+<li>「求理论时长」没有留下可核对的输入、结果或复测记录：通常是为了赶进度跳过该步的确认；回到「求理论时长」按步骤重做，把 1 个输入、1 次计算和 1 次复测补齐，再往下走。</li>
 </ul>
-<h2 id="section-8">深读：边界条件与复核</h2>
-<p>决策表第一行给的情形是“电池续航计算：4 块 50Wh 能撑几小时怎么算第1步：列负载出现偏差”，优先动作是“停在第1步核对输入与记录，再决定是否继续”，验证时看“按第1步“列负载”重做并留下 1 条可复算结果”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。</p>
-<p>本页列出的典型失败是“跳过第一步的输入与口径确认，直接进入执行”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“第1步完成：列负载：把相机、监视器、无线接收、录音机标称功率相加，得到总功率 W；标称不清时用电压乘实测电流复算。”作为第一项，配合“列负载：把相机、监视器、无线接收、录音机标称功率相加，得到总功率 W；标称不清时用电压乘实测电流复算。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。</p>
-<h2 id="section-9">验收</h2>
+<h2 id="section-8">验收</h2>
 <ul>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>第1步完成：列负载：把相机、监视器、无线接收、录音机标称功率相加，得到总功率 W；标称不清时用电压乘实测电流复算。</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>第2步完成：算可用能量：每块电池额定 Wh 乘可用比例 0.8，再乘块数得到总可用 Wh，留出保护截止余量。</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>第3步完成：求理论时长：总可用 Wh 除以总功率 W 得小时数；需要换电池次数时按单块容量计算并向上取整。</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>第4步完成：做环境修正：低温或高负载录像乘 0.8 修正系数，再留 20% 备用电量，把最终值写进通告单。</span></label></li>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>按示例复算 1 次并复测 1 次，结果落在设定误差内</span></label></li>
 </ul>
-<h2 id="section-10">同站延伸</h2>
+<h2 id="section-9">同站延伸</h2>
 <a href="../../article/tool-light-power-calc/">灯光功率与插座：3 盏 300W 灯 10A 插座够不够</a> · <a href="../../article/tool-nd-stops-calc/">ND 减光档位：1/1000 秒想降到 1/50 要几档</a>
-<p>延伸阅读：<a href="https://learn.tvcn.org/article/call-sheet/">通告单</a> · <a href="https://learn.tvcn.org/article/budget-map/">预算表</a></p>
 <figure class="article-photo" data-media-id="photo-tools-skymaster-dt-500-control-panel-pcb-91720" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="../../assets/media/derived/photo-tools-skymaster-dt-500-control-panel-pcb-91720-400.webp 640w, ../../assets/media/derived/photo-tools-skymaster-dt-500-control-panel-pcb-91720-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="../../assets/media/derived/photo-tools-skymaster-dt-500-control-panel-pcb-91720-800.webp" alt="电池续航计算：4 块 50Wh 能撑几小时怎么算 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="758" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：电池续航计算：4 块 50Wh 能撑几小时怎么算。 <span class="media-credit">摄影：Raimond Spekking · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -132,7 +124,7 @@
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">来源说明 / Sources</p><span class="mono">无外部引用</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
-<p>经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。</p>
+<p>本页《电池续航计算：4 块 50Wh 能撑几小时怎么算》是 TVCN 编辑部的经验整理，不是受控实测或行业标准；数字只作起点，先在自有机身与场地上试一次。</p>
 </aside>
 
 <div class="related"><a href="../../article/call-sheet/">通告单：一张纸，把今天说清</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../article/budget-map/">预算表：把钱分成四块</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../article/camera-choice/">相机怎么选：先看约束，不看品牌</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></div>

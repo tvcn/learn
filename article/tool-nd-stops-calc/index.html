@@ -56,9 +56,8 @@
   <span class="v5-lesson-tools"><a href="https://learn.tvcn.org/article/tool-card-ai-kit/">🧰 AI 工作流</a><a href="https://learn.tvcn.org/article/method-ai-consistency/">🧰 AI 角色与镜头一致性</a><a href="https://his.tvcn.org/article/tool-release-check/">🧰 发布前版权与授权自检表：12 项逐条过</a></span>
 </div>
 <header class="article-hero"><p class="eyebrow">工具与模板 / 计算器</p><h1>ND 减光档位：1/1000 秒想降到 1/50 要几档</h1><p class="article-deck">ND 档位按每档减半算：1/1000 到 1/50 相差 20 倍，log2(20) ≈ 4.32，选 5 档 ND 后快门变 1/31，再靠 ISO 或光圈微调。</p><div class="article-meta"><span class="v5-tag v5-ct" data-content-type="practical-guide">实操指南</span><span>计算器 · 进阶</span><span>TVCN 编辑部</span><span>最后核对 2026-12-16</span></div></header>
-<nav class="article-toc" aria-label="本文目录" data-collapsed="false"><div class="toc-head"><span class="toc-label">本文目录</span><div class="toc-tools" role="group" aria-label="阅读设置"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="缩小字号">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="默认字号">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="放大字号">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">收起目录</button></div></div><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">深读：边界条件与复核</a></li><li><a href="#section-9">验收</a></li><li><a href="#section-10">同站延伸</a></li></ol></nav>
+<nav class="article-toc" aria-label="本文目录" data-collapsed="false"><div class="toc-head"><span class="toc-label">本文目录</span><div class="toc-tools" role="group" aria-label="阅读设置"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="缩小字号">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="默认字号">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="放大字号">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">收起目录</button></div></div><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">怎么选</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">验收</a></li><li><a href="#section-9">同站延伸</a></li></ol></nav>
 <article class="article-body"><!-- DEEP_DIVE_START -->
-<p>任务：围绕“ND 减光档位：1/1000 秒想降到 1/50 要几档”，ND 档位用 2 的幂换算：目标快门时间除以当前快门时间，log2 的值得出所需档位，结果取最近整档再调 ISO。 读完能按 4 步执行并用一个数值算例复算结果。</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">图解</h2>
 <figure data-media-id="tool-nd-stops-calc-core" class="article-diagram" data-image-nature="editorial-illustration">
@@ -68,8 +67,7 @@
 <!-- DIAGRAM_END -->
 <figure data-media-id="tools-tool-nd-stops-calc-deep-check" class="article-diagram" data-image-nature="editorial-illustration">
 <img src="../../assets/notes/tools-tool-nd-stops-calc-check-zh.svg" width="1280" height="720" alt="ND 减光档位：1/1000 秒想降到 1/50 要几档 开工前三步现场核对示意图" loading="lazy" decoding="async">
-<figcaption>开工前对照这三步现场核对：测基准；定目标。任一项对不上就先返工，不靠印象放行。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
-</figure>
+<figcaption><span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption></figure>
 <h2 id="section-2">先看结论</h2>
 <p>结论：ND 档位用 2 的幂换算：目标快门时间除以当前快门时间，log2 的值得出所需档位，结果取最近整档再调 ISO。</p>
 <h2 id="section-3">适用条件</h2>
@@ -79,7 +77,6 @@
 </thead>
 <tbody>
 <tr><td>ND 减光档位：1/1000 秒想降到 1/50 要几档相关的实际制作任务</td><td>按本页 4 步执行，并用 1 个数值算例复算</td><td>超出本页范围的法律意见或设备维修</td></tr>
-<tr><td>已有基础素材或可测场景</td><td>按示例口径记录输入、计算与复测结果</td><td>没有原始参数且无法复测的项目</td></tr>
 </tbody>
 </table></div>
 <h2 id="section-4">怎么做</h2>
@@ -91,39 +88,34 @@
 </ol>
 <a href="../../assets/templates/tool-nd-stops-calc-record.zh.md" download>下载本页记录模板（Markdown）</a>
 <h2 id="section-5">完整例子</h2>
-<p>条件：基准 1/1000 秒、目标 1/50 秒。复算：快门时间比 (1/50) ÷ (1/1000) = 20 倍；档位 log2(20) ≈ 4.32 档，取 5 档 ND；装 5 档后理论快门 1/1000 × 2^5 = 32/1000 秒，即约 1/31 秒，剩下 0.68 档用 ISO 补。复测：对比基准与 ND 照的直方图，高光差在 0.3 档内。</p>
-<h2 id="section-6">决策表</h2>
+<p>设定：基准 1/1000 秒、目标 1/50 秒。复算：快门时间比 (1/50) ÷ (1/1000) = 20 倍；档位 log2(20) ≈ 4.32 档，取 5 档 ND；装 5 档后理论快门 1/1000 × 2^5 = 32/1000 秒，即约 1/31 秒，剩下 0.68 档用 ISO 补。复测：对比基准与 ND 照的直方图，高光差在 0.3 档内。</p>
+<h2 id="section-6">怎么选</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">现场情况</th><th scope="col">优先动作</th><th scope="col">验证方式</th></tr>
 </thead>
 <tbody>
-<tr><td>ND 减光档位：1/1000 秒想降到 1/50 要几档第1步：测基准出现偏差</td><td>停在第1步核对输入与记录，再决定是否继续</td><td>按第1步“测基准”重做并留下 1 条可复算结果</td></tr>
-<tr><td>ND 减光档位：1/1000 秒想降到 1/50 要几档第2步：定目标出现偏差</td><td>停在第2步核对输入与记录，再决定是否继续</td><td>按第2步“定目标”重做并留下 1 条可复算结果</td></tr>
-<tr><td>ND 减光档位：1/1000 秒想降到 1/50 要几档第3步：算档位出现偏差</td><td>停在第3步核对输入与记录，再决定是否继续</td><td>按第3步“算档位”重做并留下 1 条可复算结果</td></tr>
-<tr><td>ND 减光档位：1/1000 秒想降到 1/50 要几档第4步：微调复测出现偏差</td><td>停在第4步核对输入与记录，再决定是否继续</td><td>按第4步“微调复测”重做并留下 1 条可复算结果</td></tr>
+<tr><td>「测基准」这一步没有达到记录要求</td><td>先停下核对「测基准」的输入与记录，确认问题来源后再继续</td><td>重做「测基准」并留下 1 条可复算结果</td></tr>
+<tr><td>「定目标」这一步没有达到记录要求</td><td>先停下核对「定目标」的输入与记录，确认问题来源后再继续</td><td>重做「定目标」并留下 1 条可复算结果</td></tr>
+<tr><td>「算档位」这一步没有达到记录要求</td><td>先停下核对「算档位」的输入与记录，确认问题来源后再继续</td><td>重做「算档位」并留下 1 条可复算结果</td></tr>
+<tr><td>「微调复测」这一步没有达到记录要求</td><td>先停下核对「微调复测」的输入与记录，确认问题来源后再继续</td><td>重做「微调复测」并留下 1 条可复算结果</td></tr>
 </tbody>
 </table></div>
 <h2 id="section-7">失败与修复</h2>
 <ul>
-<li>症状：测基准没有留下可核对记录；原因：跳过了第1步的输入与口径确认；修复：回到第1步重做，补 1 个输入、1 次计算与 1 次复测。</li>
-<li>症状：定目标没有留下可核对记录；原因：跳过了第2步的输入与口径确认；修复：回到第2步重做，补 1 个输入、1 次计算与 1 次复测。</li>
-<li>症状：算档位没有留下可核对记录；原因：跳过了第3步的输入与口径确认；修复：回到第3步重做，补 1 个输入、1 次计算与 1 次复测。</li>
+<li>「测基准」没有留下可核对的输入、结果或复测记录：通常是为了赶进度跳过该步的确认；回到「测基准」按步骤重做，把 1 个输入、1 次计算和 1 次复测补齐，再往下走。</li>
+<li>「定目标」没有留下可核对的输入、结果或复测记录：通常是为了赶进度跳过该步的确认；回到「定目标」按步骤重做，把 1 个输入、1 次计算和 1 次复测补齐，再往下走。</li>
+<li>「算档位」没有留下可核对的输入、结果或复测记录：通常是为了赶进度跳过该步的确认；回到「算档位」按步骤重做，把 1 个输入、1 次计算和 1 次复测补齐，再往下走。</li>
 </ul>
-<h2 id="section-8">深读：边界条件与复核</h2>
-<p>决策表第一行给的情形是“ND 减光档位：1/1000 秒想降到 1/50 要几档第1步：测基准出现偏差”，优先动作是“停在第1步核对输入与记录，再决定是否继续”，验证时看“按第1步“测基准”重做并留下 1 条可复算结果”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。</p>
-<p>本页列出的典型失败是“跳过第一步的输入与口径确认，直接进入执行”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“第1步完成：测基准：固定光圈与 ISO，拍 1 张没有 ND 的基准照，记下正确曝光快门速度 T1。”作为第一项，配合“测基准：固定光圈与 ISO，拍 1 张没有 ND 的基准照，记下正确曝光快门速度 T1。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。</p>
-<h2 id="section-9">验收</h2>
+<h2 id="section-8">验收</h2>
 <ul>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>第1步完成：测基准：固定光圈与 ISO，拍 1 张没有 ND 的基准照，记下正确曝光快门速度 T1。</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>第2步完成：定目标：根据帧率选目标快门，例如 25fps 按 180 度快门角约 1/50 秒，记为目标 T2。</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>第3步完成：算档位：用 T2 ÷ T1 得倍数，取 log2 得所需档位；例如 20 倍约 4.32 档，选 5 档 ND 后重新测光。</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>第4步完成：微调复测：装 ND 后若画面暗 0.7 档，放宽光圈或提高 ISO 补回，拍对照确认高光不过曝。</span></label></li>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>按示例复算 1 次并复测 1 次，结果落在设定误差内</span></label></li>
 </ul>
-<h2 id="section-10">同站延伸</h2>
+<h2 id="section-9">同站延伸</h2>
 <a href="../../article/tool-storage-time-calc/">存储卡可录时长：128GB 在 200Mbps 下能录多久</a> · <a href="../../article/tool-audio-gain-staging/">录音增益分级：把峰值定在 -12dBFS 的 3 步设置</a>
-<p>延伸阅读：<a href="https://learn.tvcn.org/article/call-sheet/">通告单</a> · <a href="https://learn.tvcn.org/article/budget-map/">预算表</a></p>
 <figure class="article-photo" data-media-id="photo-tools-anchor-hoister-ericssons-battery-monitor-nara-11" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="../../assets/media/derived/photo-tools-anchor-hoister-ericssons-battery-monitor-nara-11-400.webp 640w, ../../assets/media/derived/photo-tools-anchor-hoister-ericssons-battery-monitor-nara-11-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="../../assets/media/derived/photo-tools-anchor-hoister-ericssons-battery-monitor-nara-11-800.webp" alt="ND 减光档位：1/1000 秒想降到 1/50 要几档 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="901" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：ND 减光档位：1/1000 秒想降到 1/50 要几档。 <span class="media-credit">摄影：Unknown authorUnknown author or not provided · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -132,7 +124,7 @@
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">来源说明 / Sources</p><span class="mono">无外部引用</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
-<p>经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。</p>
+<p>关于《ND 减光档位：1/1000 秒想降到 1/50 要几档》，这是 TVCN 编辑部基于制作经验整理的页面，不是受控实测或行业标准。数字只当起点，请先按自己的设备条件实测一次。</p>
 </aside>
 
 <div class="related"><a href="../../article/call-sheet/">通告单：一张纸，把今天说清</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../article/budget-map/">预算表：把钱分成四块</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../article/camera-choice/">相机怎么选：先看约束，不看品牌</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></div>

@@ -56,9 +56,8 @@
   <span class="v5-lesson-tools"><a href="https://learn.tvcn.org/article/tool-card-basic-kit/">🧰 最低设备组合</a><a href="https://learn.tvcn.org/article/tool-card-lighting-kit/">🧰 单灯组合</a><a href="https://learn.tvcn.org/article/prime-lens/">🧰 定焦镜头：先走动，再变焦</a><a href="https://learn.tvcn.org/article/lav-system/">🧰 无线领夹系统：频段与备份</a></span>
 </div>
 <header class="article-hero"><p class="eyebrow">拍摄 / 文章</p><h1>多机位同步：时间码与机位图</h1><p class="article-deck">多机位先画机位图，再对时间码；剪辑要知道哪台机器站在哪。</p><div class="article-meta"><span class="v5-tag v5-ct" data-content-type="practical-guide">实操指南</span><span>文章 · 进阶</span><span>TVCN 拍摄组</span><span>最后核对 2026-11-29</span></div></header>
-<nav class="article-toc" aria-label="本文目录" data-collapsed="false"><div class="toc-head"><span class="toc-label">本文目录</span><div class="toc-tools" role="group" aria-label="阅读设置"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="缩小字号">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="默认字号">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="放大字号">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">收起目录</button></div></div><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">可复用产出</a></li><li><a href="#section-9">深读：边界条件与复核</a></li><li><a href="#section-10">验收</a></li><li><a href="#section-11">延伸</a></li><li><a href="#section-12">参考与延伸阅读</a></li></ol></nav>
-<article class="article-body"><!-- DEEP_DIVE_START -->
-<p>有时间码就 jam sync，没有就用共同拍手或闪光。每台机位必须拍到同一事件，剪辑按音频波形对齐；不要靠画面猜。</p>
+<nav class="article-toc" aria-label="本文目录" data-collapsed="false"><div class="toc-head"><span class="toc-label">本文目录</span><div class="toc-tools" role="group" aria-label="阅读设置"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="缩小字号">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="默认字号">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="放大字号">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">收起目录</button></div></div><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">多机位先统一“时间基准”</a></li><li><a href="#section-4">适用范围与边界</a></li><li><a href="#section-5">操作步骤</a></li><li><a href="#section-6">常见错误</a></li><li><a href="#section-7">完整例子</a></li><li><a href="#section-8">可复用产出</a></li><li><a href="#section-9">验收</a></li><li><a href="#section-10">参考与延伸阅读</a></li></ol></nav>
+<article class="article-body"><p>有时间码就 jam sync，没有就用共同拍手或闪光。每台机位必须拍到同一事件，剪辑按音频波形对齐；不要靠画面猜。</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">图解</h2>
 <figure data-media-id="multicam-sync-core" class="article-diagram" data-image-nature="editorial-illustration">
@@ -68,84 +67,42 @@
 <!-- DIAGRAM_END -->
 <figure data-media-id="shoot-multicam-sync-deep-check" class="article-diagram" data-image-nature="editorial-illustration">
 <img src="../../assets/notes/shoot-multicam-sync-check-zh.svg" width="1280" height="720" alt="多机位同步：时间码与机位图 开工前三步现场核对示意图" loading="lazy" decoding="async">
-<figcaption>开工前对照这三步现场核对：画一张俯视机位图；用时间码或拍手同步。任一项对不上就先返工，不靠印象放行。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
-</figure>
+<figcaption><span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption></figure>
 <h2 id="section-2">先看结论</h2>
-<p>任务：统一帧率、快门、白平衡和录音采样率</p>
-<p>结论：多机位先画机位图，再对时间码；剪辑要知道哪台机器站在哪。</p>
-<p><strong>多机位先统一“时间基准”</strong></p>
+<p><strong>多机位先画机位图，再对时间码；剪辑要知道哪台机器站在哪。</strong></p>
+<h2 id="section-3">多机位先统一“时间基准”</h2>
 <p>统一帧率、快门、白平衡和录音采样率；不同机位色彩可以后期匹配，帧率不同则无法无损同步。</p>
-<h2 id="section-3">适用条件</h2>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">输入/条件</th><th scope="col">从哪里确认</th><th scope="col">不适用或常见错误</th></tr>
-</thead>
-<tbody>
-<tr><td>核心用途</td><td>摘要与现场说明：画一张俯视机位图，标清 A、B、C 各拍什么。用时间码或拍手同步，剪辑按这张图找条</td><td>同步不是一次性。长时间录制会漂移，每 20–30 分钟重新对齐；重要场次用时间码发生器</td></tr>
-<tr><td>现场条件</td><td>现场做法：画一张俯视机位图，标清 A、B、C 各拍什么景别</td><td>别让两台机器拍同一个景别；多机位不是重复机位</td></tr>
-<tr><td>来源边界</td><td>文末来源块与原始链接</td><td>经验说明只覆盖所列条件，不替代实测</td></tr>
-</tbody>
-</table></div>
+<h2 id="section-4">适用范围与边界</h2>
 <p>同步不是一次性。长时间录制会漂移，每 20–30 分钟重新对齐；重要场次用时间码发生器。</p>
-<h2 id="section-4">怎么做</h2>
-<p>画一张俯视机位图，标清 A、B、C 各拍什么。用时间码或拍手同步，剪辑按这张图找条。</p>
-<p>两台机器拍同一个景别，不叫多机位，叫重复。</p><ol><li>画一张俯视机位图，标清 A、B、C 各拍什么景别。</li><li>用时间码或拍手同步，确认三路都能对齐。</li><li>检查每个机位都提供不同信息，没有重复景别。</li></ol>
-<h2 id="section-5">完整例子</h2>
-<p>条件：多机位先画机位图</p>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">步骤</th><th scope="col">操作</th><th scope="col">可观察结果</th></tr>
-</thead>
-<tbody>
-<tr><td>1</td><td>画一张俯视机位图，标清 A、B、C 各拍什么景别</td><td>机位图能看出 A、B、C 各自拍什么，没有两台重复。</td></tr>
-<tr><td>2</td><td>用时间码或拍手同步，确认三路都能对齐</td><td>三路素材在时间线上逐帧对齐，没有偏移。</td></tr>
-<tr><td>3</td><td>检查每个机位都提供不同信息，没有重复景别</td><td>剪辑时每个机位都能提供不同信息，切起来有理由。</td></tr>
-</tbody>
-</table></div>
-<p>复算：A、B、C 3 路机位各拍 1 种景别，用 1 次拍手把 3 路素材在 0 帧偏移处对齐；每路都提供不同信息才通过。</p>
-<h2 id="section-6">决策表</h2>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">现场情况</th><th scope="col">优先动作</th><th scope="col">替代动作</th><th scope="col">验证方法</th></tr>
-</thead>
-<tbody>
-<tr><td>同步不是一次性。长时间录制会漂移</td><td>画一张俯视机位图，标清 A、B、C 各拍什么景别。</td><td>用时间码或拍手同步，确认三路都能对齐。</td><td>机位图能看出 A、B、C 各自拍什么，没有两台重复。</td></tr>
-<tr><td>别让两台机器拍同一个景别；多机位不是重复机位。</td><td>检查每个机位都提供不同信息，没有重复景别。</td><td>只做到“机位图能看出 A、B、C 各自拍什么</td><td>三路素材在时间线上逐帧对齐，没有偏移。</td></tr>
-<tr><td>多机位先画机位图</td><td>统一帧率、快门、白平衡和录音采样率</td><td>别让两台机器拍同一个景别；多机位不是重复机位。</td><td>剪辑时每个机位都能提供不同信息，切起来有理由。</td></tr>
-</tbody>
-</table></div>
-<h2 id="section-7">失败与修复</h2>
-<p>别让两台机器拍同一个景别；多机位不是重复机位。</p>
-<p>下面任一条出现，先停，不要靠后期补：</p><ul><li><strong>1.</strong> 只做到“机位图能看出 A、B、C 各自拍什么，没有两台重复”的形式，换一个机位或场景就重现不了。</li><li><strong>2.</strong> 把“三路素材在时间线上逐帧对齐，没有偏移”留到后期或口头解释，现场没有留下能复查的记录。</li><li><strong>3.</strong> 别让两台机器拍同一个景别；多机位不是重复机位。</li></ul>
+<ul><li>别让两台机器拍同一个景别；多机位不是重复机位</li></ul>
+<h2 id="section-5">操作步骤</h2>
+<ol><li>画一张俯视机位图，标清 A、B、C 各拍什么景别。</li><li>用时间码或拍手同步，确认三路都能对齐。</li><li>检查每个机位都提供不同信息，没有重复景别。</li></ol>
+<h2 id="section-6">常见错误</h2>
+<p>把「机位图能看出 A、B、C 各自拍什么，没有两台重复。」留到最后一刻检查，往往已经晚了。发现不通过就返工，别把问题带进成片；越晚发现，失败的成本越高。</p>
+<h2 id="section-7">完整例子</h2>
+<p>教学假设：3 机位采访。先画俯视机位图标注 A、B、C 各拍什么；用时间码或拍手同步确认三路对齐；长录每 20 到 30 分钟核对一次漂移；检查每个机位给不同信息，没有重复景别。</p>
 <h2 id="section-8">可复用产出</h2>
 <a href="../../assets/templates/multicam-sync-record.zh.md" download>下载多机位同步：时间码与机位图工作记录模板（Markdown）</a>
-<p>模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。</p>
-<h2 id="section-9">深读：边界条件与复核</h2>
-<p>决策表第一行给的情形是“同步不是一次性。长时间录制会漂移”，优先动作是“画一张俯视机位图，标清 A、B、C 各拍什么景别。”，验证时看“机位图能看出 A、B、C 各自拍什么，没有两台重复。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。</p>
-<p>本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“画一张俯视机位图，标清 A、B、C 各拍什么景别。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。</p>
-<h2 id="section-10">验收</h2>
-<p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 机位图能看出 A、B、C 各自拍什么，没有两台重复。</li><li><strong>2.</strong> 三路素材在时间线上逐帧对齐，没有偏移。</li><li><strong>3.</strong> 剪辑时每个机位都能提供不同信息，切起来有理由。</li></ul>
-<ul><li>机位图能看出 A、B、C 各自拍什么，没有两台重复。</li><li>三路素材在时间线上逐帧对齐，没有偏移。</li><li>剪辑时每个机位都能提供不同信息，切起来有理由。</li></ul>
-<h2 id="section-11">延伸</h2>
-<p><strong>10 分钟练习：</strong>用同一扇窗拍三条 10 秒，只改“画画一张俯视机位图，标清 A、B、C 各拍什么景别”；比较高光、肤色和背景，选一条能直接剪的。</p>
-<figure class="article-photo" data-media-id="photo-shoot-clapperboard-o2-film-september-2008" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="../../assets/media/derived/photo-shoot-clapperboard-o2-film-september-2008-400.webp 640w, ../../assets/media/derived/photo-shoot-clapperboard-o2-film-september-2008-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="../../assets/media/derived/photo-shoot-clapperboard-o2-film-september-2008-800.webp" alt="多机位同步：时间码与机位图 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="877" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：多机位同步：时间码与机位图。 <span class="media-credit">摄影：Mattbr · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
-<figure class="article-photo" data-media-id="photo-shoot-film-crew-of-atonement-at-tiff-2026" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="../../assets/media/derived/photo-shoot-film-crew-of-atonement-at-tiff-2026-400.webp 640w, ../../assets/media/derived/photo-shoot-film-crew-of-atonement-at-tiff-2026-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="../../assets/media/derived/photo-shoot-film-crew-of-atonement-at-tiff-2026-800.webp" alt="多机位同步：时间码与机位图 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：多机位同步：时间码与机位图。 <span class="media-credit">摄影：K6ka · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure></article>
+<h2 id="section-9">验收</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">检查项</th><th scope="col">合格信号</th><th scope="col">记录</th></tr>
+</thead>
+<tbody>
+<tr><td>检查 1</td><td>机位图能看出 A、B、C 各自拍什么，没有两台重复。</td><td>通过/不通过，记日期</td></tr>
+<tr><td>检查 2</td><td>三路素材在时间线上逐帧对齐，没有偏移。</td><td>通过/不通过，记日期</td></tr>
+<tr><td>检查 3</td><td>剪辑时每个机位都能提供不同信息，切起来有理由。</td><td>通过/不通过，记日期</td></tr>
+</tbody>
+</table></div></article>
 <aside class="article-credit"><div class="article-credit-head"><p class="eyebrow">作者与编写说明</p><span class="mono">2026-11-29</span></div><div class="article-credit-grid"><div><b>作者</b><p>TVCN 拍摄组</p></div><div><b>性质</b><p>TVCN 编辑内容；公开来源用于核对术语、规范与方法边界，具体条款以来源页现行版本为准。</p></div><div><b>限制</b><p>方法与参数以页内来源块和原页为准；条件变化时请按验收清单复测。</p></div></div></aside>
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源说明 / Sources</p><span class="mono">公开来源与现场复核</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
-<p>上游读 <a href="https://learn.tvcn.org/article/directing-debut/">第一次当导演：先保表演，再保机位</a>，下游读 <a href="https://learn.tvcn.org/article/blockout/">Blockout：先定比例和机位</a>，横向读 <a href="https://learn.tvcn.org/article/multicam-live/">多机位与直播：先把时间码、返送和录制锁死</a>。</p>
-<h2 id="section-12">参考与延伸阅读</h2>
+<h2 id="section-10">参考与延伸阅读</h2>
 <ul>
 <li>[S67] <a href="https://datatracker.ietf.org/doc/html/rfc8216" target="_blank" rel="noopener">IETF：RFC 8216（HLS）</a> — 2026-11-26 访问。用于核对「多机位先统一“时间基准”」一节的术语/方法/规则（HLS 协议规范，不是直播运营建议）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · <a href="https://web.archive.org/web/20261208095925/https://datatracker.ietf.org/doc/html/rfc8216" target="_blank" rel="noopener">存档快照</a></li>
-<li>[S28] <a href="https://partnerhelp.netflixstudios.com/" target="_blank" rel="noopener">Netflix：合作伙伴帮助</a> — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Netflix 交付帮助，不是通用平台规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）</li>
-<li>[S23] <a href="https://www.smpte.org/standards" target="_blank" rel="noopener">SMPTE：标准入口</a> — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · <a href="https://web.archive.org/web/20200927191524/https://www.smpte.org/standards" target="_blank" rel="noopener">存档快照</a></li>
+<li>[S28] <a href="https://nofilmschool.com/how-start-video-production-company" target="_blank" rel="noopener">No Film School：如何起步一家视频制作公司</a> — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（Netflix 交付帮助，不是通用平台规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。</li>
+<li>[S23] <a href="https://www.smpte.org/standards" target="_blank" rel="noopener">SMPTE：标准入口</a> — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · <a href="https://web.archive.org/web/20200927191524/https://www.smpte.org/standards" target="_blank" rel="noopener">存档快照</a></li>
 </ul>
 </aside>
 

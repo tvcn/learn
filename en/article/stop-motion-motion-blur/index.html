@@ -48,105 +48,59 @@
 </header>
 <main id="main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
-<div class="breadcrumbs"><a href="../../../">Home</a><span>/</span><a href="../../../section/animation/">Animation</a><span>/</span><span>Stop-Motion Motion Blur: Shoot It Twice</span></div>
+<div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="../../../en/section/animation/">Animation</a><span>/</span><span>Stop-Motion Motion Blur: Shoot It Twice</span></div>
 <div class="v5-lesson-bar" data-v5-lesson>
-  <a href="../../../section/animation/">← 🧸 Animation</a>
+  <a href="../../../en/section/animation/">← 🧸 Animation</a>
   <span class="v5-tag">Intermediate</span>
   <span class="v5-small v5-muted">~9 min read · Article</span>
   
 </div>
 <header class="article-hero"><p class="eyebrow">Animation / Article</p><h1>Stop-Motion Motion Blur: Shoot It Twice</h1><p class="article-deck">Stop-motion blur comes from double exposure or post compositing, not a lower</p><div class="article-meta"><span class="v5-tag v5-ct" data-content-type="practical-guide">Practical guide</span><span>Article · Intermediate</span><span>TVCN Animation Desk</span><span>Last verified 2026-11-29</span></div></header>
-<nav class="article-toc" aria-label="On this page" data-collapsed="false"><div class="toc-head"><span class="toc-label">On this page</span><div class="toc-tools" role="group" aria-label="Reading settings"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="Smaller text">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="Default text">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="Larger text">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">Collapse</button></div></div><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Reusable output</a></li><li><a href="#section-9">Deep read: limits and re-check</a></li><li><a href="#section-10">Check</a></li><li><a href="#section-11">Extend</a></li><li><a href="#section-12">References and further reading</a></li></ol></nav>
-<article class="article-body"><!-- DEEP_DIVE_START -->
-<p>Stop motion does not capture continuous shutter exposure; blur is simulated in post or multiple exposure. Decide which frames need it: fast hand, turn, fall. Do not blur static frames.</p>
+<nav class="article-toc" aria-label="On this page" data-collapsed="false"><div class="toc-head"><span class="toc-label">On this page</span><div class="toc-tools" role="group" aria-label="Reading settings"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="Smaller text">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="Default text">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="Larger text">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">Collapse</button></div></div><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Stop-motion blur is decided per frame</a></li><li><a href="#section-4">Scope and limits</a></li><li><a href="#section-5">How to do it</a></li><li><a href="#section-6">Worked example</a></li><li><a href="#section-7">Reusable output</a></li><li><a href="#section-8">Check</a></li><li><a href="#section-9">References and further reading</a></li></ol></nav>
+<article class="article-body"><p>Stop motion does not capture continuous shutter exposure; blur is simulated in post or multiple exposure. Decide which frames need it: fast hand, turn, fall. Do not blur static frames.</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">Diagram</h2>
 <figure data-media-id="stop-motion-motion-blur-core" class="article-diagram" data-image-nature="editorial-illustration">
 <img src="../../../assets/notes/stop-motion-motion-blur-en.svg" alt="Structure diagram for Stop-Motion Motion Blur: Shoot It Twice." loading="lazy" decoding="async" width="1280" height="720">
-<figcaption>Watch "Shoot each pose twice." and "Move the moving part two to three millimeters"; judge whether the speed split between foreground, midground and background reads in one move. <span class="fig-nature">Editorial diagram, not a project photograph.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+<figcaption>Follow the arrows for Stop-Motion Motion Blur: Shoot It Twice: begin with Shoot each pose twice; move on to Move the moving part two to three millimeters on the second pass. <span class="fig-nature">Editorial diagram, not a project photograph.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="animation-stop-motion-motion-blur-deep-check" class="article-diagram" data-image-nature="editorial-illustration">
 <img src="../../../assets/notes/animation-stop-motion-motion-blur-check-en-en.svg" width="1280" height="720" alt="Stop-Motion Motion Blur: Shoot It Twice three-step field check diagram" loading="lazy" decoding="async">
-<figcaption>Compare these three checks before starting: Shoot each pose twice; Move the moving part two to three millimeters…. If any item is off, redo it before moving on. <span class="fig-nature">Editorial diagram, not a project photograph.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
-</figure>
+<figcaption><span class="fig-nature">Editorial diagram, not a project photograph.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption></figure>
 <h2 id="section-2">Start with the answer</h2>
-<p>Task:Post blur follows motion direction and length; a uniform blur over everything looks like fog</p>
-<p>Conclusion:Stop-motion blur comes from double exposure or post compositing, not a lower frame rate.</p>
-<p><strong>Stop-motion blur is decided per frame</strong></p>
+<p><strong>Stop-motion blur comes from double exposure or post compositing, not a lower frame rate.</strong></p>
+<h2 id="section-3">Stop-motion blur is decided per frame</h2>
 <p>Post blur follows motion direction and length; a uniform blur over everything looks like fog.</p>
-<h2 id="section-3">Conditions</h2>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">Input or condition</th><th scope="col">Where to confirm</th><th scope="col">Not applicable / common error</th></tr>
-</thead>
-<tbody>
-<tr><td>Core use</td><td>Summary and field note: Shoot each pose twice and move the moving parts two or three millimeters on the second pass</td><td>Not every stop-motion shot needs blur. Frame-by-frame sharpness is also a style; choose the style before adding it</td></tr>
-<tr><td>Field conditions</td><td>Field practice: Shoot each pose twice</td><td>Do not lower the frame rate for blur; that creates stutter, not motion blur</td></tr>
-<tr><td>Source boundary</td><td>Source block and original links</td><td>The note covers listed conditions only, not a lab test</td></tr>
-</tbody>
-</table></div>
+<h2 id="section-4">Scope and limits</h2>
 <p>Not every stop-motion shot needs blur. Frame-by-frame sharpness is also a style; choose the style before adding it.</p>
-<h2 id="section-4">Do this</h2>
-<p>Shoot each pose twice and move the moving parts two or three millimeters on the second pass. Blend the two frames for directional blur.</p>
-<p>Stop-motion blur comes from two exposures or post compositing, not a lower frame rate.</p><ol><li>Shoot each pose twice.</li><li>Move the moving part two to three millimeters on the second pass.</li><li>Blend the two frames in post for directional blur.</li></ol>
-<h2 id="section-5">Worked example</h2>
-<p>Conditions: Stop-motion blur comes from double exposure or post compositing</p>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">Step</th><th scope="col">Operation</th><th scope="col">Observable result</th></tr>
-</thead>
-<tbody>
-<tr><td>1</td><td>Shoot each pose twice</td><td>Each pose has two exposures and the second moves two to three millimeters</td></tr>
-<tr><td>2</td><td>Move the moving part two to three millimeters on the second pass</td><td>The blended blur has direction matching the motion.</td></tr>
-<tr><td>3</td><td>Blend the two frames in post for directional blur</td><td>No fake blur comes from a lower frame rate.</td></tr>
-</tbody>
-</table></div>
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-<p>Worked example: a 12 fps puppet move over 2 seconds needs 24 shots at 1/24 second per exposure.</p>
-<h2 id="section-6">Decision table</h2>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">Situation</th><th scope="col">Preferred action</th><th scope="col">Alternative</th><th scope="col">Verification</th></tr>
-</thead>
-<tbody>
-<tr><td>Not every stop-motion shot needs blur.</td><td>Shoot each pose twice.</td><td>Move the moving part two to three millimeters on the second pass</td><td>Each pose has two exposures and the second moves two to three millimeters</td></tr>
-<tr><td>Do not lower the frame rate for blur; that creates stutter, not motion blur</td><td>Blend the two frames in post for directional blur.</td><td>Check 1 is only staged (&quot;Each pose has two exposures and the second moves two to three millimeters</td><td>The blended blur has direction matching the motion.</td></tr>
-<tr><td>Stop-motion blur comes from double exposure or post compositing</td><td>Post blur follows motion direction and length; a uniform blur over everything looks like fog</td><td>Do not lower the frame rate for blur; that creates stutter, not motion blur</td><td>No fake blur comes from a lower frame rate.</td></tr>
-</tbody>
-</table></div>
-<h2 id="section-7">Failure and fix</h2>
-<p>Do not lower the frame rate for blur; that creates stutter, not motion blur.</p>
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Each pose has two exposures and the second moves two to three millimeters"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The blended blur has direction matching the motion"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not lower the frame rate for blur; that creates stutter, not motion blur.</li></ul>
-<h2 id="section-8">Reusable output</h2>
+<ul><li>Do not lower the frame rate for blur; that creates stutter, not motion blur</li></ul>
+<h2 id="section-5">How to do it</h2>
+<ol><li>Shoot each pose twice.</li><li>Move the moving part two to three millimeters on the second pass.</li><li>Blend the two frames in post for directional blur.</li></ol>
+<h2 id="section-6">Worked example</h2>
+<p>Dry-run example for "Stop-Motion Motion Blur: Shoot It Twice" (not a measurement): begin with Shoot each pose twice; then Move the moving part two to three millimeters on the second pass; then Blend the two frames in post for directional blur. Verify one pass signal: Each pose has two exposures and the second moves two to three millimeters. For "Stop-Motion Motion Blur: Shoot It Twice", a failed check sends you back to the source step, not to a post-production patch.</p>
+<h2 id="section-7">Reusable output</h2>
 <a href="../../../assets/templates/stop-motion-motion-blur-record.en.md" download>Download the Stop-Motion Motion Blur: Shoot It Twice work record (Markdown)</a>
-<h2 id="section-9">Deep read: limits and re-check</h2>
-<p>The first decision-table row describes &quot;Not every stop-motion shot needs blur.&quot;, with &quot;Shoot each pose twice.&quot; as the first action and &quot;Each pose has two exposures and the second moves two to three millimeters&quot; as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.</p>
-<p>The typical failure on this page is &quot;&quot;. Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with &quot;&quot; and note the date, conditions and observed result while running &quot;Shoot each pose twice.&quot;. If any of the three items does not match, return to step one and write down why.</p>
-<h2 id="section-10">Check</h2>
-<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Each pose has two exposures and the second moves two to three millimeters.</li><li><strong>2.</strong> The blended blur has direction matching the motion.</li><li><strong>3.</strong> No fake blur comes from a lower frame rate.</li></ul>
-<ul><li>Each pose has two exposures and the second moves two to three millimeters.</li><li>The blended blur has direction matching the motion.</li><li>No fake blur comes from a lower frame rate.</li></ul>
-<h2 id="section-11">Extend</h2>
-<p><strong>10-minute exercise:</strong>Condition: a fast stop-motion pan. Action: decide blur frame by frame, aligned to the motion direction with length matching speed. Pass signal: blur follows the pan and the subject stays readable. Failure: a uniform blur across the frame looks like fog. Next: remove the uniform blur and reapply directional blur per frame.</p>
-<figure class="article-photo" data-media-id="photo-animation-origami-animation-designed-on-apple-mac-pro-rendered" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="../../../assets/media/derived/photo-animation-origami-animation-designed-on-apple-mac-pro-rendered-400.webp 640w, ../../../assets/media/derived/photo-animation-origami-animation-designed-on-apple-mac-pro-rendered-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="../../../assets/media/derived/photo-animation-origami-animation-designed-on-apple-mac-pro-rendered-800.webp" alt="Licensed stock context photo related to Stop-Motion Motion Blur: Shoot It Twice (not a test of this page)" width="1280" height="663" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>Stock/documentary context photo, not a test of this page: Stop-Motion Motion Blur: Shoot It Twice. <span class="media-credit">Photo: Intel Free Press · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
-</figure>
-<figure class="article-photo" data-media-id="photo-animation-origami-animation-designed-on-apple-mac-pro-rend" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="../../../assets/media/derived/photo-animation-origami-animation-designed-on-apple-mac-pro-rend-400.webp 640w, ../../../assets/media/derived/photo-animation-origami-animation-designed-on-apple-mac-pro-rend-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="../../../assets/media/derived/photo-animation-origami-animation-designed-on-apple-mac-pro-rend-800.webp" alt="Licensed stock context photo related to Stop-Motion Motion Blur: Shoot It Twice (not a test of this page)" width="1280" height="815" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>Stock/documentary context photo, not a test of this page: Stop-Motion Motion Blur: Shoot It Twice. <span class="media-credit">Photo: Intel Free Press · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
-</figure></article>
+<h2 id="section-8">Check</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Check</th><th scope="col">Pass signal</th><th scope="col">Record</th></tr>
+</thead>
+<tbody>
+<tr><td>Check 1</td><td>Each pose has two exposures and the second moves two to three millimeters.</td><td>Pass / fail, with date</td></tr>
+<tr><td>Check 2</td><td>The blended blur has direction matching the motion.</td><td>Pass / fail, with date</td></tr>
+<tr><td>Check 3</td><td>No fake blur comes from a lower frame rate.</td><td>Pass / fail, with date</td></tr>
+</tbody>
+</table></div></article>
 <aside class="article-credit"><div class="article-credit-head"><p class="eyebrow">About this page</p><span class="mono">2026-11-29</span></div><div class="article-credit-grid"><div><b>Author</b><p>TVCN Animation Desk</p></div><div><b>Type</b><p>TVCN editorial content; public sources are used to check terminology, standards and method boundaries. Current terms on the source pages prevail.</p></div><div><b>Limits</b><p>Methods and parameters follow the source block and the page itself; re-test against the checklist when conditions change.</p></div></div></aside>
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">Sources</p><span class="mono">Public sources & field check</span></div>
 <p class="source-types">This page separates field judgement from public sources; where no external source is cited it states experience limits only.</p>
-<p>Read <a href="https://learn.tvcn.org/en/article/method-first-idea/">You Only Have a Vague Idea</a> upstream, <a href="https://learn.tvcn.org/en/article/shutter-angle/">Shutter Angle: The Amount of Blur</a> downstream and <a href="https://learn.tvcn.org/en/article/stop-motion/">Stop Motion: One Frame at a Time</a> sideways.</p>
-<h2 id="section-12">References and further reading</h2>
+<h2 id="section-9">References and further reading</h2>
 <ul>
 <li>[S50] <a href="https://www.kodak.com/en/motion/home" target="_blank" rel="noopener">Kodak: Motion Picture</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the &quot;Stop-motion blur is decided per frame&quot; section against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · <a href="https://web.archive.org/web/20261213030512/https://www.kodak.com/en/motion/home/" target="_blank" rel="noopener">Archived snapshot</a></li>
-<li>[S62] <a href="https://docs.blender.org/manual/en/latest/" target="_blank" rel="noopener">Blender: Official Manual</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the &quot;Limits&quot; section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · <a href="https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/" target="_blank" rel="noopener">Archived snapshot</a></li>
-<li>[S12] <a href="https://www.britannica.com/art/animation" target="_blank" rel="noopener">Britannica: Animation</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the &quot;On set&quot; section against Britannica animation history, not software documentation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · <a href="https://web.archive.org/web/20261118021235/https://www.britannica.com/art/animation" target="_blank" rel="noopener">Archived snapshot</a></li>
+<li>[S62] <a href="https://docs.blender.org/manual/en/latest/" target="_blank" rel="noopener">Blender: Official Manual</a> — Accessed 2026-11-26. Used to check terminology and method against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · <a href="https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/" target="_blank" rel="noopener">Archived snapshot</a></li>
+<li>[S12] <a href="https://www.britannica.com/art/animation" target="_blank" rel="noopener">Britannica: Animation</a> — Accessed 2026-11-26. Used to check terminology and method against Britannica animation history, not software documentation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · <a href="https://web.archive.org/web/20261118021235/https://www.britannica.com/art/animation" target="_blank" rel="noopener">Archived snapshot</a></li>
 </ul>
 </aside>
 

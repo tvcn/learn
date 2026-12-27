@@ -48,54 +48,35 @@
 </header>
 <main id="main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
-<div class="breadcrumbs"><a href="../../../">Home</a><span>/</span><a href="../../../section/tools/">Tools &amp; Templates</a><span>/</span><span>AI toolchain: generation, voice, render</span></div>
+<div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="../../../en/section/tools/">Tools &amp; Templates</a><span>/</span><span>AI toolchain: generation, voice, render</span></div>
 <div class="v5-lesson-bar" data-v5-lesson>
-  <a href="../../../section/tools/">← 🧰 Tools &amp; Templates</a>
+  <a href="../../../en/section/tools/">← 🧰 Tools &amp; Templates</a>
   <span class="v5-tag">Intermediate</span>
   <span class="v5-small v5-muted">~9 min read · Article</span>
   
 </div>
 <header class="article-hero"><p class="eyebrow">Tools &amp; Templates / Article</p><h1>AI toolchain: generation, voice, render</h1><p class="article-deck">AI tools are not one-click films; generation, voice, render and human review need a traceable chain.</p><div class="article-meta"><span class="v5-tag v5-ct" data-content-type="practical-guide">Practical guide</span><span>Article · Intermediate</span><span>TVCN Editorial</span><span>Last verified 2026-11-28</span></div></header>
-<nav class="article-toc" aria-label="On this page" data-collapsed="false"><div class="toc-head"><span class="toc-label">On this page</span><div class="toc-tools" role="group" aria-label="Reading settings"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="Smaller text">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="Default text">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="Larger text">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">Collapse</button></div></div><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">How to do it</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Acceptance checklist</a></li><li><a href="#section-9">Reusable output</a></li><li><a href="#section-10">Boundaries</a></li><li><a href="#section-11">References and further reading</a></li></ol></nav>
+<nav class="article-toc" aria-label="On this page" data-collapsed="false"><div class="toc-head"><span class="toc-label">On this page</span><div class="toc-tools" role="group" aria-label="Reading settings"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="Smaller text">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="Default text">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="Larger text">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">Collapse</button></div></div><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Scope and limits</a></li><li><a href="#section-4">How to do it</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Failure and fix</a></li><li><a href="#section-7">Acceptance checklist</a></li><li><a href="#section-8">Reusable output</a></li><li><a href="#section-9">References and further reading</a></li></ol></nav>
 <article class="article-body"><p>AI tools are not one-click films; generation, voice, render and human review need a traceable chain. This page joins AI Video Tool: Controllability First, AI Audio Tool: Rights and Quality and Cloud Render: Cost and Transfer into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
-<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2 id="section-1">Diagram</h2>
 <figure class="article-diagram" data-media-id="deep-ai-toolchain-core" data-image-nature="editorial-illustration">
 <img src="../../../assets/notes/deep-ai-toolchain-en.svg" width="1280" height="720" alt="Decision map for AI toolchain: generation, voice, render: conditions, three gates, same-condition comparison and acceptance." loading="lazy" decoding="async">
-<figcaption>Read from AI Video Tool: Controllability First on the left: set the input with The same prompt keeps the character consistent across three shots, act with Camera motion and duration respond to specific controls, and accept with Failure cases are saved and the boundary is known. Return to the single page when a gate fails. Original TVCN diagram, not a photograph. <span class="fig-nature">Editorial diagram, not a project photograph.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
-</figure>
+<figcaption><span class="fig-nature">Editorial diagram, not a project photograph.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption></figure>
 <figure class="article-diagram" data-media-id="publish-checklist-core" data-image-nature="editorial-illustration">
 <img src="../../../assets/notes/publish-checklist-en.svg" width="1280" height="720" alt="Comparison diagram of AI toolchain: generation, voice, render and Twelve Checks Before Publishing: Do Not Lose the Last Hour." loading="lazy" decoding="async">
-<figcaption>Compare <a href="https://learn.tvcn.org/en/article/publish-checklist/">Twelve Checks Before Publishing: Do Not Lose the Last Hour</a>: check whether Four rights, then verify AI tools are not one-click films here; if the two do not match, return to the source record. <span class="fig-nature">Editorial diagram, not a project photograph.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+<figcaption>Read this AI toolchain: generation, voice, render diagram from start to finish: Write three condition rows: the character reference and seed, a thirty-second line split into three ten-second shots; after that, Generate three ten-second shots from one prompt; record only whether hairstyle, glasses and jacket colour match. <span class="fig-nature">Editorial diagram, not a project photograph.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <h2 id="section-2">Start with the answer</h2>
-<p>Task: take one thirty-second line across three ten-second shots, from generation through voice to render, and leave a record another person can repeat. Conclusion: set the input with the same prompt keeping the character consistent across three shots, run one minimal action with camera motion and duration responding to specific controls, and judge hand-off with failure cases saved and the boundary known. If a check fails, repair that one point on its own page; do not hide it inside the longer chain.</p>
-<h2 id="section-3">Conditions</h2>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">Input or condition</th><th scope="col">Where to confirm</th><th scope="col">Not applicable / common error</th></tr>
-</thead>
-<tbody>
-<tr><td>Input for AI Video Tool: Controllability First</td><td>Single page, material list and on-site record</td><td>Do not be fooled by demo reels; they show success, not character …</td></tr>
-<tr><td>Intermediate result of AI Audio Tool: Rights and Quality</td><td>Single page, sample or project file</td><td>Do not judge timbre alone; a personal-use license still blocks co…</td></tr>
-<tr><td>Hand-off gate of Cloud Render: Cost and Transfer</td><td>Single page and a third review</td><td>Do not look at price per frame alone; uploading 10 GB can take lo…</td></tr>
-<tr><td>Record and playback</td><td>Same record sheet, same conditions</td><td>Recording only conclusions makes the result irreproducible</td></tr>
-<tr><td>Time and equipment</td><td>Call sheet, equipment list or project version</td><td>Changing two things at once prevents attribution</td></tr>
-</tbody>
-</table></div>
+<p><strong>set the input with the same prompt keeping the character consistent across three shots, run one minimal action with camera motion and duration responding to specific controls, and judge hand-off with failure cases saved and the boundary known. If a check fails, repair that one point on its own page; do not hide it inside the longer chain.</strong></p>
+<p>take one thirty-second line across three ten-second shots, from generation through voice to render, and leave a record another person can repeat.</p>
+<h2 id="section-3">Scope and limits</h2>
+<ul><li>Do not be fooled by demo reels; they show success, not character</li><li>Do not judge timbre alone; a personal-use license still blocks co</li><li>Do not look at price per frame alone; uploading 10 GB can take lo</li></ul>
 <h2 id="section-4">How to do it</h2>
-<ol>
-<li>Write three condition rows: the character reference and seed, a thirty-second line split into three ten-second shots, and the commercial licence scope this project needs.</li>
-<li>Generate three ten-second shots from one prompt; record only whether hairstyle, glasses and jacket colour match.</li>
-<li>Change camera motion alone, from locked to a lateral move, keeping the duration at ten seconds; export both versions.</li>
-<li>Switch to a source with commercial terms and listen through the thirty-second line for sibilance, pauses and tails; mark any line that needs a re-take.</li>
-<li>Log the upload speed for the 10 GB package and add upload, render and download time into one total before comparing prices.</li>
-<li>Archive the failed version, the successful version and the variable log; ask the next person to repeat from the record for ten minutes.</li>
-</ol>
+<ol><li>Write three condition rows: the character reference and seed, a thirty-second line split into three ten-second shots, and the commercial licence scope this project needs.</li><li>Generate three ten-second shots from one prompt; record only whether hairstyle, glasses and jacket colour match.</li><li>Change camera motion alone, from locked to a lateral move, keeping the duration at ten seconds; export both versions.</li><li>Switch to a source with commercial terms and listen through the thirty-second line for sibilance, pauses and tails; mark any line that needs a re-take.</li><li>Log the upload speed for the 10 GB package and add upload, render and download time into one total before comparing prices.</li><li>Archive the failed version, the successful version and the variable log; ask the next person to repeat from the record for ten minutes.</li></ol>
 <h2 id="section-5">Worked example</h2>
-<p>Conditions: a TVCN exercise, not a client case or a measurement. The object is one thirty-second line in 3 shots of 10 s, with a 10 GB media package. Every number below is a condition you can check while executing it, not a claimed measurement.</p>
+<p>Set-up: a TVCN exercise, not a client case or a measurement. The object is one thirty-second line in 3 shots of 10 s, with a 10 GB media package. Every number below is a condition you can check while executing it, not a claimed measurement.</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Step</th><th scope="col">Input and action</th><th scope="col">Observable result</th></tr>
@@ -109,22 +90,8 @@
 <tr><td>6</td><td>Archive both versions and the variable log; have someone repeat for 10 minutes</td><td>They restate the order and the 3 checks, and get the same shots and voice</td></tr>
 </tbody>
 </table></div>
-<p>Failure contrast: if the commercial source still has a harsh sibilance on one line at step 4, return to the written commercial licence scope. Do not switch to the personal-use source just because its timbre is closer. Re-record that single line yourself, replace only that line, then listen to all three items across the same thirty-second line again.</p>
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 3, 10, 10, 1, 3, 10 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-<h2 id="section-6">Decision table</h2>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">Situation</th><th scope="col">Preferred action</th><th scope="col">Alternative</th><th scope="col">Verification</th></tr>
-</thead>
-<tbody>
-<tr><td>The reel shows a consistent character but your prompt gives three different faces</td><td>Lock one character reference image and change only one descriptor at a time</td><td>Return to the AI Video Tool: Controllability First page and fix consistency first</td><td>Three shots from the same prompt still match in face and clothing</td></tr>
-<tr><td>The voice sounds right but the license is personal-only and the project is commercial</td><td>Switch to a source with commercial terms, or record it yourself</td><td>Isolate the license question in a 10-minute check</td><td>A written license covers the project's commercial scope</td></tr>
-<tr><td>You priced only render-per-frame, and uploading 10 GB took longer than rendering</td><td>Measure real upload speed and include transfer in the total cost</td><td>Shrink the media or render locally</td><td>The same asset has an upload+render+download total before comparing prices</td></tr>
-<tr><td>The next person cannot reproduce the same shots and voice from the record</td><td>Complete the variable log, failed prompts and versions</td><td>Agree a same-condition review and run through it together</td><td>They run it independently and get the same shots and sound</td></tr>
-</tbody>
-</table></div>
-<h2 id="section-7">Failure and fix</h2>
+<p>What goes wrong: if the commercial source still has a harsh sibilance on one line at step 4, return to the written commercial licence scope. Do not switch to the personal-use source just because its timbre is closer. Re-record that single line yourself, replace only that line, then listen to all three items across the same thirty-second line again.</p>
+<h2 id="section-6">Failure and fix</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Symptom</th><th scope="col">Real cause</th><th scope="col">Fix</th></tr>
@@ -136,7 +103,7 @@
 <tr><td>The next person generates different shots and sound from the record</td><td>Failed prompts, versions and the variable log were not kept</td><td>Archive the failed versions and log so they can independently repeat it</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-8">Acceptance checklist</h2>
+<h2 id="section-7">Acceptance checklist</h2>
 <ul>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>The same prompt keeps the character consistent across three shots</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Camera motion and duration respond to specific controls</span></label></li>
@@ -146,9 +113,8 @@
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Output clears the current project without extra licensing</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Each gate and drill result is ticked in the record; the failed version, the successful version and the variable log are archived with the failure reason traceable.</span></label></li>
 </ul>
-<h2 id="section-9">Reusable output</h2>
+<h2 id="section-8">Reusable output</h2>
 <a href="../../../assets/templates/deep-ai-toolchain-record.en.md" download>Download the AI toolchain: generation, voice, render record template (Markdown)</a> The template carries this page's own fields: character reference and seed, item-by-item checks across three shots, the ten-second duration and motion parameter, three listening points on a thirty-second line, upload speed and three time segments for 10 GB, and the written commercial licence scope. Copy one per session and record only observable facts.
-<h2 id="section-10">Boundaries</h2>
 <figure class="article-photo" data-media-id="photo-tools-sports-broadcasting-camp-aug-2018-482a7136-425157492" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="../../../assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7136-425157492-400.webp 640w, ../../../assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7136-425157492-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="../../../assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7136-425157492-800.webp" alt="Licensed stock context photo related to AI toolchain: generation, voice, render (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: AI toolchain: generation, voice, render. <span class="media-credit">Photo: Moody College of Communication from Austin, USA · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -161,15 +127,15 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">Sources</p><span class="mono">Public sources & field check</span></div>
 <p class="source-types">This page separates field judgement from public sources; where no external source is cited it states experience limits only.</p>
-<p>Read <a href="https://learn.tvcn.org/en/article/tool-card-ai-kit/">AI Workflow Kit</a> upstream, <a href="https://learn.tvcn.org/en/article/deep-render-budget/">Render budget: count before you render</a> downstream and <a href="https://learn.tvcn.org/en/article/deep-location-sound-chain/">Location sound chain: mic to backup</a> sideways.</p>
-<h2 id="section-11">References and further reading</h2>
+<h2 id="section-9">References and further reading</h2>
 <ul>
-<li>[S19] <a href="https://arxiv.org/abs/1406.2661" target="_blank" rel="noopener">Generative Adversarial Nets (2014)</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the &quot;Problem&quot; section against the original GAN paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · <a href="https://web.archive.org/web/20261214154226/https://arxiv.org/abs/1406.2661" target="_blank" rel="noopener">Archived snapshot</a></li>
-<li>[S20] <a href="https://arxiv.org/abs/2006.11239" target="_blank" rel="noopener">Denoising Diffusion Probabilistic Models (2020)</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the &quot;Judgement&quot; section against the original DDPM paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · <a href="https://web.archive.org/web/20261214060257/https://arxiv.org/abs/2006.11239" target="_blank" rel="noopener">Archived snapshot</a></li>
+<li>[S-EXT1] <a href="https://huggingface.co/docs/diffusers/index" target="_blank" rel="noopener">Hugging Face Diffusers documentation</a> — checked 2026-12-27. Supports the diffusion pipelines, memory and inference workflow statements in &quot;AI toolchain: generation, voice, render&quot;; follow the current official page for exact terms and values.</li>
+<li>[S19] <a href="https://arxiv.org/abs/1406.2661" target="_blank" rel="noopener">Generative Adversarial Nets (2014)</a> — Accessed 2026-11-26. Used to check terminology and method against the original GAN paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · <a href="https://web.archive.org/web/20261214154226/https://arxiv.org/abs/1406.2661" target="_blank" rel="noopener">Archived snapshot</a></li>
+<li>[S20] <a href="https://arxiv.org/abs/2006.11239" target="_blank" rel="noopener">Denoising Diffusion Probabilistic Models (2020)</a> — Accessed 2026-11-26. Used to check terminology and method against the original DDPM paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · <a href="https://web.archive.org/web/20261214060257/https://arxiv.org/abs/2006.11239" target="_blank" rel="noopener">Archived snapshot</a></li>
 </ul>
 </aside>
 
-<div class="related"><a href="../../../article/deep-backup-321/">3-2-1 备份：从卡到异地</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../../article/deep-camera-lens-kit/">机身与镜头：一机三镜的现实组合</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../../en/article/axis-line/">The Axis Record: Lock Left and Right Before Crossing</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></div>
+<div class="related"><a href="../../../en/article/deep-backup-321/">3-2-1 backup: from card to off-site</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../../en/article/deep-camera-lens-kit/">Camera and lens kit: one body, three lenses</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../../en/article/axis-line/">The Axis Record: Lock Left and Right Before Crossing</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></div>
 </div>
 <nav class="article-pager" aria-label="Previous and next">
     <a href="../../../en/article/deep-lighting-safety/">← Previous</a>

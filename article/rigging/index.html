@@ -56,7 +56,7 @@
   <span class="v5-lesson-tools"><a href="https://learn.tvcn.org/article/animation-software/">🧰 动画软件：2D、3D、定格</a><a href="https://learn.tvcn.org/article/template-animatic-sheet/">🧰 动画样片表：6 镜节奏检查模板</a><a href="https://learn.tvcn.org/article/template-mg-storyboard/">🧰 MG 动态分镜表：3 场景 4 图层模板</a><a href="https://learn.tvcn.org/article/template-rig-checklist/">🧰 绑定交付检查表：3 条骨骼链测试模板</a></span>
 </div>
 <header class="article-hero"><p class="eyebrow">动画 / 文章</p><h1>绑定：让关节能转</h1><p class="article-deck">绑定先让关节转得对，再让皮肤变形好看；转不动，权重再细也没用。</p><div class="article-meta"><span class="v5-tag v5-ct" data-content-type="practical-guide">实操指南</span><span>文章 · 专业进阶</span><span>TVCN 动画组</span><span>最后核对 2026-11-29</span></div></header>
-<nav class="article-toc" aria-label="本文目录" data-collapsed="false"><div class="toc-head"><span class="toc-label">本文目录</span><div class="toc-tools" role="group" aria-label="阅读设置"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="缩小字号">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="默认字号">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="放大字号">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">收起目录</button></div></div><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">可复用产出</a></li><li><a href="#section-9">验收</a></li><li><a href="#section-10">延伸</a></li><li><a href="#section-11">深读</a></li><li><a href="#section-12">参考与延伸阅读</a></li></ol></nav>
+<nav class="article-toc" aria-label="本文目录" data-collapsed="false"><div class="toc-head"><span class="toc-label">本文目录</span><div class="toc-tools" role="group" aria-label="阅读设置"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="缩小字号">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="默认字号">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="放大字号">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">收起目录</button></div></div><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">关节能转，权重不撕</a></li><li><a href="#section-4">适用范围与边界</a></li><li><a href="#section-5">操作步骤</a></li><li><a href="#section-6">完整例子</a></li><li><a href="#section-7">可复用产出</a></li><li><a href="#section-8">验收</a></li><li><a href="#section-9">深读</a></li><li><a href="#section-10">参考与延伸阅读</a></li></ol></nav>
 <article class="article-body"><p>绑定先保证三个基本动作：肘和膝能单向弯、肩能抬起、头能转。每个关节设限位，再做权重测试；不要先加几十根控制棒。</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">图解</h2>
@@ -70,27 +70,16 @@
 </figure>
 <!-- DIAGRAM_END -->
 <h2 id="section-2">先看结论</h2>
-<p>任务：用极限姿势测试：抬手过头、深蹲、转身</p>
-<p>结论：绑定先让关节转得对，再让皮肤变形好看；转不动，权重再细也没用。</p>
-<p><strong>关节能转，权重不撕</strong></p>
+<p><strong>绑定先让关节转得对，再让皮肤变形好看；转不动，权重再细也没用。</strong></p>
+<h2 id="section-3">关节能转，权重不撕</h2>
 <p>用极限姿势测试：抬手过头、深蹲、转身。看腋下、膝盖和胯部是否撕裂；撕裂处先修权重，不要用修正形态硬盖。</p>
-<h2 id="section-3">适用条件</h2>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">输入/条件</th><th scope="col">从哪里确认</th><th scope="col">不适用或常见错误</th></tr>
-</thead>
-<tbody>
-<tr><td>核心用途</td><td>摘要与现场说明：先转肩、肘、膝三个关节，各拍 10 帧；如果网格塌陷，先调权重，不要加更多骨骼</td><td>绑定不是越复杂越专业。一个能稳定完成片中动作的简单骨架，胜过一个功能多但每次都炸的复杂 rig</td></tr>
-<tr><td>现场条件</td><td>现场做法：先转肩、肘、膝三个关节，各拍 10 帧</td><td>别用加骨骼解决塌陷；权重没调对，骨头越多越乱</td></tr>
-<tr><td>来源边界</td><td>文末来源块与原始链接</td><td>经验说明只覆盖所列条件，不替代实测</td></tr>
-</tbody>
-</table></div>
+<h2 id="section-4">适用范围与边界</h2>
 <p>绑定不是越复杂越专业。一个能稳定完成片中动作的简单骨架，胜过一个功能多但每次都炸的复杂 rig。</p>
-<h2 id="section-4">怎么做</h2>
-<p>先转肩、肘、膝三个关节，各拍 10 帧；如果网格塌陷，先调权重，不要加更多骨骼。</p>
+<ul><li>别用加骨骼解决塌陷；权重没调对，骨头越多越乱</li></ul>
+<h2 id="section-5">操作步骤</h2>
 <ol><li>先转肩、肘、膝三个关节，各拍 10 帧。</li><li>如果网格塌陷，先调权重，不要加更多骨骼。</li><li>三个关节都能转到极限再进动画。</li></ol>
-<h2 id="section-5">完整例子</h2>
-<p>条件：TVCN 编写的演练，不是客户案例或实测。肩、肘、膝 3 个关节各转 10 帧（共 30 帧），塌陷处只调 1 组权重不加骨骼，留 1 个 rig 版本号。</p>
+<h2 id="section-6">完整例子</h2>
+<p>设定：TVCN 编写的演练，不是客户案例或实测。肩、肘、膝 3 个关节各转 10 帧（共 30 帧），塌陷处只调 1 组权重不加骨骼，留 1 个 rig 版本号。</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">步骤</th><th scope="col">输入与动作</th><th scope="col">可观察结果</th></tr>
@@ -103,32 +92,11 @@
 </tbody>
 </table></div>
 <p>失败对照：第 2 步若加 2 根骨骼盖塌陷，30 帧回放会出现新的夹面；减回 0 根新骨骼，只改 1 组权重再放 30 帧。</p>
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 3、10、30、1、1、1 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-<h2 id="section-6">决策表</h2>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">现场情况</th><th scope="col">优先动作</th><th scope="col">替代动作</th><th scope="col">验证方法</th></tr>
-</thead>
-<tbody>
-<tr><td>绑定不是越复杂越专业</td><td>先转肩、肘、膝三个关节，各拍 10 帧。</td><td>如果网格塌陷，先调权重，不要加更多骨骼。</td><td>肩、肘、膝三个关节都能转到极限，网格没有塌陷。</td></tr>
-<tr><td>别用加骨骼解决塌陷；权重没调对，骨头越多越乱。</td><td>三个关节都能转到极限再进动画。</td><td>只做到“肩、肘、膝三个关节都能转到极限</td><td>塌陷处先调权重，不是靠加骨骼盖住。</td></tr>
-<tr><td>绑定先让关节转得对</td><td>用极限姿势测试：抬手过头、深蹲、转身</td><td>别用加骨骼解决塌陷；权重没调对，骨头越多越乱。</td><td>十帧旋转回放，皮肤没有突然的撕裂或夹面。</td></tr>
-</tbody>
-</table></div>
-<h2 id="section-7">失败与修复</h2>
-<p>别用加骨骼解决塌陷；权重没调对，骨头越多越乱。</p>
-<p>下面任一条出现，先停，不要靠后期补：</p><ul><li><strong>1.</strong> 只做到“肩、肘、膝三个关节都能转到极限，网格没有塌陷”的形式，换一个机位或场景就重现不了。</li><li><strong>2.</strong> 把“塌陷处先调权重，不是靠加骨骼盖住”留到后期或口头解释，现场没有留下能复查的记录。</li><li><strong>3.</strong> 别用加骨骼解决塌陷；权重没调对，骨头越多越乱。</li></ul>
-<h2 id="section-8">可复用产出</h2>
+<h2 id="section-7">可复用产出</h2>
 <a href="../../assets/templates/rigging-record.zh.md" download>下载绑定：让关节能转工作记录模板（Markdown）</a>
-<p>模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。</p>
-<h2 id="section-9">验收</h2>
-<p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 肩、肘、膝三个关节都能转到极限，网格没有塌陷。</li><li><strong>2.</strong> 塌陷处先调权重，不是靠加骨骼盖住。</li><li><strong>3.</strong> 十帧旋转回放，皮肤没有突然的撕裂或夹面。</li></ul>
+<h2 id="section-8">验收</h2>
 <ul><li>肩、肘、膝三个关节都能转到极限，网格没有塌陷。</li><li>塌陷处先调权重，不是靠加骨骼盖住。</li><li>十帧旋转回放，皮肤没有突然的撕裂或夹面。</li></ul>
-<h2 id="section-10">延伸</h2>
-<p><strong>10 分钟练习：</strong>条件：一个已绑定的角色。动作：做抬手过头、深蹲、转身三个极限姿势。通过信号：腋下、膝盖、胯部不撕裂。失败现象：关节点转不动，权重再细也救不了。下一步：先修关节旋转轴，再回头调撕裂处的权重。</p>
-<!-- DEEP_DIVE_START -->
-<h2 id="section-11">深读</h2>
+<h2 id="section-9">深读</h2>
 <p><strong>约 8 分钟。</strong> 这一节不重复前面的做法，只补三个东西：两种条件、一个反例、一个可复用模型；读完能判断什么时候换做法。</p>
 <h3>条件 A：简单角色/少控制器</h3>
 <p>简单角色不需要全套面部控制器；先把身体四个点做好：重心、脚、手、头。重心控制器决定角色往哪倒，脚决定接触，手决定抓取，头决定看。四个点能动，角色就能演大部分镜头。</p><p>控制器越少，动画师越敢用。给每个控制器一个清楚的名字和颜色，不要用默认名；默认名在交接时没人知道。简单绑定也要做一次极限测试：每个关节转到最大，看有没有穿模。</p>
@@ -147,11 +115,10 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源说明 / Sources</p><span class="mono">公开来源与现场复核</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
-<p>上游读 <a href="https://learn.tvcn.org/article/character-arc/">人物弧光：不是变好，是选择变了</a>，下游读 <a href="https://learn.tvcn.org/article/animation-software/">动画软件：2D、3D、定格</a>，横向读 <a href="https://learn.tvcn.org/article/blockout/">Blockout：先定比例和机位</a>。</p>
-<h2 id="section-12">参考与延伸阅读</h2>
+<h2 id="section-10">参考与延伸阅读</h2>
 <ul>
 <li>[S62] <a href="https://docs.blender.org/manual/en/latest/" target="_blank" rel="noopener">Blender：官方手册</a> — 2026-11-26 访问。用于核对「关节能转，权重不撕」一节的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · <a href="https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/" target="_blank" rel="noopener">存档快照</a></li>
-<li>[S59] <a href="https://helpx.adobe.com/after-effects/user-guide.html" target="_blank" rel="noopener">Adobe：After Effects 官方指南</a> — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（After Effects 官方指南，不是合成美学结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · <a href="https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html" target="_blank" rel="noopener">存档快照</a></li>
+<li>[S59] <a href="https://helpx.adobe.com/after-effects/user-guide.html" target="_blank" rel="noopener">Adobe：After Effects 官方指南</a> — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（After Effects 官方指南，不是合成美学结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · <a href="https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html" target="_blank" rel="noopener">存档快照</a></li>
 </ul>
 </aside>
 

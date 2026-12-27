@@ -48,48 +48,32 @@
 </header>
 <main id="main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
-<div class="breadcrumbs"><a href="../../../">Home</a><span>/</span><a href="../../../section/tools/">Tools &amp; Templates</a><span>/</span><span>Video Assist: Playback on Set</span></div>
+<div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="../../../en/section/tools/">Tools &amp; Templates</a><span>/</span><span>Video Assist: Playback on Set</span></div>
 <div class="v5-lesson-bar" data-v5-lesson>
-  <a href="../../../section/tools/">← 🧰 Tools &amp; Templates</a>
+  <a href="../../../en/section/tools/">← 🧰 Tools &amp; Templates</a>
   <span class="v5-tag">Beginner</span>
   <span class="v5-small v5-muted">~5 min read · Tool</span>
   
 </div>
 <header class="article-hero"><p class="eyebrow">Tools &amp; Templates / Tool</p><h1>Video Assist: Playback on Set</h1><p class="article-deck">Video assist handles playback, marks, and backup; instant review speeds the</p><div class="article-meta"><span class="v5-tag v5-ct" data-content-type="practical-guide">Practical guide</span><span>Tool · Beginner</span><span>TVCN Tools Desk</span><span>Last verified 2026-11-29</span></div></header>
-<nav class="article-toc" aria-label="On this page" data-collapsed="false"><div class="toc-head"><span class="toc-label">On this page</span><div class="toc-tools" role="group" aria-label="Reading settings"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="Smaller text">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="Default text">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="Larger text">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">Collapse</button></div></div><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">When you do not need a video assistant</a></li><li><a href="#section-9">Check</a></li><li><a href="#section-10">Reusable output</a></li><li><a href="#section-11">Limits</a></li><li><a href="#section-12">Desktop recheck record (AI-assisted, 2026-12-16)</a></li><li><a href="#section-13">Retest record</a></li><li><a href="#section-14">Experience note</a></li></ol></nav>
+<nav class="article-toc" aria-label="On this page" data-collapsed="false"><div class="toc-head"><span class="toc-label">On this page</span><div class="toc-tools" role="group" aria-label="Reading settings"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="Smaller text">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="Default text">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="Larger text">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">Collapse</button></div></div><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Scope and limits</a></li><li><a href="#section-4">How to do it</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Failure and fix</a></li><li><a href="#section-7">When you do not need a video assistant</a></li><li><a href="#section-8">Check</a></li><li><a href="#section-9">Reusable output</a></li><li><a href="#section-10">Limits</a></li></ol></nav>
 <article class="article-body"><p>Video assist handles playback, marks, and backup; when the director can see the last take immediately, the set moves faster. But the role is not worth measured by "one more person" — it is worth its keep when the director says "play that take" and it appears within seconds. This page splits playback, marking and backup into three verifiable jobs: latency lives in the monitoring chain, marking in retrieval granularity, backup in a verification record.</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">Diagram</h2>
 <figure data-media-id="video-assist-core" class="article-diagram" data-image-nature="editorial-illustration">
 <img src="../../../assets/notes/video-assist-en.svg" alt="Structure diagram for Video Assist: Playback on Set." loading="lazy" decoding="async" width="1280" height="720">
-<figcaption>Watch "Mark good, bad, scene, and shot for every" and "Back up the card."; judge whether the spec maps to one concrete shooting problem. <span class="fig-nature">Editorial diagram, not a project photograph.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+<figcaption>Follow the arrows for Video Assist: Playback on Set: begin with Set up the monitoring chain and measure camera-to-monitor delay; if it breaks the director's rhythm, change the chain first; move on to Mark good/bad, scene and take on the spot for every take; use the slate or a voice call, not a later reconstruction. <span class="fig-nature">Editorial diagram, not a project photograph.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-<!-- DEEP_DIVE_START -->
 <h2 id="section-2">Start with the answer</h2>
-<p>Task: use one &quot;play it back&quot; request to judge whether the chain can pull the right take within seconds, and whether marks and backups leave a checkable record.</p>
-<p>Conclusion: video assist exists so the director does not wait. There is one honest acceptance test — the director names a random scene and take, and the set pulls it within thirty seconds. If that fails, fix latency and mark granularity before adding equipment. Backup must carry a verification record; copying alone is not a backup. Marks must be fine enough to retrieve; storing a card alone is not marking.</p>
-<h2 id="section-3">Conditions</h2>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">Input or condition</th><th scope="col">Where to confirm</th><th scope="col">Not applicable / common error</th></tr>
-</thead>
-<tbody>
-<tr><td>Multiple cameras, or the director away from the monitor</td><td>Number of cameras and the director's position</td><td>On a small one-camera crew with the director beside the monitor, the role is redundant; fix monitor position first</td></tr>
-<tr><td>Playback latency and retrieval granularity</td><td>Camera-to-monitor delay; whether marks retrieve by scene and take</td><td>Backing up without marking leaves the whole set searching cards at playback</td></tr>
-<tr><td>Backup verification record</td><td>Whether cards are copied between takes with a logged check</td><td>Copying without verification discovers empty files only when the card fails</td></tr>
-<tr><td>Source boundary</td><td>Experience note at the foot of the page</td><td>This page does not cover a specific model's price, firmware compatibility or unit-level QC</td></tr>
-</tbody>
-</table></div>
-<h2 id="section-4">Do this</h2>
-<ol>
-<li>Set up the monitoring chain and measure camera-to-monitor delay; if it breaks the director's rhythm, change the chain first.</li>
-<li>Mark good/bad, scene and take on the spot for every take; use the slate or a voice call, not a later reconstruction.</li>
-<li>Copy the card to a backup drive between takes, run verification, and log the result.</li>
-<li>Ask the director to name a random scene and take, then time the retrieval; over thirty seconds, go back to mark granularity.</li>
-</ol>
+<p><strong>video assist exists so the director does not wait. There is one honest acceptance test — the director names a random scene and take, and the set pulls it within thirty seconds. If that fails, fix latency and mark granularity before adding equipment. Backup must carry a verification record; copying alone is not a backup. Marks must be fine enough to retrieve; storing a card alone is not marking.</strong></p>
+<p>use one "play it back" request to judge whether the chain can pull the right take within seconds, and whether marks and backups leave a checkable record.</p>
+<h2 id="section-3">Scope and limits</h2>
+<ul><li>On a small one-camera crew with the director beside the monitor, the role is redundant; fix monitor position first</li><li>Backing up without marking leaves the whole set searching cards at playback</li><li>Copying without verification discovers empty files only when the card fails</li><li>This page does not cover a specific model's price, firmware compatibility or unit-level QC</li></ul>
+<h2 id="section-4">How to do it</h2>
+<ol><li>Set up the monitoring chain and measure camera-to-monitor delay; if it breaks the director's rhythm, change the chain first.</li><li>Mark good/bad, scene and take on the spot for every take; use the slate or a voice call, not a later reconstruction.</li><li>Copy the card to a backup drive between takes, run verification, and log the result.</li><li>Ask the director to name a random scene and take, then time the retrieval; over thirty seconds, go back to mark granularity.</li></ol>
 <h2 id="section-5">Worked example</h2>
-<p>Conditions: a TVCN composite exercise, not a client case or a lab test. 1 camera, 1 monitor and 1 backup drive; the director names 1 scene and take at random and retrieval must land within 30 seconds, with 3 takes sampled for marks and 1 verification run on the backup.</p>
+<p>Set-up: a TVCN composite exercise, not a client case or a lab test. 1 camera, 1 monitor and 1 backup drive; the director names 1 scene and take at random and retrieval must land within 30 seconds, with 3 takes sampled for marks and 1 verification run on the backup.</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Step</th><th scope="col">Input and action</th><th scope="col">Observable result</th></tr>
@@ -102,22 +86,8 @@
 <tr><td>5</td><td>Leave 1 take unmarked and repeat the request</td><td>The unmarked take cannot be found, giving 2 versions against step 4</td></tr>
 </tbody>
 </table></div>
-<p>Failure contrast: if step 5 cannot find the take with 1 missing mark, the marks are not fine enough. Fill in good/bad, scene and take on the spot and retry; do not make the whole crew flip through cards. Final decision: retrieval within 30 seconds, 3 searchable marks and 1 passing verification; all 3 must hold or stop at the failing item, regardless of how professional the gear is.</p>
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 1, 1, 1, 30, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-<h2 id="section-6">Decision table</h2>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">Situation</th><th scope="col">Preferred action</th><th scope="col">Alternative</th><th scope="col">Verification</th></tr>
-</thead>
-<tbody>
-<tr><td>Named take takes ages to find</td><td>Deepen marks with a scene/take index</td><td>Have the slate caller announce takes in sync</td><td>A random take pulls up within thirty seconds</td></tr>
-<tr><td>Monitor image lags behind the set</td><td>Measure camera-to-monitor delay and switch to a lower-latency chain</td><td>Keep one direct feed for playback only</td><td>Measured delay drops and the director accepts it</td></tr>
-<tr><td>Backup has files but no verification</td><td>Run verification after copying and log it</td><td>Keep two drives and compare them</td><td>Full playback works from the backup with the card ejected</td></tr>
-<tr><td>Small crew, one camera, director beside the monitor</td><td>Do not assign a video assistant; fix monitoring and comms first</td><td>Let the slate caller handle marks</td><td>Add a person only when a playback request appears</td></tr>
-</tbody>
-</table></div>
-<h2 id="section-7">Failure and fix</h2>
+<p>What goes wrong: if step 5 cannot find the take with 1 missing mark, the marks are not fine enough. Fill in good/bad, scene and take on the spot and retry; do not make the whole crew flip through cards. Final decision: retrieval within 30 seconds, 3 searchable marks and 1 passing verification; all 3 must hold or stop at the failing item, regardless of how professional the gear is.</p>
+<h2 id="section-6">Failure and fix</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Symptom</th><th scope="col">Real cause</th><th scope="col">Fix</th></tr>
@@ -129,57 +99,29 @@
 <tr><td>Adding the role makes the set slower</td><td>The scene did not need it; the role adds handoffs</td><td>Let the slate caller cover it, or drop the role and fix comms</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-8">When you do not need a video assistant</h2>
+<h2 id="section-7">When you do not need a video assistant</h2>
 <p>A bigger role is not automatically better. On a small crew, a single camera, or when the director stands beside the monitor, the director can call for playback and watch it themselves; adding a video assistant only inserts a handoff. Fix two real problems first: put the monitor where the director can see it, and make sure director and camera communicate. The role earns its place only when the shoot scales up — multiple cameras, the director watching several feeds, or the director away from the monitor — and retrieval demand and marking volume exceed one person's load. The test is playback wait time, not crew prestige.</p>
-<h2 id="section-9">Check</h2>
-<ul>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Director names a random scene and take; it plays within thirty seconds</span></label></li>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Three random takes carry complete good/bad, scene and take marks</span></label></li>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>The backup drive has a verification record and plays back fully with the card ejected</span></label></li>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Camera-to-monitor delay is recorded and accepted by the director</span></label></li>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Decided whether this shoot genuinely needs a video assistant role</span></label></li>
-</ul>
-<h2 id="section-10">Reusable output</h2>
+<h2 id="section-8">Check</h2>
+<ul><li>Director names a random scene and take; it plays within thirty seconds</li><li>Three random takes carry complete good/bad, scene and take marks</li><li>The backup drive has a verification record and plays back fully with the card ejected</li><li>Camera-to-monitor delay is recorded and accepted by the director</li><li>Decided whether this shoot genuinely needs a video assistant role</li></ul>
+<h2 id="section-9">Reusable output</h2>
 <a href="../../../assets/templates/video-assist-record.en.md" download>Download the Video Assist: Playback on Set work record (Markdown)</a>
 <p>The template carries a monitoring-delay log, mark sheet, backup verification column and retrieval timer. Record only observable facts; do not use verdicts like &quot;smooth&quot; or &quot;professional&quot; that no one can check.</p>
-<h2 id="section-11">Limits</h2>
+<h2 id="section-10">Limits</h2>
 <ul>
-<li>This page draws on anonymised, composite gear trials and on-set playbacks, not a laboratory test, and does not correspond to any single model.</li>
+<li>This page on Video Assist draws on anonymised, composite gear trials and on-set playbacks, not a laboratory test, and does not correspond to any single model.</li>
 <li>It does not cover a specific model's price, warranty, firmware compatibility or unit-level QC; check official specs, rental-house tests and return terms.</li>
 <li>Latency figures and the thirty-second retrieval are judgement examples, not universal standards; use the target crew's pace.</li>
 <li>Crew size and communication habits change whether the role is justified; accept against whether playback is genuinely faster on set.</li>
 </ul>
-<!-- AI_DESK_RECHECK -->
-<h2 id="section-12">Desktop recheck record (AI-assisted, 2026-12-16)</h2>
-<p>Experience page. An AI-assisted desk review of the page Video Assist: Playback on Set checked the conclusion and limits sections, 0 boundary bullets, 25 table rows, 5 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.</p>
 <figure data-media-id="video-assist-checks" class="article-diagram" data-image-nature="editorial-illustration">
 <img src="../../../assets/notes/video-assist-checks-en.svg" width="1280" height="720" alt="Video assist diagram: frame conversion, latency exposure, and timecode sync." loading="lazy" decoding="async">
 <figcaption>Three video-assist checks: frame rate and down-conversion, latency and exposure tools, and timecode with record sync. <span class="fig-nature">Editorial diagram, not a project photograph.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
-</figure>
-<h2 id="section-13">Retest record</h2>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">Field</th><th scope="col">Record</th></tr>
-</thead>
-<tbody>
-<tr><td>Date</td><td>Logged 2026-12-16; retest every 6 months or when conditions change</td></tr>
-<tr><td>Conditions</td><td>Input or condition (confirm by: Where to confirm)</td></tr>
-<tr><td>Equipment and setting</td><td>Set up the monitoring chain and measure camera-t</td></tr>
-<tr><td>Observed result</td><td>Director names a random scene and take; it plays within thirty seconds</td></tr>
-<tr><td>Failure condition</td><td>the page no longer applies when conditions change or checks fail</td></tr>
-</tbody>
-</table></div>
-<figure class="article-photo" data-media-id="photo-tools-lighting-the-way-379th-eces-upgrade-hangar-lights-90" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="../../../assets/media/derived/photo-tools-lighting-the-way-379th-eces-upgrade-hangar-lights-90-400.webp 640w, ../../../assets/media/derived/photo-tools-lighting-the-way-379th-eces-upgrade-hangar-lights-90-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="../../../assets/media/derived/photo-tools-lighting-the-way-379th-eces-upgrade-hangar-lights-90-800.webp" alt="Licensed stock context photo related to Video Assist: Playback on Set (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>Stock/documentary context photo, not a test of this page: Video Assist: Playback on Set. <span class="media-credit">Photo: U.S. Air Force photo by Senior Airman Amanda Jett · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure></article>
 <aside class="article-credit"><div class="article-credit-head"><p class="eyebrow">About this page</p><span class="mono">2026-11-29</span></div><div class="article-credit-grid"><div><b>Author</b><p>TVCN Tools Desk</p></div><div><b>Type</b><p>TVCN editorial content; experience notes only cover the conditions stated on this page and do not replace field testing.</p></div><div><b>Limits</b><p>Methods and parameters follow the source block and the page itself; re-test against the checklist when conditions change.</p></div></div></aside>
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">Sources</p><span class="mono">No external citations</span></div>
 <p class="source-types">This page separates field judgement from public sources; where no external source is cited it states experience limits only.</p>
-<p>Read <a href="https://his.tvcn.org/en/article/news-video/">News Video: Scene, Secondhand Source, Verification</a> upstream, <a href="https://learn.tvcn.org/en/article/deep-hard-light/">Hard light on location: hard, mixed, practical</a> downstream and <a href="https://learn.tvcn.org/en/article/mirrorless-video/">Mirrorless for Video: Heat, Rolling Shutter, Crop</a> sideways.</p>
-<h2 id="section-14">Experience note</h2>
-<p>Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed monitoring chain and backup flow once indoors and once outdoors; it covers the selection and use limits of &quot;Video Assist: Playback on Set&quot;, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Latency figures and retrieval times in the text are judgement examples, not measurements.</p>
+<p>Experience note: &quot;Video Assist: Playback on Set&quot; is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.</p>
 </aside>
 
 <div class="related"><a href="../../../en/article/white-balance-gray/">Gray Card White Balance: Mixed Light</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../../en/article/wireless-video/">Wireless Video: Latency and Interference</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../../en/article/composition/">Composition: Tell the Eye Where to Look</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></div>

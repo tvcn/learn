@@ -56,9 +56,8 @@
   <span class="v5-lesson-tools"><a href="https://learn.tvcn.org/article/davinci-node/">🧰 达芬奇节点：节点不是滤镜</a><a href="https://learn.tvcn.org/article/nle-compare/">🧰 剪辑软件怎么选：项目先定</a><a href="https://learn.tvcn.org/article/tool-proxy-workflow-check/">🧰 代理流程检查工具：5 项确认不掉素材</a><a href="https://learn.tvcn.org/article/tool-sound-deliver-check/">🧰 声音交付检查工具：3 条音轨与 3 个指标</a></span>
 </div>
 <header class="article-hero"><p class="eyebrow">剪辑与后期 / 文章</p><h1>多机位同步：用 1 段拍手声对齐 4 台素材的 3 步</h1><p class="article-deck">4 台机器同步别只看波形：先统一帧率，再找拍手帧对齐音轨，最后用 1 个 30 秒段落抽查 4 路口型误差，超过 1 帧就重调。</p><div class="article-meta"><span class="v5-tag v5-ct" data-content-type="practical-guide">实操指南</span><span>文章 · 进阶</span><span>TVCN 编辑部</span><span>最后核对 2026-12-16</span></div></header>
-<nav class="article-toc" aria-label="本文目录" data-collapsed="false"><div class="toc-head"><span class="toc-label">本文目录</span><div class="toc-tools" role="group" aria-label="阅读设置"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="缩小字号">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="默认字号">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="放大字号">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">收起目录</button></div></div><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">深读：边界条件与复核</a></li><li><a href="#section-9">验收</a></li><li><a href="#section-10">同站延伸</a></li></ol></nav>
+<nav class="article-toc" aria-label="本文目录" data-collapsed="false"><div class="toc-head"><span class="toc-label">本文目录</span><div class="toc-tools" role="group" aria-label="阅读设置"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="缩小字号">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="默认字号">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="放大字号">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">收起目录</button></div></div><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">怎么选</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">验收</a></li><li><a href="#section-9">同站延伸</a></li></ol></nav>
 <article class="article-body"><!-- DEEP_DIVE_START -->
-<p>任务：围绕“多机位同步：用 1 段拍手声对齐 4 台素材的 3 步”，多机位同步 3 步：统一帧率与采样率、拍手帧对齐音轨、30 秒抽查 4 路误差 ≤1 帧。 读完能按 4 步执行并用一个数值算例复算结果。</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">图解</h2>
 <figure data-media-id="post-multicam-sync-sample-core" class="article-diagram" data-image-nature="editorial-illustration">
@@ -68,8 +67,7 @@
 <!-- DIAGRAM_END -->
 <figure data-media-id="post-post-multicam-sync-sample-deep-check" class="article-diagram" data-image-nature="editorial-illustration">
 <img src="../../assets/notes/post-post-multicam-sync-sample-check-zh.svg" width="1280" height="720" alt="多机位同步：用 1 段拍手声对齐 4 台素材的 3 步 开工前三步现场核对示意图" loading="lazy" decoding="async">
-<figcaption>开工前对照这三步现场核对：统一规格；找拍手帧。任一项对不上就先返工，不靠印象放行。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
-</figure>
+<figcaption><span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption></figure>
 <h2 id="section-2">先看结论</h2>
 <p>结论：多机位同步 3 步：统一帧率与采样率、拍手帧对齐音轨、30 秒抽查 4 路误差 ≤1 帧。</p>
 <h2 id="section-3">适用条件</h2>
@@ -79,7 +77,6 @@
 </thead>
 <tbody>
 <tr><td>多机位同步：用 1 段拍手声对齐 4 台素材的 3 步相关的实际制作任务</td><td>按本页 4 步执行，并用 1 个数值算例复算</td><td>超出本页范围的法律意见或设备维修</td></tr>
-<tr><td>已有基础素材或可测场景</td><td>按示例口径记录输入、计算与复测结果</td><td>没有原始参数且无法复测的项目</td></tr>
 </tbody>
 </table></div>
 <h2 id="section-4">怎么做</h2>
@@ -91,39 +88,34 @@
 </ol>
 <a href="../../assets/templates/post-multicam-sync-sample-record.zh.md" download>下载本页记录模板（Markdown）</a>
 <h2 id="section-5">完整例子</h2>
-<p>条件：4 台机器、25fps、48kHz、成片 20 分钟。复算：25fps 1 帧 = 0.04 秒；4 路音频对齐后抽查 30 秒，每秒 25 帧共 750 帧；若 1 路延迟 1 帧为 0.04 秒，口型可辨但不超 1 帧仍可用。复测：逐路看拍手帧与 15 分钟处口型，误差均 ≤1 帧才算锁定。</p>
-<h2 id="section-6">决策表</h2>
+<p>设定：4 台机器、25fps、48kHz、成片 20 分钟。复算：25fps 1 帧 = 0.04 秒；4 路音频对齐后抽查 30 秒，每秒 25 帧共 750 帧；若 1 路延迟 1 帧为 0.04 秒，口型可辨但不超 1 帧仍可用。复测：逐路看拍手帧与 15 分钟处口型，误差均 ≤1 帧才算锁定。</p>
+<h2 id="section-6">怎么选</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">现场情况</th><th scope="col">优先动作</th><th scope="col">验证方式</th></tr>
 </thead>
 <tbody>
-<tr><td>多机位同步：用 1 段拍手声对齐 4 台素材的 3 步第1步：统一规格出现偏差</td><td>停在第1步核对输入与记录，再决定是否继续</td><td>按第1步“统一规格”重做并留下 1 条可复算结果</td></tr>
-<tr><td>多机位同步：用 1 段拍手声对齐 4 台素材的 3 步第2步：找拍手帧出现偏差</td><td>停在第2步核对输入与记录，再决定是否继续</td><td>按第2步“找拍手帧”重做并留下 1 条可复算结果</td></tr>
-<tr><td>多机位同步：用 1 段拍手声对齐 4 台素材的 3 步第3步：视频对帧出现偏差</td><td>停在第3步核对输入与记录，再决定是否继续</td><td>按第3步“视频对帧”重做并留下 1 条可复算结果</td></tr>
-<tr><td>多机位同步：用 1 段拍手声对齐 4 台素材的 3 步第4步：抽查与锁定出现偏差</td><td>停在第4步核对输入与记录，再决定是否继续</td><td>按第4步“抽查与锁定”重做并留下 1 条可复算结果</td></tr>
+<tr><td>「统一规格」这一步没有达到记录要求</td><td>先停下核对「统一规格」的输入与记录，确认问题来源后再继续</td><td>重做「统一规格」并留下 1 条可复算结果</td></tr>
+<tr><td>「找拍手帧」这一步没有达到记录要求</td><td>先停下核对「找拍手帧」的输入与记录，确认问题来源后再继续</td><td>重做「找拍手帧」并留下 1 条可复算结果</td></tr>
+<tr><td>「视频对帧」这一步没有达到记录要求</td><td>先停下核对「视频对帧」的输入与记录，确认问题来源后再继续</td><td>重做「视频对帧」并留下 1 条可复算结果</td></tr>
+<tr><td>「抽查与锁定」这一步没有达到记录要求</td><td>先停下核对「抽查与锁定」的输入与记录，确认问题来源后再继续</td><td>重做「抽查与锁定」并留下 1 条可复算结果</td></tr>
 </tbody>
 </table></div>
 <h2 id="section-7">失败与修复</h2>
 <ul>
-<li>症状：统一规格没有留下可核对记录；原因：跳过了第1步的输入与口径确认；修复：回到第1步重做，补 1 个输入、1 次计算与 1 次复测。</li>
-<li>症状：找拍手帧没有留下可核对记录；原因：跳过了第2步的输入与口径确认；修复：回到第2步重做，补 1 个输入、1 次计算与 1 次复测。</li>
-<li>症状：视频对帧没有留下可核对记录；原因：跳过了第3步的输入与口径确认；修复：回到第3步重做，补 1 个输入、1 次计算与 1 次复测。</li>
+<li>「统一规格」没有留下可核对的输入、结果或复测记录：通常是为了赶进度跳过该步的确认；回到「统一规格」按步骤重做，把 1 个输入、1 次计算和 1 次复测补齐，再往下走。</li>
+<li>「找拍手帧」没有留下可核对的输入、结果或复测记录：通常是为了赶进度跳过该步的确认；回到「找拍手帧」按步骤重做，把 1 个输入、1 次计算和 1 次复测补齐，再往下走。</li>
+<li>「视频对帧」没有留下可核对的输入、结果或复测记录：通常是为了赶进度跳过该步的确认；回到「视频对帧」按步骤重做，把 1 个输入、1 次计算和 1 次复测补齐，再往下走。</li>
 </ul>
-<h2 id="section-8">深读：边界条件与复核</h2>
-<p>决策表第一行给的情形是“多机位同步：用 1 段拍手声对齐 4 台素材的 3 步第1步：统一规格出现偏差”，优先动作是“停在第1步核对输入与记录，再决定是否继续”，验证时看“按第1步“统一规格”重做并留下 1 条可复算结果”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。</p>
-<p>本页列出的典型失败是“跳过第一步的输入与口径确认，直接进入执行”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“第1步完成：统一规格：确认 4 台机器帧率一致、录音采样率一致，如 25fps、48kHz，不统一先转码或改设置。”作为第一项，配合“统一规格：确认 4 台机器帧率一致、录音采样率一致，如 25fps、48kHz，不统一先转码或改设置。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。</p>
-<h2 id="section-9">验收</h2>
+<h2 id="section-8">验收</h2>
 <ul>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>第1步完成：统一规格：确认 4 台机器帧率一致、录音采样率一致，如 25fps、48kHz，不统一先转码或改设置。</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>第2步完成：找拍手帧：把 4 路音轨放大到波形，找同一次拍手的起音峰值，把 4 路音频对齐到同一帧。</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>第3步完成：视频对帧：以宽景机位为基准，把其余 3 路视频按拍手画面帧对齐，差 1 帧就用帧偏移修正。</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>第4步完成：抽查与锁定：跳到开场后 15 分钟处看 30 秒口型，4 路误差不超过 1 帧后锁定同步并导出多机位序列。</span></label></li>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>按示例复算 1 次并复测 1 次，结果落在设定误差内</span></label></li>
 </ul>
-<h2 id="section-10">同站延伸</h2>
+<h2 id="section-9">同站延伸</h2>
 <a href="../../article/post-audio-repair-denoise/">降噪别过头：保留人声的 3 个参数上限</a> · <a href="../../article/post-deliver-ffmpeg-check/">交付前技术检查：用 4 个参数查成片有没有坏</a>
-<p>延伸阅读：<a href="https://learn.tvcn.org/article/rough-cut/">粗剪</a> · <a href="https://learn.tvcn.org/article/color/">调色</a></p>
 <figure class="article-photo" data-media-id="photo-post-coach-house-control-room-53720408036" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="../../assets/media/derived/photo-post-coach-house-control-room-53720408036-400.webp 640w, ../../assets/media/derived/photo-post-coach-house-control-room-53720408036-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="../../assets/media/derived/photo-post-coach-house-control-room-53720408036-800.webp" alt="多机位同步：用 1 段拍手声对齐 4 台素材的 3 步 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="792" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：多机位同步：用 1 段拍手声对齐 4 台素材的 3 步。 <span class="media-credit">摄影：Steve Knight from Halstead, United Kingdom · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -132,7 +124,7 @@
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">来源说明 / Sources</p><span class="mono">无外部引用</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
-<p>经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。</p>
+<p>关于《多机位同步：用 1 段拍手声对齐 4 台素材的 3 步》，这是 TVCN 编辑部基于制作经验整理的页面，不是受控实测或行业标准。数字只当起点，请先按自己的设备条件实测一次。</p>
 </aside>
 
 <div class="related"><a href="../../article/rough-cut/">粗剪：先让片子成立</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../article/color/">调色：先统一，再风格</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../article/loudness/">响度：平台目标与真峰值</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></div>

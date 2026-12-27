@@ -56,9 +56,8 @@
   <span class="v5-lesson-tools"><a href="https://learn.tvcn.org/article/davinci-node/">🧰 达芬奇节点：节点不是滤镜</a><a href="https://learn.tvcn.org/article/nle-compare/">🧰 剪辑软件怎么选：项目先定</a><a href="https://learn.tvcn.org/article/tool-proxy-workflow-check/">🧰 代理流程检查工具：5 项确认不掉素材</a><a href="https://learn.tvcn.org/article/tool-sound-deliver-check/">🧰 声音交付检查工具：3 条音轨与 3 个指标</a></span>
 </div>
 <header class="article-hero"><p class="eyebrow">剪辑与后期 / 文章</p><h1>HDR：先有 HDR 的素材和监看</h1><p class="article-deck">HDR 不是把 SDR 拉亮；拍摄、监看、交付都得真的支持 HDR。</p><div class="article-meta"><span class="v5-tag v5-ct" data-content-type="practical-guide">实操指南</span><span>文章 · 专业进阶</span><span>TVCN 后期组</span><span>最后核对 2026-11-29</span></div></header>
-<nav class="article-toc" aria-label="本文目录" data-collapsed="false"><div class="toc-head"><span class="toc-label">本文目录</span><div class="toc-tools" role="group" aria-label="阅读设置"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="缩小字号">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="默认字号">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="放大字号">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">收起目录</button></div></div><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">可复用产出</a></li><li><a href="#section-9">深读：边界条件与复核</a></li><li><a href="#section-10">验收</a></li><li><a href="#section-11">延伸</a></li><li><a href="#section-12">参考与延伸阅读</a></li></ol></nav>
-<article class="article-body"><!-- DEEP_DIVE_START -->
-<p>HDR 不是把暗部无限拉亮，而是保留从窗到暗角的信息。曝光时让高光刚好不贴顶，用假色或波形确认；暗部留噪声空间，后期再决定压多少。</p>
+<nav class="article-toc" aria-label="本文目录" data-collapsed="false"><div class="toc-head"><span class="toc-label">本文目录</span><div class="toc-tools" role="group" aria-label="阅读设置"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="缩小字号">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="默认字号">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="放大字号">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">收起目录</button></div></div><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">HDR 先保高光，再谈“亮”</a></li><li><a href="#section-4">HDR 先有监看，再谈交付</a></li><li><a href="#section-5">适用范围与边界</a></li><li><a href="#section-6">操作步骤</a></li><li><a href="#section-7">常见错误</a></li><li><a href="#section-8">完整例子</a></li><li><a href="#section-9">可复用产出</a></li><li><a href="#section-10">验收</a></li><li><a href="#section-11">参考与延伸阅读</a></li></ol></nav>
+<article class="article-body"><p>HDR 不是把暗部无限拉亮，而是保留从窗到暗角的信息。曝光时让高光刚好不贴顶，用假色或波形确认；暗部留噪声空间，后期再决定压多少。</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">图解</h2>
 <figure data-media-id="hdr-core" class="article-diagram" data-image-nature="editorial-illustration">
@@ -68,88 +67,46 @@
 <!-- DIAGRAM_END -->
 <figure data-media-id="post-hdr-deep-check" class="article-diagram" data-image-nature="editorial-illustration">
 <img src="../../assets/notes/post-hdr-check-zh.svg" width="1280" height="720" alt="HDR：先有 HDR 的素材和监看 开工前三步现场核对示意图" loading="lazy" decoding="async">
-<figcaption>开工前对照这三步现场核对：确认监看支持 HDR；交付 HDR10 或 HLG 时。任一项对不上就先返工，不靠印象放行。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
-</figure>
+<figcaption><span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption></figure>
 <h2 id="section-2">先看结论</h2>
-<p>任务：交付前用目标屏幕看一遍：HDR 母版在普通屏上可能发灰</p>
-<p>结论：HDR 不是把 SDR 拉亮；拍摄、监看、交付都得真的支持 HDR。</p>
-<p><strong>HDR 先保高光，再谈“亮”</strong></p>
+<p><strong>HDR 不是把 SDR 拉亮；拍摄、监看、交付都得真的支持 HDR。</strong></p>
+<h2 id="section-3">HDR 先保高光，再谈“亮”</h2>
 <p>交付前用目标屏幕看一遍：HDR 母版在普通屏上可能发灰，需要单独做 SDR 版本，不要一版通投。</p>
-<p><strong>HDR 先有监看，再谈交付</strong></p>
+<h2 id="section-4">HDR 先有监看，再谈交付</h2>
 <p>没有 HDR 监视器就做 HDR，等于闭眼调色。先确认监看链路：摄影机 log → HDR 监视器 → 交付 PQ/HLG；任何一段是 SDR，都只能做“猜”。</p>
 <ol><li>监看亮度按交付标准设置，不要用电视默认“鲜艳”模式；环境光保持低。 </li><li>先在 PQ 里调高光，再做 SDR trim；不要用 SDR 版本反推 HDR。</li><li>交付前在普通 SDR 电视上看一遍，确认高光不刺眼、暗部不死黑。</li></ol>
 <p>验收：HDR 和 SDR 两版都看，肤色一致、高光有细节；只有一版能看，说明转换不是可逆的。</p>
-<h2 id="section-3">适用条件</h2>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">输入/条件</th><th scope="col">从哪里确认</th><th scope="col">不适用或常见错误</th></tr>
-</thead>
-<tbody>
-<tr><td>核心用途</td><td>摘要与现场说明：先确认监看支持 HDR、素材有 10-bit 和 Log；交付 HDR10 或 HLG 时单独做一版，不要从 SDR 拉</td><td>HDR 不是风格滤镜。没有 HDR 屏幕和正确元数据，观众看到的可能比 SDR 更差；先确认交付链，再决定拍不拍</td></tr>
-<tr><td>现场条件</td><td>现场做法：确认监看支持 HDR，素材有 10-bit 和 Log</td><td>别把 SDR 拉亮当 HDR；高光是假的，暗部也没有信息</td></tr>
-<tr><td>来源边界</td><td>文末来源块与原始链接</td><td>经验说明只覆盖所列条件，不替代实测</td></tr>
-</tbody>
-</table></div>
+<h2 id="section-5">适用范围与边界</h2>
 <p>HDR 不是风格滤镜。没有 HDR 屏幕和正确元数据，观众看到的可能比 SDR 更差；先确认交付链，再决定拍不拍。</p>
-<h2 id="section-4">怎么做</h2>
-<p>先确认监看支持 HDR、素材有 10-bit 和 Log；交付 HDR10 或 HLG 时单独做一版，不要从 SDR 拉。</p>
+<ul><li>别把 SDR 拉亮当 HDR；高光是假的，暗部也没有信息</li></ul>
+<h2 id="section-6">操作步骤</h2>
 <ol><li>确认监看支持 HDR，素材有 10-bit 和 Log。</li><li>交付 HDR10 或 HLG 时单独做一版。</li><li>不要从 SDR 版本拉亮，保留 HDR 的高光和暗部。</li></ol>
-<h2 id="section-5">完整例子</h2>
-<p>条件：HDR 不是把 SDR 拉亮；</p>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">步骤</th><th scope="col">操作</th><th scope="col">可观察结果</th></tr>
-</thead>
-<tbody>
-<tr><td>1</td><td>确认监看支持 HDR，素材有 10-bit 和 Log</td><td>素材是 10-bit Log，监看链路真的支持 HDR。</td></tr>
-<tr><td>2</td><td>交付 HDR10 或 HLG 时单独做一版</td><td>HDR 版是单独做的，不是从 SDR 拉亮。</td></tr>
-<tr><td>3</td><td>不要从 SDR 版本拉亮，保留 HDR 的高光和暗部</td><td>HDR 和 SDR 两版都看一遍，高光与暗部都能各自成立</td></tr>
-</tbody>
-</table></div>
-<p>复算：素材是 10-bit Log，HDR10 与 HLG 2 个版本各自单独做，SDR 1 版不从它拉亮；2 版各看 1 遍，高光与暗部都成立才通过。</p>
-<h2 id="section-6">决策表</h2>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">现场情况</th><th scope="col">优先动作</th><th scope="col">替代动作</th><th scope="col">验证方法</th></tr>
-</thead>
-<tbody>
-<tr><td>HDR 不是风格滤镜</td><td>确认监看支持 HDR，素材有 10-bit 和 Log。</td><td>交付 HDR10 或 HLG 时单独做一版。</td><td>素材是 10-bit Log，监看链路真的支持 HDR。</td></tr>
-<tr><td>别把 SDR 拉亮当 HDR</td><td>不要从 SDR 版本拉亮，保留 HDR 的高光和暗部。</td><td>只做到“素材是 10-bit Log</td><td>HDR 版是单独做的，不是从 SDR 拉亮。</td></tr>
-<tr><td>HDR 不是把 SDR 拉亮；</td><td>交付前用目标屏幕看一遍：HDR 母版在普通屏上可能发灰</td><td>别把 SDR 拉亮当 HDR</td><td>HDR 和 SDR 两版都看一遍，高光与暗部都能各自成立</td></tr>
-</tbody>
-</table></div>
-<h2 id="section-7">失败与修复</h2>
-<p>别把 SDR 拉亮当 HDR；高光是假的，暗部也没有信息。</p>
-<p>下面任一条出现，先停，不要靠后期补：</p><ul><li><strong>1.</strong> 只做到“素材是 10-bit Log，监看链路真的支持 HDR”的形式，换一个机位或场景就重现不了。</li><li><strong>2.</strong> 把“HDR 版是单独做的，不是从 SDR 拉亮”留到后期或口头解释，现场没有留下能复查的记录。</li><li><strong>3.</strong> 别把 SDR 拉亮当 HDR；高光是假的，暗部也没有信息。</li></ul>
-<h2 id="section-8">可复用产出</h2>
+<h2 id="section-7">常见错误</h2>
+<p>若「素材是 10-bit Log，监看链路真的支持 HDR」没过关，别急着交付。先修正问题，再重做这一步；失败留到后期只会更贵。</p>
+<h2 id="section-8">完整例子</h2>
+<p>教学假设：10 秒日落城市。拍摄用 10-bit Log 并开着 HDR 监看；单独导出一版 HLG 或 HDR10，从原始素材调而不是把 SDR 拉亮；在真 HDR 屏上确认云层高光和招牌暗部同时可见，再交付。</p>
+<h2 id="section-9">可复用产出</h2>
 <a href="../../assets/templates/hdr-record.zh.md" download>下载HDR：先有 HDR 的素材和监看工作记录模板（Markdown）</a>
-<p>模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。</p>
-<h2 id="section-9">深读：边界条件与复核</h2>
-<p>决策表第一行给的情形是“HDR 不是风格滤镜”，优先动作是“确认监看支持 HDR，素材有 10-bit 和 Log。”，验证时看“素材是 10-bit Log，监看链路真的支持 HDR。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。</p>
-<p>本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“确认监看支持 HDR，素材有 10-bit 和 Log。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。</p>
 <h2 id="section-10">验收</h2>
-<p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 素材是 10-bit Log，监看链路真的支持 HDR。</li><li><strong>2.</strong> HDR 版是单独做的，不是从 SDR 拉亮。</li><li><strong>3.</strong> HDR 和 SDR 两版都看一遍，高光与暗部都能各自成立。</li></ul>
-<ul><li>素材是 10-bit Log，监看链路真的支持 HDR。</li><li>HDR 版是单独做的，不是从 SDR 拉亮。</li><li>HDR 和 SDR 两版都看一遍，高光与暗部都能各自成立。</li></ul>
-<h2 id="section-11">延伸</h2>
-<p><strong>10 分钟练习：</strong>拿一段 30 秒素材做 A/B，只改“确认监看支持 HDR，素材有 10-bit 和 Log”；记下一个时间码和一处差异，再决定是否保留。</p>
-<figure class="article-photo" data-media-id="photo-post-video-production-workers-in-studio-studying-bank-of" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="../../assets/media/derived/photo-post-video-production-workers-in-studio-studying-bank-of-400.webp 640w, ../../assets/media/derived/photo-post-video-production-workers-in-studio-studying-bank-of-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="../../assets/media/derived/photo-post-video-production-workers-in-studio-studying-bank-of-800.webp" alt="HDR：先有 HDR 的素材和监看 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="867" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：HDR：先有 HDR 的素材和监看。 <span class="media-credit">摄影：Ryan Hagerty · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
-<figure class="article-photo" data-media-id="photo-post-general-cargo-ship-che-imo-9375290-maneuvering-a" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="../../assets/media/derived/photo-post-general-cargo-ship-che-imo-9375290-maneuvering-a-400.webp 640w, ../../assets/media/derived/photo-post-general-cargo-ship-che-imo-9375290-maneuvering-a-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="../../assets/media/derived/photo-post-general-cargo-ship-che-imo-9375290-maneuvering-a-800.webp" alt="HDR：先有 HDR 的素材和监看 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：HDR：先有 HDR 的素材和监看。 <span class="media-credit">摄影：DmitTrix · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure></article>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">检查项</th><th scope="col">合格信号</th><th scope="col">记录</th></tr>
+</thead>
+<tbody>
+<tr><td>检查 1</td><td>素材是 10-bit Log，监看链路真的支持 HDR。</td><td>通过/不通过，记日期</td></tr>
+<tr><td>检查 2</td><td>HDR 版是单独做的，不是从 SDR 拉亮。</td><td>通过/不通过，记日期</td></tr>
+<tr><td>检查 3</td><td>HDR 和 SDR 两版都看一遍，高光与暗部都能各自成立。</td><td>通过/不通过，记日期</td></tr>
+</tbody>
+</table></div></article>
 <aside class="article-credit"><div class="article-credit-head"><p class="eyebrow">作者与编写说明</p><span class="mono">2026-11-29</span></div><div class="article-credit-grid"><div><b>作者</b><p>TVCN 后期组</p></div><div><b>性质</b><p>TVCN 编辑内容；公开来源用于核对术语、规范与方法边界，具体条款以来源页现行版本为准。</p></div><div><b>限制</b><p>方法与参数以页内来源块和原页为准；条件变化时请按验收清单复测。</p></div></div></aside>
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源说明 / Sources</p><span class="mono">公开来源与现场复核</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
-<p>上游读 <a href="https://his.tvcn.org/article/data-security/">素材安全：客户隐私与泄露</a>，下游读 <a href="https://learn.tvcn.org/article/deep-live-stream-chain/">直播链：无线、监看、时码</a>，横向读 <a href="https://learn.tvcn.org/article/lut/">LUT：起点不是终点</a>。</p>
-<h2 id="section-12">参考与延伸阅读</h2>
+<h2 id="section-11">参考与延伸阅读</h2>
 <ul>
-<li>[S24] <a href="https://acescentral.com/" target="_blank" rel="noopener">ACESCentral：ACES 色彩规范</a> — 2026-11-26 访问。用于核对「HDR 先保高光，再谈“亮”」一节的术语/方法/规则（ACES 色彩规范，不是调色教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · <a href="https://web.archive.org/web/20261210132759/https://acescentral.com/" target="_blank" rel="noopener">存档快照</a></li>
+<li>[S24] <a href="https://nofilmschool.com/how-start-video-production-company" target="_blank" rel="noopener">No Film School：如何起步一家视频制作公司</a> — 2026-11-26 访问。用于核对「HDR 先保高光，再谈“亮”」一节的术语/方法/规则（ACES 色彩规范，不是调色教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。</li>
 <li>[S25] <a href="https://www.itu.int/rec/R-REC-BT.709/en" target="_blank" rel="noopener">ITU-R BT.709</a> — 2026-11-26 访问。用于核对「HDR 先有监看，再谈交付」一节的术语/方法/规则（BT.709 高清电视参数，不是现场曝光建议）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · <a href="https://web.archive.org/web/20261210224903/https://www.itu.int/rec/R-REC-BT.709/en" target="_blank" rel="noopener">存档快照</a></li>
-<li>[S30] <a href="https://www.blackmagicdesign.com/products/davinciresolve" target="_blank" rel="noopener">DaVinci Resolve：官方文档</a> — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Resolve 官方产品/文档入口，不是第三方教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · <a href="https://web.archive.org/web/20261215135509/https://www.blackmagicdesign.com/products/davinciresolve" target="_blank" rel="noopener">存档快照</a></li>
+<li>[S30] <a href="https://www.blackmagicdesign.com/products/davinciresolve" target="_blank" rel="noopener">DaVinci Resolve：官方文档</a> — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（Resolve 官方产品/文档入口，不是第三方教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · <a href="https://web.archive.org/web/20261215135509/https://www.blackmagicdesign.com/products/davinciresolve" target="_blank" rel="noopener">存档快照</a></li>
 </ul>
 </aside>
 

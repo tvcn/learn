@@ -56,9 +56,8 @@
   <span class="v5-lesson-tools"><a href="https://learn.tvcn.org/article/animation-software/">🧰 动画软件：2D、3D、定格</a><a href="https://learn.tvcn.org/article/template-animatic-sheet/">🧰 动画样片表：6 镜节奏检查模板</a><a href="https://learn.tvcn.org/article/template-mg-storyboard/">🧰 MG 动态分镜表：3 场景 4 图层模板</a><a href="https://learn.tvcn.org/article/template-rig-checklist/">🧰 绑定交付检查表：3 条骨骼链测试模板</a></span>
 </div>
 <header class="article-hero"><p class="eyebrow">动画 / 文章</p><h1>绑定交接：把“能拉”做成“能交”</h1><p class="article-deck">绑定交付不是骨骼能动能拉，而是极限姿势、命名和权重都能被下一位接住。</p><div class="article-meta"><span class="v5-tag v5-ct" data-content-type="practical-guide">实操指南</span><span>文章 · 专业进阶</span><span>TVCN 编辑部</span><span>最后核对 2026-11-28</span></div></header>
-<nav class="article-toc" aria-label="本文目录" data-collapsed="false"><div class="toc-head"><span class="toc-label">本文目录</span><div class="toc-tools" role="group" aria-label="阅读设置"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="缩小字号">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="默认字号">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="放大字号">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">收起目录</button></div></div><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">验收清单</a></li><li><a href="#section-9">可复用产出</a></li><li><a href="#section-10">边界</a></li><li><a href="#section-11">参考与延伸阅读</a></li></ol></nav>
+<nav class="article-toc" aria-label="本文目录" data-collapsed="false"><div class="toc-head"><span class="toc-label">本文目录</span><div class="toc-tools" role="group" aria-label="阅读设置"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="缩小字号">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="默认字号">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="放大字号">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">收起目录</button></div></div><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用范围与边界</a></li><li><a href="#section-4">操作步骤</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">失败与修复</a></li><li><a href="#section-7">验收清单</a></li><li><a href="#section-8">可复用产出</a></li><li><a href="#section-9">参考与延伸阅读</a></li></ol></nav>
 <article class="article-body"><p>绑定交付不是骨骼能动能拉，而是极限姿势、命名和权重都能被下一位接住。 本页把「绑定：让关节能转」「人偶骨架：能站住才能演」「资产交接：命名、版本、缓存」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
-<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2 id="section-1">图解</h2>
 <figure class="article-diagram" data-media-id="deep-rig-handoff-core" data-image-nature="editorial-illustration">
@@ -71,33 +70,14 @@
 </figure>
 <!-- DIAGRAM_END -->
 <h2 id="section-2">先看结论</h2>
-<p>任务：在一次工作会话里把关节绑定、静态站姿和资产版本接成闭环，交出一张写有肩肘膝极限帧、权重版本和 10 帧测试的记录。</p>
-<p>结论：肩、肘、膝 3 个关节能转到极限且网格不塌陷；塌陷先调权重，不加骨骼遮住；10 帧旋转回放皮肤不撕裂。交付时骨架截图、权重版本号和 10 帧测试必须一起给出。</p>
-<h2 id="section-3">适用条件</h2>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">输入/条件</th><th scope="col">从哪里确认</th><th scope="col">不适用或常见错误</th></tr>
-</thead>
-<tbody>
-<tr><td>「绑定：让关节能转」的输入</td><td>对应单页、素材清单与现场记录</td><td>别用加骨骼解决塌陷；权重没调对，骨头越多越乱</td></tr>
-<tr><td>「人偶骨架：能站住才能演」的中间结果</td><td>对应单页、样片或工程文件</td><td>别让骨架软；拍十帧就会塌</td></tr>
-<tr><td>「资产交接：命名、版本、缓存」的交接判据</td><td>对应单页与第三次复核</td><td>别把资产放在个人桌面；下一个人找不到</td></tr>
-<tr><td>记录与回放</td><td>同一份记录表、同一组条件</td><td>只记结论不记条件，下一个人无法复做</td></tr>
-<tr><td>时间与设备</td><td>通告单、设备清单或工程版本</td><td>同时改两处，结果无法归因</td></tr>
-</tbody>
-</table></div>
-<p>本页适合已经掌握三个单页、需要在限定时间内把它们接成可交付结果的创作者。它不替代系统训练，也不把某一种工具流程当成唯一答案。</p>
-<h2 id="section-4">怎么做</h2>
-<ol>
-<li>肩、肘、膝 3 个关节各转到极限，各截 1 帧检查网格轮廓。</li>
-<li>在塌陷处只调权重 1 处，骨架数量保持原样。</li>
-<li>锁静态骨架，做 10 帧站立回放，看脚底配重和高度。</li>
-<li>走 3 步，逐帧找到第 1 个夹面关节，只改那 1 处。</li>
-<li>做 10 帧旋转回放，标出撕裂首帧；同一姿势拍 10 帧看位置漂移。</li>
-<li>附骨架截图、权重版本号和 10 帧测试，请对方按版本号取 1 份复现。</li>
-</ol>
+<p><strong>肩、肘、膝 3 个关节能转到极限且网格不塌陷；塌陷先调权重，不加骨骼遮住；10 帧旋转回放皮肤不撕裂。交付时骨架截图、权重版本号和 10 帧测试必须一起给出。</strong></p>
+<p>在一次工作会话里把关节绑定、静态站姿和资产版本接成闭环，交出一张写有肩肘膝极限帧、权重版本和 10 帧测试的记录。</p>
+<h2 id="section-3">适用范围与边界</h2>
+<ul><li>别用加骨骼解决塌陷；权重没调对，骨头越多越乱</li><li>别让骨架软；拍十帧就会塌</li><li>别把资产放在个人桌面；下一个人找不到</li></ul>
+<h2 id="section-4">操作步骤</h2>
+<ol><li>肩、肘、膝 3 个关节各转到极限，各截 1 帧检查网格轮廓。</li><li>在塌陷处只调权重 1 处，骨架数量保持原样。</li><li>锁静态骨架，做 10 帧站立回放，看脚底配重和高度。</li><li>走 3 步，逐帧找到第 1 个夹面关节，只改那 1 处。</li><li>做 10 帧旋转回放，标出撕裂首帧；同一姿势拍 10 帧看位置漂移。</li><li>附骨架截图、权重版本号和 10 帧测试，请对方按版本号取 1 份复现。</li></ol>
 <h2 id="section-5">完整例子</h2>
-<p>条件：TVCN 编写的演练，不是客户案例或实测。3 个关节各取 1 张极限帧，站立与旋转各 10 帧，走 3 步逐帧检查夹面，权重只留 1 个版本号。</p>
+<p>设定：TVCN 编写的演练，不是客户案例或实测。3 个关节各取 1 张极限帧，站立与旋转各 10 帧，走 3 步逐帧检查夹面，权重只留 1 个版本号。</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">步骤</th><th scope="col">输入与动作</th><th scope="col">可观察结果</th></tr>
@@ -112,21 +92,7 @@
 </tbody>
 </table></div>
 <p>失败对照：第 2 步若加了 1 根骨骼塌陷还在，回到「先调权重」这条判据，减回原骨架后只改塌陷处的 1 组权重再测 10 帧。不要用更多骨骼盖住权重问题，换人按版本号取工程时会发现骨架对不上。</p>
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 3、1、10、3、1、1 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-<h2 id="section-6">决策表</h2>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">现场情况</th><th scope="col">优先动作</th><th scope="col">替代动作</th><th scope="col">验证方法</th></tr>
-</thead>
-<tbody>
-<tr><td>关节转到极限时网格塌陷，第一反应是加骨骼</td><td>先改塌陷处的权重，只保留原骨架数量</td><td>退回上一版权重，只调一个关节作对照</td><td>肩、肘、膝转到极限时网格轮廓不破</td></tr>
-<tr><td>骨架偏软，站十帧就开始塌</td><td>先在静态姿势锁骨架，再看表演</td><td>只做十帧站立回放，不加动作</td><td>十帧内站姿高度不变，骨架不弯</td></tr>
-<tr><td>十帧旋转时皮肤出现撕裂或夹面</td><td>找到第一帧出现夹面的关节，只改那一处权重</td><td>放慢到逐帧检查，定位接缝</td><td>旋转回放中皮肤边界连续，没有突然的折叠</td></tr>
-<tr><td>接手者打开工程后权重版本对不上</td><td>把骨架截图、权重版本和十帧测试一并交付</td><td>让对方只按版本号取文件</td><td>对方打开同一版本就能复现十帧回放</td></tr>
-</tbody>
-</table></div>
-<h2 id="section-7">失败与修复</h2>
+<h2 id="section-6">失败与修复</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">现象</th><th scope="col">真正原因</th><th scope="col">修复动作</th></tr>
@@ -138,7 +104,7 @@
 <tr><td>接手者权重版本对不上</td><td>交付只有成片，没有版本和骨架截图</td><td>附版本号、骨架截图与十帧测试</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-8">验收清单</h2>
+<h2 id="section-7">验收清单</h2>
 <ul>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>肩、肘、膝 3 个关节可转到极限，3 张帧图网格不塌陷</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>塌陷处先调权重，骨架数量 0 增加</span></label></li>
@@ -147,9 +113,8 @@
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>骨架截图、权重版本号和 10 帧测试一并交付</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>对方按版本号取 1 份即可复现；失败版与原因各有存档。</span></label></li>
 </ul>
-<h2 id="section-9">可复用产出</h2>
+<h2 id="section-8">可复用产出</h2>
 <a href="../../assets/templates/deep-rig-handoff-record.zh.md" download>下载绑定交接记录模板（Markdown）</a> 模板包含本页专属字段：肩肘膝 3 个极限帧、塌陷处 1 组权重调整、10 帧站立与旋转回放、3 步夹面检查、同姿势 10 帧漂移量、1 个权重版本号。每份只记录可观察事实，不用「顺」「不像」这类无法复核的结论。
-<h2 id="section-10">边界</h2>
 <figure class="article-photo" data-media-id="photo-animation-gait-laboratory" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="../../assets/media/derived/photo-animation-gait-laboratory-400.webp 640w, ../../assets/media/derived/photo-animation-gait-laboratory-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="../../assets/media/derived/photo-animation-gait-laboratory-800.webp" alt="绑定交接：把“能拉”做成“能交” 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：绑定交接：把“能拉”做成“能交”。 <span class="media-credit">摄影：D. Gordon E. Robertson · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -162,11 +127,10 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源说明 / Sources</p><span class="mono">公开来源与现场复核</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
-<p>上游读 <a href="https://learn.tvcn.org/article/deep-scene-stitch/">场景缝合：转场、插入、看板</a>，下游读 <a href="https://learn.tvcn.org/article/dit-data-handoff/">DIT 与数据交接：现场到后期的第一次交接</a>，横向读 <a href="https://learn.tvcn.org/article/deep-loop-cycle-design/">循环动作：走、跑、呼吸的一次设计</a>。</p>
-<h2 id="section-11">参考与延伸阅读</h2>
+<h2 id="section-9">参考与延伸阅读</h2>
 <ul>
-<li>[S62] <a href="https://docs.blender.org/manual/en/latest/" target="_blank" rel="noopener">Blender：官方手册</a> — 2026-11-26 访问。用于核对「问题」一节的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · <a href="https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/" target="_blank" rel="noopener">存档快照</a></li>
-<li>[S59] <a href="https://helpx.adobe.com/after-effects/user-guide.html" target="_blank" rel="noopener">Adobe：After Effects 官方指南</a> — 2026-11-26 访问。用于核对「判断」一节的术语/方法/规则（After Effects 官方指南，不是合成美学结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · <a href="https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html" target="_blank" rel="noopener">存档快照</a></li>
+<li>[S62] <a href="https://docs.blender.org/manual/en/latest/" target="_blank" rel="noopener">Blender：官方手册</a> — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · <a href="https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/" target="_blank" rel="noopener">存档快照</a></li>
+<li>[S59] <a href="https://helpx.adobe.com/after-effects/user-guide.html" target="_blank" rel="noopener">Adobe：After Effects 官方指南</a> — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（After Effects 官方指南，不是合成美学结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · <a href="https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html" target="_blank" rel="noopener">存档快照</a></li>
 </ul>
 </aside>
 

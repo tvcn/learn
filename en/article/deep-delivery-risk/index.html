@@ -48,21 +48,21 @@
 </header>
 <main id="main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
-<div class="breadcrumbs"><a href="../../../">Home</a><span>/</span><a href="../../../section/start/">Start &amp; Route</a><span>/</span><span>Delivery Risk: From Master to Client Sign-Off</span></div>
+<div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="../../../en/section/start/">Start &amp; Route</a><span>/</span><span>Delivery Risk: From Master to Client Sign-Off</span></div>
 <div class="v5-lesson-bar" data-v5-lesson>
-  <a href="../../../section/start/">← 🌱 Start &amp; Route</a>
+  <a href="../../../en/section/start/">← 🌱 Start &amp; Route</a>
   <span class="v5-tag">Intermediate</span>
   <span class="v5-small v5-muted">~8 min read · Article</span>
   
 </div>
 <header class="article-hero"><p class="eyebrow">Start &amp; Route / Article</p><h1>Delivery Risk: From Master to Client Sign-Off</h1><p class="article-deck">Delivery is not pressing export. It is a traceable chain from one master through platform specs and derived versions to a client receipt.</p><div class="article-meta"><span class="v5-tag v5-ct" data-content-type="practical-guide">Practical guide</span><span>Article · Intermediate</span><span>TVCN Editorial</span><span>Last verified 2026-11-29</span></div></header>
-<nav class="article-toc" aria-label="On this page" data-collapsed="false"><div class="toc-head"><span class="toc-label">On this page</span><div class="toc-tools" role="group" aria-label="Reading settings"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="Smaller text">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="Default text">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="Larger text">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">Collapse</button></div></div><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Check</a></li><li><a href="#section-9">Deep dive</a></li><li><a href="#section-10">Further reading</a></li></ol></nav>
+<nav class="article-toc" aria-label="On this page" data-collapsed="false"><div class="toc-head"><span class="toc-label">On this page</span><div class="toc-tools" role="group" aria-label="Reading settings"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="Smaller text">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="Default text">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="Larger text">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">Collapse</button></div></div><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">On location</a></li><li><a href="#section-4">What to look for</a></li><li><a href="#section-5">What to do</a></li><li><a href="#section-6">Scope and limits</a></li><li><a href="#section-7">Worked example</a></li><li><a href="#section-8">Failure and fix</a></li><li><a href="#section-9">Check</a></li><li><a href="#section-10">Deep dive</a></li><li><a href="#section-11">References and further reading</a></li></ol></nav>
 <article class="article-body"><p>The team relaxes when the cut is done; risk starts exactly there. Who holds the master, which version the platform wants, and whether "received" means approved — if any one is vague, rework lands in the last hour.</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">Diagram</h2>
 <figure class="diagram" data-media-id="deep-delivery-risk-core">
 <img src="../../../assets/notes/deep-delivery-risk-en.svg" alt="Check whether master, specs, derivatives and receipt are separate. If any link depends on chat history, delivery is not complete." loading="lazy" decoding="async" width="1000" height="500">
-<figcaption>Check whether master, specs, derivatives and receipt are separate. If any link depends on chat history, delivery is not complete.</figcaption>
+<figcaption>This figure maps Delivery Risk: From Master to Client Sign-Off in order — Lock the master: tag the only version that passed QC with date, resolution, gamut, loudness and filename; label everything else as a derivative; then Build a spec sheet: one row for platform, client and internal each, with resolution, frame rate, bitrate, gamut, safe area.</figcaption>
 </figure>
 <figure class="article-diagram" data-media-id="path-post-core" data-image-nature="editorial-illustration">
 <img src="../../../assets/notes/path-post-en.svg" width="1280" height="720" alt="Comparison diagram of Delivery Risk: From Master to Client Sign-Off and Edit, Grade & Sound." loading="lazy" decoding="async">
@@ -70,30 +70,17 @@
 </figure>
 <!-- DIAGRAM_END -->
 <h2 id="section-2">Start with the answer</h2>
-<p>Task:An eight-minute film needs four versions: landscape master, vertical 60-second cut, platform 4K and a 1080p internal copy</p>
-<p>Conclusion:Delivery is not pressing export. It is a traceable chain from one master through platform specs and derived versions to a client receipt.</p>
-<p><strong>On location</strong></p>
+<p><strong>Delivery is not pressing export. It is a traceable chain from one master through platform specs and derived versions to a client receipt.</strong></p>
+<h2 id="section-3">On location</h2>
 <p>An eight-minute film needs four versions: landscape master, vertical 60-second cut, platform 4K and a 1080p internal copy. The editor names the file `final_v3_ok.mp4` and sends it by chat; the client replies "received". Two weeks later the platform rejects the vertical safe area, and the client says they approved content, not dimensions. The team re-exports and discovers the colourist has already changed the master.</p>
-<p><strong>What to look for</strong></p>
+<h2 id="section-4">What to look for</h2>
 <ul><li><strong>The master is not unique:</strong> the project still holds `final_v4` and `final_v4_really`; nobody knows which is the delivery source.</li><li><strong>Specs live only in chat:</strong> resolution, bitrate, safe area and loudness have no sheet, so a platform rejection turns into guesswork.</li><li><strong>The receipt has no scope:</strong> the client says "received/OK" without saying whether they approved picture, dimensions, subtitles or music.</li></ul>
-<p><strong>What to do</strong></p>
+<h2 id="section-5">What to do</h2>
 <ol><li>Lock the master: tag the only version that passed QC with date, resolution, gamut, loudness and filename; label everything else as a derivative.</li><li>Build a spec sheet: one row for platform, client and internal each, with resolution, frame rate, bitrate, gamut, safe area, loudness and subtitle format.</li><li>Derive from the master, never from an old project; name each file with version, language, platform and date, for example `film_v1_zh_4k_20261126.mp4`.</li><li>Send a package manifest: files, matching specs, checksums, review link and expiry; the manifest also gets a version number.</li><li>Scope the receipt: ask the client to confirm or change picture, dimensions, subtitles, music and credit line item by item; do not accept one "OK".</li></ol>
-<h2 id="section-3">Conditions</h2>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">Input or condition</th><th scope="col">Where to confirm</th><th scope="col">Not applicable / common error</th></tr>
-</thead>
-<tbody>
-<tr><td>Core use</td><td>Summary and field note: Confirm gear, scene and accepta…</td><td>This applies to projects with a platform, a client and multiple versions. It does not replace the acceptance clause in the contract or the platform review. If the client insists on seeing it first, send a low-resolution review copy, label it as not for delivery, and include timecode and a watermark</td></tr>
-<tr><td>Field conditions</td><td>Field practice: The master is not unique: the project still holds <code>final_v4</code> and <code>final_v4_really</code></td><td>Conclusions may fail when conditions change</td></tr>
-<tr><td>Source boundary</td><td>Source block and original links</td><td>The note covers listed conditions only, not a lab test</td></tr>
-</tbody>
-</table></div>
+<h2 id="section-6">Scope and limits</h2>
 <p>This applies to projects with a platform, a client and multiple versions. It does not replace the acceptance clause in the contract or the platform review. If the client insists on seeing it first, send a low-resolution review copy, label it as not for delivery, and include timecode and a watermark.</p>
-<h2 id="section-4">Do this</h2>
-<p>The master is not unique: the project still holds <code>final_v4</code> and <code>final_v4_really</code></p>
-<h2 id="section-5">Worked example</h2>
-<p>Conditions: TVCN-authored walkthrough, not a client case or measurement. 1 unique master (tag plus date, resolution, colour space and loudness), a 3-row spec sheet (platform/client/internal), 3 derived versions, and 1 delivery manifest with a version number.</p>
+<h2 id="section-7">Worked example</h2>
+<p>Set-up: 1 unique master (tag plus date, resolution, colour space and loudness), a 3-row spec sheet (platform/client/internal), 3 derived versions, and 1 delivery manifest with a version number.</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Step</th><th scope="col">Input and action</th><th scope="col">Observable result</th></tr>
@@ -106,27 +93,13 @@
 <tr><td>5</td><td>Collect 1 scoped receipt confirming 3 items: version count, platform count and expiry</td><td>The receipt names 3 versions and 3 platforms and 0 bare &quot;received/OK&quot; replies</td></tr>
 </tbody>
 </table></div>
-<p>Failure contrast: If step 3 exports 3 versions from the old <code>final_v4</code> project, they trace to the master in 0 places. Return to step 1, keep 1 master, derive 3 files again and rebuild 1 manifest.</p>
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 3, 3, 1, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-<h2 id="section-6">Decision table</h2>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">Situation</th><th scope="col">Preferred action</th><th scope="col">Alternative</th><th scope="col">Verification</th></tr>
-</thead>
-<tbody>
-<tr><td>This applies to projects with a platform, a client and multiple versions</td><td>The master is not unique: the project still holds <code>final_v4</code> and <code>final_v4_really</code></td><td>Specs live only in chat: resolution, bitrate, safe area and loudness have no sheet, so a platform rejection turns into guesswork</td><td>There is one master tag; every other file traces back to it</td></tr>
-<tr><td>This applies to projects with a platform, a client and multiple versions</td><td>The receipt has no scope: the client says &quot;received/OK&quot; without saying whether they approved picture, dimensions, subtitles or music</td><td>Sending only a link: the link points to a folder that will be overwritten, so what the client saw yesterday is not what they download today</td><td>The spec sheet covers every delivery target and matches the actual files</td></tr>
-<tr><td>Delivery is not pressing export.</td><td>An eight-minute film needs four versions: landscape master, vertical 60-second cut, platform 4K and a 1080p internal copy</td><td>Re-uploading after rejection: if the spec sheet is not fixed first, the same error repeats on the next platform</td><td>The client receipt names each approved item, not just &quot;received&quot;.</td></tr>
-</tbody>
-</table></div>
-<h2 id="section-7">Failure and fix</h2>
+<p>What goes wrong: If step 3 exports 3 versions from the old <code>final_v4</code> project, they do not trace to the master in any checked field. Return to step 1, keep 1 master, derive 3 files again and rebuild 1 manifest.</p>
+<h2 id="section-8">Failure and fix</h2>
 <ul><li><strong>Sending only a link:</strong> the link points to a folder that will be overwritten, so what the client saw yesterday is not what they download today.</li><li><strong>Treating chat as approval:</strong> "received" becomes "approved", and there is no quotable confirmation when something fails.</li><li><strong>Re-uploading after rejection:</strong> if the spec sheet is not fixed first, the same error repeats on the next platform.</li></ul>
-<h2 id="section-8">Check</h2>
-<ul><li>There is one master tag; every other file traces back to it.</li><li>The spec sheet covers every delivery target and matches the actual files.</li><li>The client receipt names each approved item, not just "received".</li><li>The package has a manifest, checksums and an expiry.</li><li>Apply the Delivery Risk: From Master to Client Sign-Off check to one new case and write down the evidence.</li></ul>
-<!-- DEEP_DIVE_START -->
-<h2 id="section-9">Deep dive</h2>
-<p><strong>About 8 minutes.</strong> This section places the same judgement in two different conditions, then gives a counterexample and a reusable model. It does not repeat the page; it decides when to change the method.</p>
+<h2 id="section-9">Check</h2>
+<ul><li>There is one master tag; every other file traces back to it.</li><li>The spec sheet covers every delivery target and matches the actual files.</li><li>The client receipt names each approved item, not just "received".</li><li>The package has a manifest, checksums and an expiry.</li></ul>
+<h2 id="section-10">Deep dive</h2>
+<p><strong>About 8 minutes.</strong> This section places the same judgement for Delivery Risk in two different conditions, then gives a counterexample and a reusable model. For Delivery Risk, it does not repeat the page; it decides when to change the method.</p>
 <h3>Condition A: direct platform delivery</h3>
 <p>For direct platform delivery, the spec sheet is the gate. Copy the current platform spec into your own sheet instead of trusting last time; every field needs a source and date. Check the export with tools, not eyes: resolution, frame rate, bitrate, gamut, loudness, subtitles and filename. Put the results in the package so a rejection points to a field.</p><p>Platform review time is not controllable, so hold a rejection window on the delivery day. Not a spare day, but time for one fix and one re-upload. If no rejection comes, use the window for archive.</p>
 <h3>Condition B: client uploads</h3>
@@ -144,15 +117,14 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">Sources</p><span class="mono">Public sources & field check</span></div>
 <p class="source-types">This page separates field judgement from public sources; where no external source is cited it states experience limits only.</p>
-<p>Read <a href="https://his.tvcn.org/en/article/data-security/">Data Security: Client Privacy and Leaks</a> upstream, <a href="https://learn.tvcn.org/en/article/deep-master-delivery/">Master delivery: master, QC, platform</a> downstream and <a href="https://learn.tvcn.org/en/article/deep-budget-control/">Budget Control: Quote, Reserve, Overrun</a> sideways.</p>
-<h2 id="section-10">Further reading</h2>
+<h2 id="section-11">References and further reading</h2>
 <ul>
-<li>[S28] <a href="https://partnerhelp.netflixstudios.com/" target="_blank" rel="noopener">Netflix Partner Help: Netflix Partner Help</a> — accessed 2026-11-26. Used to check the terms, method or rule in the &quot;What to look for&quot; section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · No public snapshot (checked 2026-12-16)</li>
-<li>[S29] <a href="https://support.google.com/youtube/answer/1722171?hl=en" target="_blank" rel="noopener">YouTube Upload Specs: YouTube Upload Specs</a> — accessed 2026-11-26. Used to check the terms, method or rule in the &quot;Limits&quot; section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · <a href="https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171" target="_blank" rel="noopener">Archived snapshot</a></li>
+<li>[S28] <a href="https://nofilmschool.com/how-start-video-production-company" target="_blank" rel="noopener">No Film School: How to Start a Video Production Company</a> — accessed 2026-11-26. Used to check the terms, method or rule in the &quot;What to look for&quot; section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.</li>
+<li>[S29] <a href="https://support.google.com/youtube/answer/1722171?hl=en" target="_blank" rel="noopener">YouTube Upload Specs: YouTube Upload Specs</a> — accessed 2026-11-26. Used to check terms, method and boundaries; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · <a href="https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171" target="_blank" rel="noopener">Archived snapshot</a></li>
 </ul>
 </aside>
 
-<div class="related"><a href="../../../en/article/method-client-revision/">The Client Keeps Revising</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../../en/article/method-deadline/">There Is No Time</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../../article/deep-master-delivery/">母版交付：Master、QC、平台</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></div>
+<div class="related"><a href="../../../en/article/method-client-revision/">The Client Keeps Revising</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../../en/article/method-deadline/">There Is No Time</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../../en/article/deep-master-delivery/">Master delivery: master, QC, platform</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></div>
 </div>
 <nav class="article-pager" aria-label="Previous and next">
     <a href="../../../en/article/deep-budget-control/">← Previous</a>
