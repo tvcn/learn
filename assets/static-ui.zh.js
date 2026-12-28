@@ -59,7 +59,7 @@ if('serviceWorker'in navigator&&/^https?:$/.test(location.protocol)){window.addE
 var figures=Array.prototype.slice.call(document.querySelectorAll('.article-body figure img'));
 if(figures.length&&typeof HTMLDialogElement==='function'){
   var dlg=document.createElement('dialog');dlg.className='lightbox-dialog';dlg.setAttribute('aria-label',L.photo||'Photo viewer');
-  dlg.innerHTML='<button type="button" class="lightbox-close" aria-label="'+(L.close||'Close')+'">×</button><button type="button" class="lightbox-prev" aria-label="'+(L.prev||'Previous')+'">‹</button><button type="button" class="lightbox-next" aria-label="'+(L.next||'Next')+'">›</button><figure><img alt=""><figcaption></figcaption></figure>';
+  dlg.innerHTML='<button type="button" class="lightbox-close" aria-label="'+(L.close||'Close')+'">×</button><button type="button" class="lightbox-prev" aria-label="'+(L.prev||'Previous')+'">‹</button><button type="button" class="lightbox-next" aria-label="'+(L.next||'Next')+'">›</button><figure><img alt="" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw=="><figcaption></figcaption></figure>';
   document.body.appendChild(dlg);
   var lbImg=dlg.querySelector('img'),lbCap=dlg.querySelector('figcaption'),cur=0,lastFocus=null;
   var show=function(i){cur=(i+figures.length)%figures.length;var f=figures[cur].closest('figure');var im=figures[cur];lbImg.src=im.currentSrc||im.src;lbImg.alt=im.alt||'';var cap=f&&f.querySelector('figcaption');lbCap.textContent=cap?cap.textContent:'';};

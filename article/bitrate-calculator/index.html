@@ -20,10 +20,10 @@
 <meta property="og:locale" content="zh_CN">
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"码率体积计算器：先定平均码率，再排容量","description":"10 分钟、十进制 4GB 反推平均视频码率约 53.3Mbps，不含音频与封装开销；再按平均、峰值、VBR 和副本容量分别核对，不把码率公式当成卡速测试。","inLanguage":"zh-CN","mainEntityOfPage":"https://learn.tvcn.org/article/bitrate-calculator/","url":"https://learn.tvcn.org/article/bitrate-calculator/","dateModified":"2026-11-28","datePublished":"2026-11-28","author":{"@type":"Organization","name":"TVCN 工具组"},"publisher":{"@type":"Organization","@id":"https://tvcn.org/#organization","name":"TVCN","url":"https://tvcn.org/"},"image":"https://learn.tvcn.org/assets/og-cover.jpg"}</script>
-<link rel="stylesheet" href="../../assets/tokens.css">
-<link rel="stylesheet" href="../../assets/article.css">
-<link rel="stylesheet" href="../../assets/reading.css">
-<link rel="stylesheet" href="../../assets/v5.css">
+<link rel="stylesheet" href="../../assets/tokens.css?v=ecf8f52a">
+<link rel="stylesheet" href="../../assets/article.css?v=42ce0323">
+<link rel="stylesheet" href="../../assets/reading.css?v=6e1519ad">
+<link rel="stylesheet" href="../../assets/v5.css?v=cb1b5cbb">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
 <link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://learn.tvcn.org/feed.xml">
@@ -177,10 +177,10 @@
 <picture><source type="image/webp" srcset="../../assets/media/derived/photo-tools-petrol-lamp-typewriter-office-light-soldier-desk-int-400.webp 640w, ../../assets/media/derived/photo-tools-petrol-lamp-typewriter-office-light-soldier-desk-int-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="../../assets/media/derived/photo-tools-petrol-lamp-typewriter-office-light-soldier-desk-int-800.webp" alt="码率体积计算器：先定平均码率，再排容量 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="970" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：码率体积计算器：先定平均码率，再排容量。 <span class="media-credit">摄影：FOTO:Fortepan — ID 71318: Adományozó/Donor: Lissák Tivadar. · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure></article>
-<aside class="article-credit"><div class="article-credit-head"><p class="eyebrow">作者与编写说明</p><span class="mono">2026-11-28</span></div><div class="article-credit-grid"><div><b>作者</b><p>TVCN 工具组</p></div><div><b>性质</b><p>TVCN 编辑内容；公开来源用于核对术语、规范与方法边界，具体条款以来源页现行版本为准。</p></div><div><b>限制</b><p>方法与参数以页内来源块和原页为准；条件变化时请按验收清单复测。</p></div></div></aside>
+<aside class="article-credit"><div class="article-credit-head"><p class="eyebrow">作者与编写说明</p><span class="mono">2026-11-28</span></div><div class="article-credit-grid"><div><b>作者</b><p>TVCN 工具组</p></div><div><b>性质</b><p>本文围绕「码率体积计算器：先定平均码率，再排容量」整理，归入工具与模板栏目；术语、规范与方法边界用文末 4 条公开来源交叉核对，具体条款与价格以来源页现行版本为准。</p></div><div><b>限制</b><p>“码率体积计算器：先定平均码率，再排容量”的适用前提写在步骤表和验收清单里；设备、场地、预算或平台规则变化时，先用页内验收项做一次小样复测，再放大制作。</p></div></div></aside>
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源说明 / Sources</p><span class="mono">公开来源与现场复核</span></div>
-<p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
+<p class="source-types">本页把现场判断与公开资料分开：文末 4 条来源逐条注明核对主题与不覆盖范围，不把经验结论写成标准条款。</p>
 <h2 id="section-11">参考与延伸阅读</h2>
 <ul>
 <li>[S107] <a href="https://ffmpeg.org/documentation.html" target="_blank" rel="noopener">FFmpeg：FFmpeg 文档</a>。参考资料核对日期：2026-12-16。用于核对转码、封装与命令行参数；不替代现场测试，具体规格与条款以官网现行版本为准。 · <a href="https://web.archive.org/web/20261210112517/https://ffmpeg.org/documentation.html" target="_blank" rel="noopener">存档快照</a></li>
@@ -216,6 +216,10 @@
     </ul></div>
     <div><h3>关于与帮助</h3><ul>
       <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
+      <li><a href="https://tvcn.org/glossary/">术语表</a></li>
+      <li><a href="https://tvcn.org/topics/">主题索引</a></li>
+      <li><a href="https://tvcn.org/recent/">近期更新</a></li>
+      <li><a href="https://tvcn.org/articles/">全部文章</a></li>
       <li><a href="https://tvcn.org/search/">全站搜索</a></li>
       <li><a href="https://tvcn.org/photos/">真实图片库与版权台账</a></li>
       <li><a href="https://tvcn.org/image-credits/">历史图片说明</a></li>
@@ -233,13 +237,13 @@
   </div>
   <div class="v5-footer-note">
     <span>内容与目录 CC BY-SA 4.0（五个开源内容仓）· 网站代码 MIT · 直播与短剧仅导航至官方来源</span>
-    <span>更新 2026-12-17 · TVCN V5</span>
+    <span>更新 2026-12-28 · TVCN V5</span>
   </div>
 </footer>
 <nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/" aria-label="看视频"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab is-active" href="https://learn.tvcn.org/" aria-current="page" aria-label="学视频"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab" href="https://ai.tvcn.org/" aria-label="AI做视频"><b aria-hidden="true">🤖</b><span>AI做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true">🏛️</b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true">🧩</b><span>素材库</span></a></nav>
-<script src="../../assets/v5.js" defer></script>
+<script src="../../assets/v5.js?v=e59b7b65" defer></script>
 <button class="back-to-top" type="button" data-back-to-top aria-label="回到顶部">↑</button>
-<script src="../../assets/static-ui.zh.js" defer></script>
-<script src="../../assets/calculators.js" defer></script>
+<script src="../../assets/static-ui.zh.js?v=17770734" defer></script>
+<script src="../../assets/calculators.js?v=08fef602" defer></script>
 </body>
 </html>

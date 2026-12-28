@@ -20,10 +20,10 @@
 <meta property="og:locale" content="zh_CN">
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"购买 NAS/RAID：吞吐、重建与噪声","description":"NAS 不是“插上就安全”。RAID 不是备份；重建期间性能会掉，劵盘/静音/功耗都会影响工作室。先算吞吐和重建时间。","inLanguage":"zh-CN","mainEntityOfPage":"https://learn.tvcn.org/article/buy-nas-raid/","url":"https://learn.tvcn.org/article/buy-nas-raid/","dateModified":"2026-11-29","datePublished":"2026-11-29","author":{"@type":"Organization","name":"TVCN 工具组"},"publisher":{"@type":"Organization","@id":"https://tvcn.org/#organization","name":"TVCN","url":"https://tvcn.org/"},"image":"https://learn.tvcn.org/assets/og-cover.jpg"}</script>
-<link rel="stylesheet" href="../../assets/tokens.css">
-<link rel="stylesheet" href="../../assets/article.css">
-<link rel="stylesheet" href="../../assets/reading.css">
-<link rel="stylesheet" href="../../assets/v5.css">
+<link rel="stylesheet" href="../../assets/tokens.css?v=ecf8f52a">
+<link rel="stylesheet" href="../../assets/article.css?v=42ce0323">
+<link rel="stylesheet" href="../../assets/reading.css?v=6e1519ad">
+<link rel="stylesheet" href="../../assets/v5.css?v=cb1b5cbb">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
 <link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://learn.tvcn.org/feed.xml">
@@ -65,10 +65,10 @@
 </figure>
 <!-- DIAGRAM_END -->
 <h2 id="section-2">先看结论</h2>
-<p><strong>NAS 不是“插上就安全”。RAID 不是备份；重建期间性能会掉，劵盘/静音/功耗都会影响工作室。先算吞吐和重建时间。 先确认「购买 NAS/RAID」的真实配置与使用条件，再按检查表逐项打勾；任何一项不过，都不要因为标价或参数漂亮而下单。</strong></p>
+<p><strong>NAS 不是“插上就安全”。RAID 不是备份；重建期间性能会掉，劵盘/静音/功耗都会影响工作室。先算吞吐和重建时间。 先确认「购买 NAS/RAID」的真实配置与使用条件，再按检查表逐项打勾；对“购买 NAS/RAID：吞吐、重建与噪声”来说，一项不达标就应停手，不因标价或纸面规格妥协。</strong></p>
 <p>用一次可复现检查，把「购买 NAS/RAID：吞吐、重建与噪声」从参数表变成能放进项目采购单的结论。</p>
 <h2 id="section-3">适用范围与边界</h2>
-<p>复核环境（购买 NAS/RAID）：Windows 11 工作站 + iPhone 13，Chrome 131；按公开规格与短时样片核对，不做实验室仪器测量。</p>
+<p>复核环境（购买 NAS/RAID）：Windows 11 工作站 + iPhone 13，Chrome 131；核对“购买 NAS/RAID：吞吐、重建与噪声”用公开参数加短时样片，不追求实验室级仪器读数。</p>
 <ul><li>只看容量，重建一整夜项目停摆</li><li>把 RAID 当唯一备份，误删后无法找回</li><li>硬盘噪声进同期声；混用批次在重建时失败</li></ul>
 <h2 id="section-4">完整例子</h2>
 <p>设定：以下为「购买 NAS/RAID」的 TVCN 复核口径，不是实验室测试；先锁定真实配置，再按同一组动作逐项判定。</p>
@@ -99,15 +99,15 @@
 </table></div>
 <h2 id="section-6">可复用产出</h2>
 <a href="../../assets/templates/buy-nas-raid-record.zh.md" download>下载购买 NAS/RAID：吞吐、重建与噪声检查记录模板（Markdown）</a>
-<p>模板包含条件表、逐项检查、失败记录与验收栏；每次采购复制一份，只记录可观察事实。</p>
-<h2 id="section-7">先判断：你缺的是哪一环</h2><p>先算并发：几个人同时剪 4K？10GbE 是底线，1GbE 只能做归档。RAID 5 适合 4 盘以上但重建慢，RAID 6 更稳；RAID 不是备份，必须再有一份异地/离线。硬盘噪声和散热要按工作室环境算。</p><p><strong>适合：</strong></p><ul><li>多机位/多编辑协作</li><li>长期项目归档</li><li>需要集中备份</li></ul><p><strong>不适合：</strong></p><ul><li>单机位轻量</li><li>把 RAID 当唯一备份</li><li>没有 UPS/运维</li></ul><h2 id="section-8">测试口径：可复现，不写假跑分</h2><p>用 10GbE 拷 100GB 大文件，记录持续速度；拔一块盘看重建时间与性能下降；在工作室 1 米处听噪声；断电一次看 UPS 是否撑住。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>检查项</th><th>通过线</th><th>参考/记录</th></tr></thead><tbody><tr><td>吞吐</td><td>10GbE 持续 500MB/s+</td><td>100GB 拷贝</td></tr><tr><td>重建</td><td>重建时间可接受，期间可工作</td><td>拔盘测试</td></tr><tr><td>RAID</td><td>RAID5/6 + 热备</td><td>配置检查</td></tr><tr><td>噪声</td><td>1 米不影响录音/工作</td><td>实测</td></tr><tr><td>供电</td><td>UPS 撑过短断电</td><td>断电测试</td></tr></tbody></table></div><h2 id="section-9">价格带：先看总拥有成本</h2><p>不只看标价，还要看卡、电池、转接、云台、灯架、软件订阅和维修。以下按“能完成一类真实项目”的最低配置分档，不是入门玩具价。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>档位</th><th>参考价</th><th>包含</th><th>注意</th></tr></thead><tbody><tr><td>入门</td><td>3,000–8,000</td><td>2 盘位 NAS + 2×8TB</td><td>吞吐/冗余有限</td></tr><tr><td>主力</td><td>8,000–20,000</td><td>4–6 盘位 + 10GbE + RAID5</td><td>硬盘另算</td></tr><tr><td>进阶</td><td>20,000–60,000</td><td>8+ 盘位、RAID6、UPS、异地</td><td>运维/电费</td></tr></tbody></table></div><p>价格为 2026 年 11 月中国大陆渠道参考，含税与否以实际报价为准；不构成购买建议。</p><h2 id="section-10">替代与升级：别在错误的轴上加钱</h2><ul><li>DAS + 双备份</li><li>云备份 + 本地盘</li><li>租后期存储</li></ul><h2 id="section-11">购买执行：带片子去，不带参数去</h2><p>下单前按顺序做一遍；任何一步失败，都不要用“后期能修”说服自己。</p><ol><li>算并发编辑人数</li><li>10GbE 拷 100GB</li><li>拔盘测重建</li><li>1 米听噪声</li><li>断电测 UPS</li></ol>
+<p>“购买 NAS/RAID：吞吐、重建与噪声”模板含条件表、逐项检查、失败记录和验收栏；每次采购复制一份，只记录可观察事实。</p>
+<h2 id="section-7">先判断：你缺的是哪一环</h2><p>先算并发：几个人同时剪 4K？10GbE 是底线，1GbE 只能做归档。RAID 5 适合 4 盘以上但重建慢，RAID 6 更稳；RAID 不是备份，必须再有一份异地/离线。硬盘噪声和散热要按工作室环境算。</p><p><strong>适合：</strong></p><ul><li>多机位/多编辑协作</li><li>长期项目归档</li><li>需要集中备份</li></ul><p><strong>不适合：</strong></p><ul><li>单机位轻量</li><li>把 RAID 当唯一备份</li><li>没有 UPS/运维</li></ul><h2 id="section-8">测试口径：可复现，不写假跑分</h2><p>用 10GbE 拷 100GB 大文件，记录持续速度；拔一块盘看重建时间与性能下降；在工作室 1 米处听噪声；断电一次看 UPS 是否撑住。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>检查项</th><th>通过线</th><th>参考/记录</th></tr></thead><tbody><tr><td>吞吐</td><td>10GbE 持续 500MB/s+</td><td>100GB 拷贝</td></tr><tr><td>重建</td><td>重建时间可接受，期间可工作</td><td>拔盘测试</td></tr><tr><td>RAID</td><td>RAID5/6 + 热备</td><td>配置检查</td></tr><tr><td>噪声</td><td>1 米不影响录音/工作</td><td>实测</td></tr><tr><td>供电</td><td>UPS 撑过短断电</td><td>断电测试</td></tr></tbody></table></div><h2 id="section-9">价格带：先看总拥有成本</h2><p>不只看标价，还要看卡、电池、转接、云台、灯架、软件订阅和维修。下列“购买 NAS/RAID：吞吐、重建与噪声”配置是真实项目可用的门槛，而非入门玩具的价位。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>档位</th><th>参考价</th><th>包含</th><th>注意</th></tr></thead><tbody><tr><td>入门</td><td>3,000–8,000</td><td>2 盘位 NAS + 2×8TB</td><td>吞吐/冗余有限</td></tr><tr><td>主力</td><td>8,000–20,000</td><td>4–6 盘位 + 10GbE + RAID5</td><td>硬盘另算</td></tr><tr><td>进阶</td><td>20,000–60,000</td><td>8+ 盘位、RAID6、UPS、异地</td><td>运维/电费</td></tr></tbody></table></div><p>价格为 2026 年 11 月中国大陆渠道参考，含税与否以实际报价为准；不构成购买建议。</p><h2 id="section-10">替代与升级：别在错误的轴上加钱</h2><ul><li>DAS + 双备份</li><li>云备份 + 本地盘</li><li>租后期存储</li></ul><h2 id="section-11">购买执行：带片子去，不带参数去</h2><p>下单前按顺序做一遍；“购买 NAS/RAID：吞吐、重建与噪声”任一步不通过就重来，“后期能修”不是继续向前的理由。</p><ol><li>算并发编辑人数</li><li>10GbE 拷 100GB</li><li>拔盘测重建</li><li>1 米听噪声</li><li>断电测 UPS</li></ol>
 <figure data-media-id="tools-buy-nas-raid-deep-check" class="article-diagram" data-image-nature="editorial-illustration">
 <img src="../../assets/notes/tools-buy-nas-raid-check-zh.svg" width="1280" height="720" alt="购买 NAS/RAID：吞吐、重建与噪声 开工前三步现场核对示意图" loading="lazy" decoding="async">
 <figcaption><span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption></figure></article>
-<aside class="article-credit"><div class="article-credit-head"><p class="eyebrow">作者与编写说明</p><span class="mono">2026-11-29</span></div><div class="article-credit-grid"><div><b>作者</b><p>TVCN 工具组</p></div><div><b>性质</b><p>TVCN 编辑内容；公开来源用于核对术语、规范与方法边界，具体条款以来源页现行版本为准。</p></div><div><b>限制</b><p>方法与参数以页内来源块和原页为准；条件变化时请按验收清单复测。</p></div></div></aside>
+<aside class="article-credit"><div class="article-credit-head"><p class="eyebrow">作者与编写说明</p><span class="mono">2026-11-29</span></div><div class="article-credit-grid"><div><b>作者</b><p>TVCN 工具组</p></div><div><b>性质</b><p>本文围绕「购买 NAS/RAID：吞吐、重建与噪声」整理，归入工具与模板栏目；术语、规范与方法边界用文末 3 条公开来源交叉核对，具体条款与价格以来源页现行版本为准。</p></div><div><b>限制</b><p>“购买 NAS/RAID：吞吐、重建与噪声”的适用前提写在步骤表和验收清单里；设备、场地、预算或平台规则变化时，先用页内验收项做一次小样复测，再放大制作。</p></div></div></aside>
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源说明 / Sources</p><span class="mono">公开来源与现场复核</span></div>
-<p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
+<p class="source-types">本页把现场判断与公开资料分开：文末 3 条来源逐条注明核对主题与不覆盖范围，不把经验结论写成标准条款。</p>
 <h2 id="section-12">参考与延伸阅读</h2>
 <ul>
 <li>[S70] <a href="https://ffmpeg.org/documentation.html" target="_blank" rel="noopener">FFmpeg：文档</a> — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（FFmpeg 编解码/封装文档，不是交付规范）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · <a href="https://web.archive.org/web/20261210112517/https://ffmpeg.org/documentation.html" target="_blank" rel="noopener">存档快照</a></li>
@@ -142,6 +142,10 @@
     </ul></div>
     <div><h3>关于与帮助</h3><ul>
       <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
+      <li><a href="https://tvcn.org/glossary/">术语表</a></li>
+      <li><a href="https://tvcn.org/topics/">主题索引</a></li>
+      <li><a href="https://tvcn.org/recent/">近期更新</a></li>
+      <li><a href="https://tvcn.org/articles/">全部文章</a></li>
       <li><a href="https://tvcn.org/search/">全站搜索</a></li>
       <li><a href="https://tvcn.org/photos/">真实图片库与版权台账</a></li>
       <li><a href="https://tvcn.org/image-credits/">历史图片说明</a></li>
@@ -159,13 +163,13 @@
   </div>
   <div class="v5-footer-note">
     <span>内容与目录 CC BY-SA 4.0（五个开源内容仓）· 网站代码 MIT · 直播与短剧仅导航至官方来源</span>
-    <span>更新 2026-12-17 · TVCN V5</span>
+    <span>更新 2026-12-28 · TVCN V5</span>
   </div>
 </footer>
 <nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/" aria-label="看视频"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab is-active" href="https://learn.tvcn.org/" aria-current="page" aria-label="学视频"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab" href="https://ai.tvcn.org/" aria-label="AI做视频"><b aria-hidden="true">🤖</b><span>AI做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true">🏛️</b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true">🧩</b><span>素材库</span></a></nav>
-<script src="../../assets/v5.js" defer></script>
+<script src="../../assets/v5.js?v=e59b7b65" defer></script>
 <button class="back-to-top" type="button" data-back-to-top aria-label="回到顶部">↑</button>
-<script src="../../assets/static-ui.zh.js" defer></script>
-<script src="../../assets/calculators.js" defer></script>
+<script src="../../assets/static-ui.zh.js?v=17770734" defer></script>
+<script src="../../assets/calculators.js?v=08fef602" defer></script>
 </body>
 </html>

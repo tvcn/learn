@@ -20,10 +20,10 @@
 <meta property="og:locale" content="zh_CN">
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"LTO 归档：长期冷备","description":"LTO 适合长期冷备，不适合当天剪辑；先算恢复时间，再算每 TB 成本。","inLanguage":"zh-CN","mainEntityOfPage":"https://learn.tvcn.org/article/lto-archive/","url":"https://learn.tvcn.org/article/lto-archive/","dateModified":"2026-11-29","datePublished":"2026-11-29","author":{"@type":"Organization","name":"TVCN 工具组"},"publisher":{"@type":"Organization","@id":"https://tvcn.org/#organization","name":"TVCN","url":"https://tvcn.org/"},"image":"https://learn.tvcn.org/assets/og-cover.jpg"}</script>
-<link rel="stylesheet" href="../../assets/tokens.css">
-<link rel="stylesheet" href="../../assets/article.css">
-<link rel="stylesheet" href="../../assets/reading.css">
-<link rel="stylesheet" href="../../assets/v5.css">
+<link rel="stylesheet" href="../../assets/tokens.css?v=ecf8f52a">
+<link rel="stylesheet" href="../../assets/article.css?v=42ce0323">
+<link rel="stylesheet" href="../../assets/reading.css?v=6e1519ad">
+<link rel="stylesheet" href="../../assets/v5.css?v=cb1b5cbb">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
 <link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://learn.tvcn.org/feed.xml">
@@ -77,7 +77,7 @@
 <h2 id="section-4">操作步骤</h2>
 <ol><li>实测从 LTO 拷 1 TB 到磁盘的耗时，记下数字。</li><li>把恢复时间与项目周期比较：超过周期就不把它当工作盘，只当冷备。</li><li>确认代际兼容：新驱动器通常能读上一代，不能读未来代，规划好迁移路径。</li><li>确认软件生成目录和校验和——恢复时要知道文件在哪一卷、哪个分区。</li><li>算每 TB 成本，并确认至少两卷异地、按计划迁移到新介质的保管流程。</li></ol>
 <h2 id="section-5">完整例子</h2>
-<p>设定：TVCN 编写的复合演练，不是客户案例或实测。1 卷 LTO 磁带和 1 台驱动器，实测 1 TB 恢复到磁盘的耗时；项目总量 12 TB、周期 2 天，异地 2 卷。</p>
+<p>下面用“LTO 归档：长期冷备”走一遍综合演练：条件与结果均为 TVCN 自拟，不是客户委托或实测数据。1 卷 LTO 磁带和 1 台驱动器，实测 1 TB 恢复到磁盘的耗时；项目总量 12 TB、周期 2 天，异地 2 卷。</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">步骤</th><th scope="col">输入与动作</th><th scope="col">可观察结果</th></tr>
@@ -112,7 +112,7 @@
 <ul><li>1 TB 恢复时间有实测数字</li><li>恢复时间与项目周期比较过，明确冷备还是工作盘</li><li>软件生成目录与校验和，能定位文件在哪卷哪分区</li><li>代际兼容与迁移路径确认，每 TB 成本有记录</li><li>至少两卷异地，保管环境（温湿、防尘）有安排</li></ul>
 <h2 id="section-10">可复用产出</h2>
 <a href="../../assets/templates/lto-archive-record.zh.md" download>下载LTO 归档：长期冷备工作记录模板（Markdown）</a>
-<p>模板含条件表、恢复与成本的记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。</p>
+<p>模板含条件表、恢复与成本的记录、失败归因与验收栏；“LTO 归档：长期冷备”的判断依据是可观察事实，而不是漂亮参数或风格标签。</p>
 <h2 id="section-11">边界</h2>
 <ul>
 <li>「LTO 归档」不含具体型号的价格、保修、固件兼容与个体品控；这些看官方规格、租赁实测和退货条款。</li>
@@ -124,10 +124,10 @@
 <picture><source type="image/webp" srcset="../../assets/media/derived/photo-tools-sound-technician-with-mixer-boom-slate-and-multiple-400.webp 640w, ../../assets/media/derived/photo-tools-sound-technician-with-mixer-boom-slate-and-multiple-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="../../assets/media/derived/photo-tools-sound-technician-with-mixer-boom-slate-and-multiple-800.webp" alt="LTO 归档：长期冷备 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：LTO 归档：长期冷备。 <span class="media-credit">摄影：Pattymooney · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure></article>
-<aside class="article-credit"><div class="article-credit-head"><p class="eyebrow">作者与编写说明</p><span class="mono">2026-11-29</span></div><div class="article-credit-grid"><div><b>作者</b><p>TVCN 工具组</p></div><div><b>性质</b><p>TVCN 编辑内容；公开来源用于核对术语、规范与方法边界，具体条款以来源页现行版本为准。</p></div><div><b>限制</b><p>方法与参数以页内来源块和原页为准；条件变化时请按验收清单复测。</p></div></div></aside>
+<aside class="article-credit"><div class="article-credit-head"><p class="eyebrow">作者与编写说明</p><span class="mono">2026-11-29</span></div><div class="article-credit-grid"><div><b>作者</b><p>TVCN 工具组</p></div><div><b>性质</b><p>本文围绕「LTO 归档：长期冷备」整理，归入工具与模板栏目；术语、规范与方法边界用文末 3 条公开来源交叉核对，具体条款与价格以来源页现行版本为准。</p></div><div><b>限制</b><p>“LTO 归档：长期冷备”的适用前提写在步骤表和验收清单里；设备、场地、预算或平台规则变化时，先用页内验收项做一次小样复测，再放大制作。</p></div></div></aside>
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源说明 / Sources</p><span class="mono">公开来源与现场复核</span></div>
-<p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
+<p class="source-types">本页把现场判断与公开资料分开：文末 3 条来源逐条注明核对主题与不覆盖范围，不把经验结论写成标准条款。</p>
 <h2 id="section-12">参考与延伸阅读</h2>
 <ul>
 <li>[S127] <a href="https://www.leefilters.com/lighting/colour-effect-1.html" target="_blank" rel="noopener">LEE Filters：彩色效果滤镜</a>。参考资料核对日期：2026-12-16。用于核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。</li>
@@ -162,6 +162,10 @@
     </ul></div>
     <div><h3>关于与帮助</h3><ul>
       <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
+      <li><a href="https://tvcn.org/glossary/">术语表</a></li>
+      <li><a href="https://tvcn.org/topics/">主题索引</a></li>
+      <li><a href="https://tvcn.org/recent/">近期更新</a></li>
+      <li><a href="https://tvcn.org/articles/">全部文章</a></li>
       <li><a href="https://tvcn.org/search/">全站搜索</a></li>
       <li><a href="https://tvcn.org/photos/">真实图片库与版权台账</a></li>
       <li><a href="https://tvcn.org/image-credits/">历史图片说明</a></li>
@@ -179,13 +183,13 @@
   </div>
   <div class="v5-footer-note">
     <span>内容与目录 CC BY-SA 4.0（五个开源内容仓）· 网站代码 MIT · 直播与短剧仅导航至官方来源</span>
-    <span>更新 2026-12-17 · TVCN V5</span>
+    <span>更新 2026-12-28 · TVCN V5</span>
   </div>
 </footer>
 <nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/" aria-label="看视频"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab is-active" href="https://learn.tvcn.org/" aria-current="page" aria-label="学视频"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab" href="https://ai.tvcn.org/" aria-label="AI做视频"><b aria-hidden="true">🤖</b><span>AI做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true">🏛️</b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true">🧩</b><span>素材库</span></a></nav>
-<script src="../../assets/v5.js" defer></script>
+<script src="../../assets/v5.js?v=e59b7b65" defer></script>
 <button class="back-to-top" type="button" data-back-to-top aria-label="回到顶部">↑</button>
-<script src="../../assets/static-ui.zh.js" defer></script>
-<script src="../../assets/calculators.js" defer></script>
+<script src="../../assets/static-ui.zh.js?v=17770734" defer></script>
+<script src="../../assets/calculators.js?v=08fef602" defer></script>
 </body>
 </html>
