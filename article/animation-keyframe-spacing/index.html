@@ -75,7 +75,7 @@
   <span class="v5-lesson-tools"><a href="https://learn.tvcn.org/article/animation-software/">动画软件：2D、3D、定格</a><a href="https://learn.tvcn.org/article/template-animatic-sheet/">动画样片表：6 镜节奏检查模板</a><a href="https://learn.tvcn.org/article/template-mg-storyboard/">MG 动态分镜表：3 场景 4 图层模板</a><a href="https://learn.tvcn.org/article/template-rig-checklist/">绑定交付检查表：3 条骨骼链测试模板</a></span>
 </div>
 <header class="article-hero"><p class="eyebrow">动画 / 文章</p><h1>关键帧间距：3 种间距让同一个动作快慢不同</h1><p class="article-deck">二维动画动作快慢不靠加帧数，而靠关键帧间距：等距匀速、中间密两头疏做慢入慢出、中间疏两头密做加速，画 3 版同一动作对照就懂。</p><div class="article-meta"><span class="v5-tag v5-ct" data-content-type="practical-guide">实操指南</span><span>文章 · 进阶</span><span>TVCN 编辑部</span><span>最后核对 2026-12-16</span></div></header>
-<nav class="article-toc" aria-label="本文目录" data-collapsed="false"><div class="toc-head"><span class="toc-label">本文目录</span><div class="toc-tools" role="group" aria-label="阅读设置"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="缩小字号">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="默认字号">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="放大字号">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">收起目录</button></div></div><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">怎么选</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">验收</a></li><li><a href="#section-9">同站延伸</a></li></ol></nav>
+<nav class="article-toc" aria-label="本文目录" data-collapsed="false"><div class="toc-head"><span class="toc-label">本文目录</span><div class="toc-tools" role="group" aria-label="阅读设置"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="缩小字号">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="默认字号">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="放大字号">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">收起目录</button></div></div><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">同样八张画，为什么速度完全不同</a></li><li><a href="#section-3">操作步骤：在纸上排一遍</a></li><li><a href="#section-4">交片前的检查清单</a></li><li><a href="#section-5">间距和帧率不是一回事</a></li><li><a href="#section-6">三个常见翻车点</a></li></ol></nav>
 <article class="article-body"><!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2 id="section-1">图解</h2>
@@ -84,57 +84,44 @@
 <figcaption>看 3 种间距：等距匀速、中间密慢入慢出、中间疏加速，同一动作 8 张画 3 版。<span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-<figure data-media-id="animation-animation-keyframe-spacing-deep-check" class="article-diagram" data-image-nature="editorial-illustration">
-<img src="../../assets/notes/animation-animation-keyframe-spacing-check-zh.svg" width="1280" height="720" alt="关键帧间距：3 种间距让同一个动作快慢不同 开工前三步现场核对示意图" loading="lazy" decoding="async">
-<figcaption><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption></figure>
-<h2 id="section-2">先看结论</h2>
-<p>结论：关键帧间距 3 种：等距=匀速、中间密=慢入慢出、中间疏=加速；同一动作 3 版各画 8 张对照。</p>
-<h2 id="section-3">适用条件</h2>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">条件</th><th scope="col">确认方式</th><th scope="col">不适用</th></tr>
-</thead>
-<tbody>
-<tr><td>关键帧间距：3 种间距让同一个动作快慢不同相关的实际制作任务</td><td>按本页 4 步执行，并用 1 个数值算例复算</td><td>超出本页范围的法律意见或设备维修</td></tr>
-</tbody>
-</table></div>
-<h2 id="section-4">怎么做</h2>
+<h2 id="section-2">同样八张画，为什么速度完全不同</h2>
+<p>新手常把“动作快”理解成“多画几张”，可真正决定快慢的是关键姿势之间留了多少张、每张隔多远。比如拿同一个挥手动作做三次：首尾两张固定，中间放六张，只改这六张的疏密。</p>
+<p>第一版等距排，每两张之间隔一样久，手会像被绳子匀速拉着走，没有启动也没有停。第二版把中间四张往动作中段靠，首尾各留两张稀疏的过渡，手先慢慢抬起来，到中间加速掠过，再慢慢收住，这就是慢入慢出。第三版反过来，两端密、中间一张跨很大，手会弹出去，适合挥打、惊讶反应或卡通式夸张。</p>
+<h2 id="section-3">操作步骤：在纸上排一遍</h2>
+<p>设挥手共 8 张，帧号 1 到 8，第 1 张手在左下，第 8 张在右上：</p>
 <ol>
-<li>定首尾：画好动作的起始帧与结束帧，标出总帧数，例如 8 张画面完成 1 次挥手。</li>
-<li>排等距版：在首尾之间按等间距放中间帧，得到匀速版本，作为对照基线。</li>
-<li>改慢入慢出：把中间帧向动作中段靠拢，首尾各留 2 张稀疏帧，让启动和收尾变慢。</li>
-<li>改加速版：把中间帧拉开成两头密中间疏，播放 3 版并排对比，记录速度感差异。</li>
+<li>先固定第 1 张和第 8 张，写下总张数 8，这一步只定起点、终点和时长。</li>
+<li>排一版等距：第 2、3、4、5、6、7 张依次落在 1/7、2/7……的位置，每格位移一样，当作速度基线。</li>
+<li>排慢入慢出：第 2、3 张靠近起点，第 4、5 张跨过中段，第 6、7 张靠近终点；中间那两张可以占到全程的一半以上。</li>
+<li>排加速版：第 2、3 张紧贴起点，第 4、5 张拉开，第 6、7 张贴近终点；也可以把最大的一张放在前半段，做“突然弹出、被拉住”的感觉。</li>
+<li>把三版并排播放，请一个没看过你草稿的人指哪版是加速、哪版像慢动作。指不出来，往往不是观众不懂，而是间距差得不够。</li>
 </ol>
-<a href="../../assets/templates/animation-keyframe-spacing-record.zh.md" download>下载本页记录模板（Markdown）</a>
-<h2 id="section-5">完整例子</h2>
-<p>设定：同一动作 8 张画面、首尾 2 张固定、中间 6 张。复算：等距版间距 1 张 1 份；慢入慢出版在首尾各留 2 张稀疏、中间 4 张靠近中段；加速版反过来中间 1 张大跨度加两端密集；3 版共 24 张画面。复测：请 1 位观众只看 3 版并排播放，能指出哪版加速、哪版慢入慢出就算通过。</p>
-<h2 id="section-6">怎么选</h2>
+<p>三种排法可以直接对照着改：</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
-<tr><th scope="col">现场情况</th><th scope="col">优先动作</th><th scope="col">验证方式</th></tr>
+<tr><th scope="col">间距方案</th><th scope="col">中间六张怎么放</th><th scope="col">看起来像什么</th><th scope="col">适合的动作</th></tr>
 </thead>
 <tbody>
-<tr><td>「定首尾」这一步没有达到记录要求</td><td>先停下核对「定首尾」的输入与记录，确认问题来源后再继续</td><td>重做「定首尾」并留下 1 条可复算结果</td></tr>
-<tr><td>「排等距版」这一步没有达到记录要求</td><td>先停下核对「排等距版」的输入与记录，确认问题来源后再继续</td><td>重做「排等距版」并留下 1 条可复算结果</td></tr>
-<tr><td>「改慢入慢出」这一步没有达到记录要求</td><td>先停下核对「改慢入慢出」的输入与记录，确认问题来源后再继续</td><td>重做「改慢入慢出」并留下 1 条可复算结果</td></tr>
-<tr><td>「改加速版」这一步没有达到记录要求</td><td>先停下核对「改加速版」的输入与记录，确认问题来源后再继续</td><td>重做「改加速版」并留下 1 条可复算结果</td></tr>
+<tr><td>等距</td><td>每格位移相同，均匀铺开</td><td>匀速拉动，没有启动也没有停</td><td>机械移动、传送带、匀速平移</td></tr>
+<tr><td>慢入慢出</td><td>首尾两张贴近端点，中段两张跨最大步</td><td>先慢慢起步，中间加速，再慢慢收住</td><td>挥手、转头、起身、坐下</td></tr>
+<tr><td>加速（两端密）</td><td>开头贴近起点，中段突然拉开，结尾收住</td><td>突然弹出、被拉住、带一点惊慌</td><td>挥打、惊吓反应、卡通式夸张</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-7">失败与修复</h2>
+<h2 id="section-4">交片前的检查清单</h2>
 <ul>
-<li>「定首尾」没有留下可核对的输入、结果或复测记录：通常是为了赶进度跳过该步的确认；回到「定首尾」按步骤重做，把 1 个输入、1 次计算和 1 次复测补齐，再往下走。</li>
-<li>「排等距版」没有留下可核对的输入、结果或复测记录：通常是为了赶进度跳过该步的确认；回到「排等距版」按步骤重做，把 1 个输入、1 次计算和 1 次复测补齐，再往下走。</li>
-<li>「改慢入慢出」没有留下可核对的输入、结果或复测记录：通常是为了赶进度跳过该步的确认；回到「改慢入慢出」按步骤重做，把 1 个输入、1 次计算和 1 次复测补齐，再往下走。</li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>第 1 张和第 8 张的姿势已经钉死，总张数和帧率也写在旁边。</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>用同一段 8 张动作并排看过三种间距，观众能一眼分出匀速、慢入慢出和加速。</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>慢下来的地方位移真的变小了，而不是每格还画得很满。</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>手腕、手指和肩膀有先后，不是整条手臂平移。</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>走路或跑步循环单独检查了首尾接缝，没有只盯单程速度。</span></label></li>
 </ul>
-<h2 id="section-8">验收</h2>
-<ul>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>第1步完成：定首尾：画好动作的起始帧与结束帧，标出总帧数，例如 8 张画面完成 1 次挥手。</span></label></li>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>第2步完成：排等距版：在首尾之间按等间距放中间帧，得到匀速版本，作为对照基线。</span></label></li>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>第3步完成：改慢入慢出：把中间帧向动作中段靠拢，首尾各留 2 张稀疏帧，让启动和收尾变慢。</span></label></li>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>第4步完成：改加速版：把中间帧拉开成两头密中间疏，播放 3 版并排对比，记录速度感差异。</span></label></li>
-</ul>
-<h2 id="section-9">同站延伸</h2>
-<a href="../../article/animation-anticipation-3f/">预备动作：3 帧反方向让动作更有力</a> · <a href="../../article/animation-walk-cycle-12/">走路循环 12 帧：4 个关键姿势怎么排</a>
+<h2 id="section-5">间距和帧率不是一回事</h2>
+<p>同样这 8 张，放在 12 fps 时间线上是 0.67 秒，放在 24 fps 上是 0.33 秒。改帧率只改变整段动作的总时长，不改变“先慢后快”的内部比例。所以先定总时长和帧率，再调疏密；反过来做，动作不是变快，而是整段被压短。</p>
+<p>如果动作需要更细的加速，不必硬挤在 8 张里。加一张 breakdown 放在速度变化最大的地方，比把六张平均分配更有效。走路、跑步这类循环动作还要单独检查首尾接缝，别只盯着单程的速度。想补下一步，可以接着读<a href="https://learn.tvcn.org/article/animation-anticipation-3f/">预备动作：3 帧反方向让动作更有力</a>和<a href="https://learn.tvcn.org/article/animation-walk-cycle-12/">走路循环 12 帧：4 个关键姿势怎么排</a>。</p>
+<h2 id="section-6">三个常见翻车点</h2>
+<p><strong>每格都画得很满。</strong> 慢入慢出的那几格如果位移还很大，观众看到的仍是匀速；慢下来的地方要敢于“少动”。</p>
+<p><strong>只有间距变了，姿势没变。</strong> 挥手不是整条手臂平移，手腕、手指和肩膀要有先后。否则间距再对，看起来也像纸片在滑。</p>
+<p><strong>在软件里拉缓动曲线，却不看关键姿势。</strong> 曲线只是帮你分配时间，不能替你决定手在中段应该是伸直还是弯曲。先在纸上排完，再进软件调曲线。</p>
 <figure class="article-photo" data-media-id="photo-animation-aktor-motion-capture" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="../../assets/media/derived/photo-animation-aktor-motion-capture-400.webp 640w, ../../assets/media/derived/photo-animation-aktor-motion-capture-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="../../assets/media/derived/photo-animation-aktor-motion-capture-800.webp" alt="关键帧间距：3 种间距让同一个动作快慢不同 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>题图（图库照片）：关键帧间距：3 种间距让同一个动作快慢不同。 <span class="media-credit">摄影：Gabriela Cybulska · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -144,7 +131,8 @@
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">来源说明 / Sources</p><span class="mono">无外部引用</span></div>
 <p class="source-types">本页记录页内条件下的做法，未引外部来源。</p>
-<p>本页《关键帧间距：3 种间距让同一个动作快慢不同》是 TVCN 编辑部的经验整理，不是受控实测或行业标准；数字只作起点，先在自有机身与场地上试一次。</p>
+<p><strong>工作稿，不是实测报告。</strong> 这一页由 TVCN 编辑部按公开教程和制作经验整理，没有附独立实验数据。帧率、关键帧间距与循环长度会随软件、画幅和角色比例变化，文中数字只适合当作起点。</p>
+<p><strong>动手前自己验一次。</strong> 用你手头的设备、软件版本和真实场地，按文中步骤做一段 30 秒到 2 分钟的小样；结果不一致时，以你的现场记录为准，一次只改一个变量再试。</p>
 </aside>
 
 <div class="related"><a href="../../article/animation-principles/">十二原则：别一次全用</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../article/2d-animation/">2D 动画：关键帧、Breakdown、循环</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../article/mg-rhythm/">动效节奏：音乐点与帧</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></div>

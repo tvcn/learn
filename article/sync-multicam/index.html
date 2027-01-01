@@ -1,161 +1,53 @@
 <!doctype html>
-<html lang="zh-CN" data-theme="light" data-theme-pref="auto">
+<html lang="zh-CN" data-theme="light">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#F7F9F4" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0E0F1C" media="(prefers-color-scheme: dark)">
-<title>多机位同步：时间码与手动 · TVCN 学视频</title>
-<meta name="description" content="多机位同步先对时间码，再用拍手兜底；两样都做，剪辑才敢切。">
-<meta name="color-scheme" content="light dark">
-<link rel="icon" href="../../assets/favicon.ico" sizes="any">
-<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
-<link rel="icon" href="../../assets/favicon-32.png" type="image/png" sizes="32x32">
-<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
-<link rel="manifest" href="../../manifest.webmanifest">
-<link rel="canonical" href="https://learn.tvcn.org/article/sync-multicam/">
-<meta property="og:site_name" content="TVCN">
-<meta property="og:type" content="article">
-<meta property="og:title" content="多机位同步：时间码与手动 · TVCN 学视频">
-<meta property="og:description" content="多机位同步先对时间码，再用拍手兜底；两样都做，剪辑才敢切。">
-<meta property="og:url" content="https://learn.tvcn.org/article/sync-multicam/">
-<meta property="og:locale" content="zh_CN">
-<meta property="og:image" content="https://learn.tvcn.org/assets/og-cover-learn.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="TVCN 小光品牌分享封面">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://learn.tvcn.org/assets/og-cover-learn.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"多机位同步：时间码与手动","description":"多机位同步先对时间码，再用拍手兜底；两样都做，剪辑才敢切。","inLanguage":"zh-CN","mainEntityOfPage":"https://learn.tvcn.org/article/sync-multicam/","url":"https://learn.tvcn.org/article/sync-multicam/","dateModified":"2026-11-29","datePublished":"2026-11-29","author":{"@type":"Organization","name":"TVCN 工具组"},"publisher":{"@type":"Organization","@id":"https://tvcn.org/#organization","name":"TVCN","url":"https://tvcn.org/"},"image":"https://learn.tvcn.org/assets/og-cover-learn.jpg"}</script>
-<link rel="stylesheet" href="../../assets/tokens.css?v=ecf8f52a">
-<link rel="stylesheet" href="../../assets/article.css?v=42ce0323">
-<link rel="stylesheet" href="../../assets/reading.css?v=6e1519ad">
-<link rel="stylesheet" href="../../assets/v5.css?v=da3a574a">
-<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0E0F1C':'#F7F9F4');}catch(e){}})();</script>
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>页面已搬家 · 多机位同步：时间码与手动</title>
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://learn.tvcn.org/article/multicam-sync/">
+<meta http-equiv="refresh" content="0; url=https://learn.tvcn.org/article/multicam-sync/">
+<link rel="icon" href="/assets/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<script>location.replace("https://learn.tvcn.org/article/multicam-sync/");</script>
+<style>
+:root{color-scheme:light dark}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(420px 260px at 92% 7%,rgba(126,204,255,.24),transparent 70%),radial-gradient(380px 260px at 4% 42%,rgba(255,205,140,.22),transparent 70%),#F7F9F4;color:#26324B;font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;text-align:center;padding:24px;line-height:1.65}
+.box{width:min(560px,100%);background:#FFFFFF;border:1px solid rgba(38,50,75,.08);border-radius:24px;padding:30px 28px 26px;box-shadow:0 14px 36px rgba(67,86,121,.10)}
+.mascot{width:112px;margin:0 auto 8px;color:#26324B}
+.mascot svg{display:block;width:100%;height:auto}
+.eyebrow{margin:0 0 6px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#2368A4}
+h1{font-family:"Arial Rounded MT Bold","Trebuchet MS","Noto Sans SC","Microsoft YaHei",sans-serif;font-size:clamp(22px,4vw,28px);line-height:1.25;letter-spacing:-.015em;margin:0 0 12px}
+p{margin:0 0 10px;font-size:14px;color:#485772}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px;word-break:break-all;color:#26324B}
+a{color:#B45316}
+.btn{display:inline-flex;align-items:center;justify-content:center;margin:8px 0 12px;padding:10px 18px;border-radius:999px;border:0;background:linear-gradient(135deg,#FFB46A,#FF8A4C);color:#17243A;font-weight:800;font-size:13.5px;text-decoration:none;box-shadow:0 6px 16px rgba(255,138,76,.28)}
+.btn:hover{filter:brightness(1.03)}
+small{display:block;color:#65728A;font-size:12.5px;margin-top:6px}
+@media (prefers-color-scheme:dark){body{background:radial-gradient(520px 360px at 88% 4%,rgba(255,154,92,.16),transparent 72%),#0E0F1C;color:#F4F7FF}.box{background:#191C31;border-color:rgba(226,235,255,.14);box-shadow:0 16px 40px rgba(0,0,0,.36)}.mascot{color:#F4F7FF}.eyebrow{color:#9AD8FF}a{color:#FFD0B4}p{color:#D3DCEF}code{color:#F4F7FF}.btn{background:#FFA66F;color:#17243A}small{color:#A7B4CE}}
+</style>
 <link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://learn.tvcn.org/feed.xml">
 <link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://learn.tvcn.org/atom.xml">
 <link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://learn.tvcn.org/feed.json">
 </head>
-<body class="v5-page v5-standalone v5-site-learn static-page">
-<a class="skip-link" href="#main">跳到正文</a>
-<header class="static-header v5-header">
-  <svg style="display:none" aria-hidden="true"><symbol id="v5-i-main" viewBox="0 0 256 256"><path fill="currentColor" d="M120,40V16a8,8,0,0,1,16,0V40a8,8,0,0,1-16,0Zm72,88a64,64,0,1,1-64-64A64.07,64.07,0,0,1,192,128Zm-16,0a48,48,0,1,0-48,48A48.05,48.05,0,0,0,176,128ZM58.34,69.66A8,8,0,0,0,69.66,58.34l-16-16A8,8,0,0,0,42.34,53.66Zm0,116.68-16,16a8,8,0,0,0,11.32,11.32l16-16a8,8,0,0,0-11.32-11.32ZM192,72a8,8,0,0,0,5.66-2.34l16-16a8,8,0,0,0-11.32-11.32l-16,16A8,8,0,0,0,192,72Zm5.66,114.34a8,8,0,0,0-11.32,11.32l16,16a8,8,0,0,0,11.32-11.32ZM48,128a8,8,0,0,0-8-8H16a8,8,0,0,0,0,16H40A8,8,0,0,0,48,128Zm80,80a8,8,0,0,0-8,8v24a8,8,0,0,0,16,0V216A8,8,0,0,0,128,208Zm112-88H216a8,8,0,0,0,0,16h24a8,8,0,0,0,0-16Z"/></symbol><symbol id="v5-i-watch" viewBox="0 0 256 256"><path fill="currentColor" d="M216,64H147.31l34.35-34.34a8,8,0,1,0-11.32-11.32L128,60.69,85.66,18.34A8,8,0,0,0,74.34,29.66L108.69,64H40A16,16,0,0,0,24,80V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V80A16,16,0,0,0,216,64ZM40,80H144V200H40ZM216,200H160V80h56V200Zm-16-84a12,12,0,1,1-12-12A12,12,0,0,1,200,116Zm0,48a12,12,0,1,1-12-12A12,12,0,0,1,200,164Z"/></symbol><symbol id="v5-i-learn" viewBox="0 0 256 256"><path fill="currentColor" d="M251.76,88.94l-120-64a8,8,0,0,0-7.52,0l-120,64a8,8,0,0,0,0,14.12L32,117.87v48.42a15.91,15.91,0,0,0,4.06,10.65C49.16,191.53,78.51,216,128,216a130,130,0,0,0,48-8.76V240a8,8,0,0,0,16,0V199.51a115.63,115.63,0,0,0,27.94-22.57A15.91,15.91,0,0,0,224,166.29V117.87l27.76-14.81a8,8,0,0,0,0-14.12ZM128,200c-43.27,0-68.72-21.14-80-33.71V126.4l76.24,40.66a8,8,0,0,0,7.52,0L176,143.47v46.34C163.4,195.69,147.52,200,128,200Zm80-33.75a97.83,97.83,0,0,1-16,14.25V134.93l16-8.53ZM188,118.94l-.22-.13-56-29.87a8,8,0,0,0-7.52,14.12L171,128l-43,22.93L25,96,128,41.07,231,96Z"/></symbol><symbol id="v5-i-ai" viewBox="0 0 256 256"><path fill="currentColor" d="M200,48H136V16a8,8,0,0,0-16,0V48H56A32,32,0,0,0,24,80V192a32,32,0,0,0,32,32H200a32,32,0,0,0,32-32V80A32,32,0,0,0,200,48Zm16,144a16,16,0,0,1-16,16H56a16,16,0,0,1-16-16V80A16,16,0,0,1,56,64H200a16,16,0,0,1,16,16Zm-52-56H92a28,28,0,0,0,0,56h72a28,28,0,0,0,0-56Zm-24,16v24H116V152ZM80,164a12,12,0,0,1,12-12h8v24H92A12,12,0,0,1,80,164Zm84,12h-8V152h8a12,12,0,0,1,0,24ZM72,108a12,12,0,1,1,12,12A12,12,0,0,1,72,108Zm88,0a12,12,0,1,1,12,12A12,12,0,0,1,160,108Z"/></symbol><symbol id="v5-i-his" viewBox="0 0 256 256"><path fill="currentColor" d="M24,104H48v64H32a8,8,0,0,0,0,16H224a8,8,0,0,0,0-16H208V104h24a8,8,0,0,0,4.19-14.81l-104-64a8,8,0,0,0-8.38,0l-104,64A8,8,0,0,0,24,104Zm40,0H96v64H64Zm80,0v64H112V104Zm48,64H160V104h32ZM128,41.39,203.74,88H52.26ZM248,208a8,8,0,0,1-8,8H16a8,8,0,0,1,0-16H240A8,8,0,0,1,248,208Z"/></symbol><symbol id="v5-i-res" viewBox="0 0 256 256"><path fill="currentColor" d="M220.27,158.54a8,8,0,0,0-7.7-.46,20,20,0,1,1,0-36.16A8,8,0,0,0,224,114.69V72a16,16,0,0,0-16-16H171.78a35.36,35.36,0,0,0,.22-4,36.11,36.11,0,0,0-11.36-26.24,36,36,0,0,0-60.55,23.62,36.56,36.56,0,0,0,.14,6.62H64A16,16,0,0,0,48,72v32.22a35.36,35.36,0,0,0-4-.22,36.12,36.12,0,0,0-26.24,11.36,35.7,35.7,0,0,0-9.69,27,36.08,36.08,0,0,0,33.31,33.6,35.68,35.68,0,0,0,6.62-.14V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V165.31A8,8,0,0,0,220.27,158.54ZM208,208H64V165.31a8,8,0,0,0-11.43-7.23,20,20,0,1,1,0-36.16A8,8,0,0,0,64,114.69V72h46.69a8,8,0,0,0,7.23-11.43,20,20,0,1,1,36.16,0A8,8,0,0,0,161.31,72H208v32.23a35.68,35.68,0,0,0-6.62-.14A36,36,0,0,0,204,176a35.36,35.36,0,0,0,4-.22Z"/></symbol><symbol id="v5-i-search" viewBox="0 0 256 256"><path fill="currentColor" d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"/></symbol><symbol id="v5-i-moon" viewBox="0 0 256 256"><path fill="currentColor" d="M233.54,142.23a8,8,0,0,0-8-2,88.08,88.08,0,0,1-109.8-109.8,8,8,0,0,0-10-10,104.84,104.84,0,0,0-52.91,37A104,104,0,0,0,136,224a103.09,103.09,0,0,0,62.52-20.88,104.84,104.84,0,0,0,37-52.91A8,8,0,0,0,233.54,142.23ZM188.9,190.34A88,88,0,0,1,65.66,67.11a89,89,0,0,1,31.4-26A106,106,0,0,0,96,56,104.11,104.11,0,0,0,200,160a106,106,0,0,0,14.92-1.06A89,89,0,0,1,188.9,190.34Z"/></symbol></svg><svg hidden><symbol id="v5-sun-learn" viewBox="0 0 64 64"><g class="v5-r"><path d="M54.8 34h5.8M48.2 50.2l4.1 4.1M32 56.6v6M15.8 50.2l-4.1 4.1M9.2 34h-5.8"/></g><circle cx="32" cy="34" r="16.6" fill="#F2B94B" stroke="#171A21" stroke-width="2.2"/>
-    <path d="M32 3.1L48.4 8.8 32 14.5 15.6 8.8Z" fill="#171A21" stroke="#171A21" stroke-width="1.6" stroke-linejoin="round"/>
-    <path d="M22.8 11.4v4.1c0 2.4 4.1 4.2 9.2 4.2s9.2-1.8 9.2-4.2v-4.1Z" fill="#171A21" stroke="#171A21" stroke-width="1.4" stroke-linejoin="round"/>
-    <path d="M48.4 8.8v6.7" fill="none" stroke="#171A21" stroke-width="1.8" stroke-linecap="round"/>
-    <circle cx="48.4" cy="17.3" r="2.1" fill="#C94A2E" stroke="#171A21" stroke-width="1.1"/>
-    <g fill="#FFFEFA" fill-opacity=".38" stroke="#171A21" stroke-width="1.85">
-      <circle cx="26.3" cy="33.2" r="5.2"/><circle cx="37.7" cy="33.2" r="5.2"/>
-    </g>
-    <path d="M31.2 32.8q.8-1 1.6 0M21.1 32.5l-2.5-.8M42.9 32.5l2.5-.8" fill="none" stroke="#171A21" stroke-width="1.7" stroke-linecap="round"/>
-    <circle cx="26.3" cy="33.2" r="1.45" fill="#171A21"/><circle cx="37.7" cy="33.2" r="1.45" fill="#171A21"/>
-    <path d="M28.2 40.6Q32 43.2 35.8 40.6" fill="none" stroke="#171A21" stroke-width="2.1" stroke-linecap="round"/><g fill="#D9694A" opacity=".5"><circle cx="21.8" cy="40.9" r="2.3"/><circle cx="42.2" cy="40.9" r="2.3"/></g></symbol></svg>
-  <div class="v5-header-inner">
-    <a class="v5-brand" href="../../" aria-label="TVCN 学视频 首页">
-      <span class="v5-brand-badge" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#v5-sun-learn"/></svg></span>
-      <span class="v5-brand-text">学视频<small>TVCN · 从第一条片到专业交付的视频课</small></span>
-    </a>
-    <nav class="v5-nav" aria-label="全站导航"><a class="v5-nav-link" href="https://tvcn.org/"><span class="v5-nav-ico" aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-main"/></svg></span>首页</a><a class="v5-nav-link" href="https://watch.tvcn.org/"><span class="v5-nav-ico" aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-watch"/></svg></span>看视频</a><a class="v5-nav-link" href="https://learn.tvcn.org/" aria-current="page"><span class="v5-nav-ico" aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-learn"/></svg></span>学视频</a><a class="v5-nav-link" href="https://ai.tvcn.org/"><span class="v5-nav-ico" aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-ai"/></svg></span>AI 做视频</a><a class="v5-nav-link" href="https://his.tvcn.org/"><span class="v5-nav-ico" aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-his"/></svg></span>影像史</a><a class="v5-nav-link" href="https://res.tvcn.org/"><span class="v5-nav-ico" aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-res"/></svg></span>素材</a></nav>
-    <div class="v5-actions">
-      <a class="v5-pill-btn search-btn" href="https://tvcn.org/search/" aria-label="搜索全站"><span aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-search"/></svg></span><span class="v5-pill-label">搜索</span></a>
-      <a class="v5-pill-btn lang-btn" href="../../en/article/sync-multicam/" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
-      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="切换明暗"><span class="v5-theme-icon" aria-hidden="true"><svg class="v5-ico ic-moon" aria-hidden="true"><use href="#v5-i-moon"/></svg><svg class="v5-ico ic-sun" aria-hidden="true"><use href="#v5-i-main"/></svg></span><span class="v5-pill-label">明暗</span></button>
-    </div>
-  </div>
-</header>
-<main id="main" tabindex="-1">
-<div class="wrap" data-content-v2="1">
-<div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="../../section/tools/">工具与模板</a><span>/</span><span>多机位同步：时间码与手动</span></div>
-
-<div class="v5-lesson-bar" data-v5-lesson>
-  <a href="../../section/tools/">← 工具与模板</a>
-  <span class="v5-tag">进阶</span>
-  <span class="v5-small v5-muted">约 9 分钟 · 文章</span>
-  <span class="v5-lesson-tools"><a href="https://learn.tvcn.org/article/tool-card-ai-kit/">AI 工作流</a><a href="https://learn.tvcn.org/article/method-ai-consistency/">AI 角色与镜头一致性</a><a href="https://his.tvcn.org/article/tool-release-check/">发布前版权与授权自检表：12 项逐条过</a></span>
+<body>
+<div class="box">
+  <div class="mascot"><svg class="v5-sun" viewBox="0 0 64 64" role="img" aria-label="小光——TVCN 的小太阳向导（指路）"><g class="v5-r"><path d="M32 11.4v-6M54.8 34h5.8M48.2 50.2l4.1 4.1M32 56.6v6M15.8 50.2l-4.1 4.1M9.2 34h-5.8M15.8 17.8l-4.1 -4.1"/></g><circle cx="32" cy="34" r="16.6" fill="#F2B94B" stroke="#171A21" stroke-width="2.2"/><path d="M22.8 25.9q3.4-3.6 8.2-4.3" fill="none" stroke="#FFE2A0" stroke-width="2" opacity=".9"/>
+    <circle cx="26.4" cy="33.2" r="1.9" fill="#171A21"/>
+    <path d="M34.9 33.2q2.8 2.9 5.6 0" fill="none" stroke="#171A21" stroke-width="2" stroke-linecap="round"/>
+    <path d="M27 39.7Q32 43.7 37 39.7" fill="none" stroke="#171A21" stroke-width="2.1" stroke-linecap="round"/><g fill="#D9694A" opacity=".5"><circle cx="21.8" cy="40.2" r="2.3"/><circle cx="42.2" cy="40.2" r="2.3"/></g>
+    <g fill="none" stroke="#C94A2E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M45.6 17.2L55.4 7.4M48.4 7.4h7v7"/>
+    </g></svg></div>
+  <p class="eyebrow">TVCN · 页面已搬家</p>
+  <h1>这个页面已经搬到新分站</h1>
+  <p>旧地址：<code>多机位同步：时间码与手动</code><br>新地址：<a href="https://learn.tvcn.org/article/multicam-sync/">https://learn.tvcn.org/article/multicam-sync/</a></p>
+  <a class="btn" href="https://learn.tvcn.org/article/multicam-sync/">立即前往新页面 →</a>
+  <small>若浏览器没有自动跳转，请点击上面的按钮。</small>
 </div>
-<header class="article-hero"><p class="eyebrow">工具与模板 / 文章</p><h1>多机位同步：时间码与手动</h1><p class="article-deck">多机位同步先对时间码，再用拍手兜底；两样都做，剪辑才敢切。</p><div class="article-meta"><span class="v5-tag v5-ct" data-content-type="practical-guide">实操指南</span><span>文章 · 进阶</span><span>TVCN 工具组</span><span>最后核对 2026-11-29</span></div></header>
-<nav class="article-toc" aria-label="本文目录" data-collapsed="false"><div class="toc-head"><span class="toc-label">本文目录</span><div class="toc-tools" role="group" aria-label="阅读设置"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="缩小字号">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="默认字号">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="放大字号">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">收起目录</button></div></div><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">多机位先给一个“共同事件”</a></li><li><a href="#section-4">多机同步：时间码优先，clap 兜底</a></li><li><a href="#section-5">适用范围与边界</a></li><li><a href="#section-6">操作步骤</a></li><li><a href="#section-7">常见错误</a></li><li><a href="#section-8">完整例子</a></li><li><a href="#section-9">可复用产出</a></li><li><a href="#section-10">验收</a></li><li><a href="#section-11">参考与延伸阅读</a></li></ol></nav>
-<article class="article-body"><p>没有时间码时，用一声拍手、一句台词或闪光作为共同事件。每台机器都拍到，剪辑时按波形对齐；不要靠“看起来差不多”手动拖。</p>
-<!-- DIAGRAM_START -->
-<h2 id="section-1">图解</h2>
-<figure data-media-id="sync-multicam-core" class="article-diagram" data-image-nature="editorial-illustration">
-<img src="../../assets/notes/sync-multicam.svg" alt="多机位同步：时间码与手动的结构示意图。" loading="lazy" decoding="async" width="1280" height="720">
-<figcaption>看“时间码同步后，再拍手一次”和“剪辑里建多机位片段”两处，判断这个参数能不能对应到一个具体的拍摄问题。<span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
-</figure>
-<!-- DIAGRAM_END -->
-<figure data-media-id="tools-sync-multicam-deep-check" class="article-diagram" data-image-nature="editorial-illustration">
-<img src="../../assets/notes/tools-sync-multicam-check-zh.svg" width="1280" height="720" alt="多机位同步：时间码与手动 开工前三步现场核对示意图" loading="lazy" decoding="async">
-<figcaption><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption></figure>
-<h2 id="section-2">先看结论</h2>
-<p><strong>多机位同步先对时间码，再用拍手兜底；两样都做，剪辑才敢切。</strong></p>
-<h2 id="section-3">多机位先给一个“共同事件”</h2>
-<p>开机前统一帧率、快门和录音采样率；不同帧率的多机位，后期只能靠变速，会破坏声音同步。</p>
-<h2 id="section-4">多机同步：时间码优先，clap 兜底</h2>
-<p>多机位最怕“看起来对齐、实际差 2 帧”。有时间码就 jam，没有就每台机拍一次 clap；后期先对齐波形，再微调帧。</p>
-<ol><li>开机前统一帧率和时间码；不同帧率不要混在同一时间线。</li><li>每台机拍手拍 3 次，每次间隔 1 秒；后期用第一次拍手对齐。</li><li>对齐后随机抽一个动作，逐机检查；差 1 帧可以接受，差 2 帧以上要查漂移。</li></ol>
-<p>验收：三机同时拍一个秒表，暂停在同一帧，三机读数一致；不一致，回到时间码或帧率。</p>
-<h2 id="section-5">适用范围与边界</h2>
-<p>同步一次不等于全程同步。长时间拍摄会有漂移，每 20–30 分钟重新对一次，或使用时间码。</p>
-<ul><li>别只靠时间码；一台机没对码，整组多机位都偏</li></ul>
-<h2 id="section-6">操作步骤</h2>
-<ol><li>时间码同步后，再拍手一次。</li><li>剪辑里建多机位片段。</li><li>按机位图切换，不靠记忆。</li></ol>
-<h2 id="section-7">常见错误</h2>
-<p>若「所有机位时间码同步，另有一次拍手兜底」没过关，别急着交付。先修正问题，再重做这一步；失败留到后期只会更贵。</p>
-<h2 id="section-8">完整例子</h2>
-<p>教学假设：3 机位 45 分钟访谈。先用时间码同步，再补一次拍手兜底；剪辑里建多机位片段；按机位图切换；长时间拍摄每 20 到 30 分钟核对一次漂移。</p>
-<h2 id="section-9">可复用产出</h2>
-<a href="../../assets/templates/sync-multicam-record.zh.md" download>下载多机位同步：时间码与手动工作记录模板（Markdown）</a>
-<h2 id="section-10">验收</h2>
-<div class="table-scroll"><table class="data-table">
-<thead>
-<tr><th scope="col">检查项</th><th scope="col">合格信号</th><th scope="col">记录</th></tr>
-</thead>
-<tbody>
-<tr><td>检查 1</td><td>所有机位时间码同步，另有一次拍手兜底。</td><td>通过/不通过，记日期</td></tr>
-<tr><td>检查 2</td><td>剪辑里建立了多机位片段，机位数量正确。</td><td>通过/不通过，记日期</td></tr>
-<tr><td>检查 3</td><td>切换按机位图，能说清每个镜头来自哪台。</td><td>通过/不通过，记日期</td></tr>
-</tbody>
-</table></div></article>
-
-<aside class="article-credit"><div class="article-credit-head"><p class="eyebrow">关于本文</p><span class="mono">2026-11-29</span></div><div class="article-credit-grid"><div><b>作者</b><p>TVCN 工具组</p></div><div><b>栏目与范围</b><p>归入「工具与模板」栏目，文末列出 3 条公开来源。</p></div></div></aside>
-<aside class="article-sources" data-source-kind="sourced">
-<div class="article-credit-head"><p class="eyebrow">来源说明 / Sources</p><span class="mono">公开来源与现场复核</span></div>
-<p class="source-types">文末 3 条来源标出各自核对的主题，条款以来源现行版本为准。</p>
-<h2 id="section-11">参考与延伸阅读</h2>
-<ul>
-<li>[S23] <a href="https://www.smpte.org/standards" target="_blank" rel="noopener">SMPTE：标准入口</a> — 2026-11-26 访问。核对「多机同步：时间码优先，clap 兜底」一节的术语/方法/规则（SMPTE 标准入口）。 · <a href="https://web.archive.org/web/20200927191524/https://www.smpte.org/standards" target="_blank" rel="noopener">存档快照</a></li>
-<li>[S67] <a href="https://datatracker.ietf.org/doc/html/rfc8216" target="_blank" rel="noopener">IETF：RFC 8216（HLS）</a> — 2026-11-26 访问。核对「多机位先给一个“共同事件”」一节的术语/方法/规则（HLS 协议规范）。 · <a href="https://web.archive.org/web/20261208095925/https://datatracker.ietf.org/doc/html/rfc8216" target="_blank" rel="noopener">存档快照</a></li>
-</ul>
-</aside>
-
-<div class="related"><a href="../../article/test-protocols/">测试协议库：十项现场可复现测试</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../article/timecode/">时间码：多机同步</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../article/composition/">构图：先让观众知道看哪里</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></div>
-
-<nav class="article-pager" aria-label="上一篇下一篇">
-    <a href="../../article/subtitle-srt/">← 上一篇</a>
-    <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
-    <button type="button" class="copy-link" data-copy-cite>复制引用</button>
-    <a class="report-link" href="https://github.com/tvcn/video-production-course/issues" rel="noopener" target="_blank">发现错误？反馈</a>
-    <a href="../../article/white-balance-gray/">下一篇 →</a>
-  </nav>
-</div>
-</main>
-<footer class="static-footer v5-footer v5-footer-compact">
-  <div class="v5-footer-inner">
-    <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#v5-sun-learn"/></svg></span><span class="v5-footer-name">学视频 · TVCN</span><a class="v5-footer-domain" href="https://tvcn.org/">tvcn.org</a></div>
-    <span class="v5-footer-slogan">看视频 · 学视频 · AI 做视频</span>
-    <nav class="v5-footer-links" aria-label="站点信息">
-      <a href="https://tvcn.org/about/"><span class="v5-footer-link-full">关于</span><span class="v5-footer-link-short" aria-hidden="true">关于</span></a>
-      <a href="https://tvcn.org/legal/" aria-label="许可与隐私"><span class="v5-footer-label-full">许可与隐私</span><span class="v5-footer-label-short" aria-hidden="true">许可</span></a>
-      <a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener"><span class="v5-footer-link-full">反馈与纠错</span><span class="v5-footer-link-short" aria-hidden="true">反馈</span></a>
-    </nav>
-    <p class="v5-footer-copy"><span class="v5-footer-copy-full">文字 CC BY-SA 4.0 · AI 素材 CC BY 4.0 · 代码 MIT</span><span class="v5-footer-copy-short" aria-hidden="true">CC BY-SA 4.0 · CC BY 4.0 · MIT</span></p>
-  </div>
-</footer>
-<nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-main"/></svg></b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/" aria-label="看视频"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-watch"/></svg></b><span>看视频</span></a><a class="v5-tab is-active" href="https://learn.tvcn.org/" aria-current="page" aria-label="学视频"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-learn"/></svg></b><span>学视频</span></a><a class="v5-tab" href="https://ai.tvcn.org/" aria-label="AI做视频"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-ai"/></svg></b><span>AI做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-his"/></svg></b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-res"/></svg></b><span>素材库</span></a></nav>
-<script src="../../assets/v5.js?v=2a7a2b54" defer></script>
-<button class="back-to-top" type="button" data-back-to-top aria-label="回到顶部">↑</button>
-<script src="../../assets/static-ui.zh.js?v=17770734" defer></script>
-<script src="../../assets/calculators.js?v=08fef602" defer></script>
+<script>setTimeout(function(){location.replace("https://learn.tvcn.org/article/multicam-sync/");},120);</script>
 </body>
 </html>
