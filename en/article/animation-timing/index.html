@@ -75,17 +75,17 @@
   
 </div>
 <header class="article-hero"><p class="eyebrow">Animation / Article</p><h1>Timing in Animation: The Weight Lives Between Two Keys</h1><p class="article-deck">State weight, force and contact, then A/B test key-pose frames and spacing; includes a constructed 48-frame accelerating fall.</p><div class="article-meta"><span class="v5-tag v5-ct" data-content-type="practical-guide">Practical guide</span><span>Article · Intermediate</span><span>TVCN Animation Desk</span><span>Last verified 2026-11-28</span></div></header>
-<nav class="article-toc" aria-label="On this page" data-collapsed="false"><div class="toc-head"><span class="toc-label">On this page</span><div class="toc-tools" role="group" aria-label="Reading settings"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="Smaller text">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="Default text">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="Larger text">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">Collapse</button></div></div><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Animation pass: what to watch</a></li><li><a href="#section-3">When to use it</a></li><li><a href="#section-4">How to do it</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">When to choose which</a></li><li><a href="#section-7">Failures and fixes</a></li><li><a href="#section-8">Acceptance checklist</a></li><li><a href="#section-9">Reusable output</a></li><li><a href="#section-10">Limits</a></li><li><a href="#section-11">Go deeper: for people already shooting</a></li><li><a href="#section-12">References and further reading</a></li><li><a href="#section-13">References and further reading</a></li></ol></nav>
+<nav class="article-toc" aria-label="On this page" data-collapsed="false"><div class="toc-head"><span class="toc-label">On this page</span><div class="toc-tools" role="group" aria-label="Reading settings"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="Smaller text">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="Default text">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="Larger text">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">Collapse</button></div></div><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Animation pass: what to watch</a></li><li><a href="#section-3">When to use it</a></li><li><a href="#section-4">How to do it</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">When to choose which</a></li><li><a href="#section-7">Failures and fixes</a></li><li><a href="#section-8">Acceptance checklist</a></li><li><a href="#section-9">Reusable output</a></li><li><a href="#section-10">Limits</a></li><li><a href="#section-11">Go deeper: for people already shooting</a></li><li><a href="#section-12">References and further reading</a></li><li><a href="#section-13">Sources and verification notes</a></li></ol></nav>
 <article class="article-body"><!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2 id="section-1">Diagram</h2>
 <figure class="article-diagram" data-media-id="animation-timing-core" data-image-nature="editorial-illustration">
 <img src="../../../assets/notes/animation-timing-en.svg" width="1280" height="720" alt="The same falling distance has constant-speed and accelerating timing charts. The accelerating version packs poses near the start and spreads them before landing; compare spacing, then judge contact and holds." loading="lazy" decoding="async">
-<figcaption>One-page diagram: Timing in Animation: The Weight Lives Between Two Keys — Write a falsifiable sentence, such as a metal strip is pushed quickly, hits the table edge and rebounds once; after that, Mark the force point, travel direction, contact and stop position. Draw poses before drawing speed effects. <span class="fig-nature">Editorial diagram, not a project photograph.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+<figcaption>One-page diagram: Timing in Animation: The Weight Lives Between Two Keys — Write a falsifiable sentence, such as a metal strip is pushed quickly, hits the table edge and rebounds once; after that, Mark the force point, travel direction, contact and stop position. Draw poses before drawing speed effects.<span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <figure class="article-diagram" data-media-id="animation-walk-core" data-image-nature="editorial-illustration">
 <img src="../../../assets/notes/animation-walk-en.svg" width="1280" height="720" alt="Comparison diagram of animation timing tracks and walk-cycle contact frames." loading="lazy" decoding="async">
-<figcaption>Compare the contact frames in <a href="https://learn.tvcn.org/en/article/animation-walk/">Walk Cycle</a>: check whether the accelerated version leaves sparse samples before landing, then measure the position gap between the two keys here; a contact frame off its marked cell fails the timing test. <span class="fig-nature">Editorial diagram, not a project photograph.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+<figcaption>Compare the contact frames in <a href="https://learn.tvcn.org/en/article/animation-walk/">Walk Cycle</a>: check whether the accelerated version leaves sparse samples before landing, then measure the position gap between the two keys here; a contact frame off its marked cell fails the timing test.<span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <h2 id="section-2">Animation pass: what to watch</h2>
@@ -228,47 +228,19 @@
 <figcaption>Stock/documentary context photo, not a test of this page: Timing in Animation: The Weight Lives Between Two Keys. <span class="media-credit">Photo: User:Coentor · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure></article>
 
-<aside class="article-credit"><div class="article-credit-head"><p class="eyebrow">About this page</p><span class="mono">2026-11-28</span></div><div class="article-credit-grid"><div><b>Author</b><p>TVCN Animation Desk</p></div><div><b>Type</b><p>Filed under Animation; 2 public sources at the end check terminology and method boundaries; current terms on those pages prevail.</p></div></div></aside>
+<aside class="article-credit"><div class="article-credit-head"><p class="eyebrow">About this page</p><span class="mono">2026-11-28</span></div><div class="article-credit-grid"><div><b>Author</b><p>TVCN Animation Desk</p></div><div><b>Section & scope</b><p>Filed under Animation; 2 public sources at the end.</p></div></div></aside>
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">Sources</p><span class="mono">Public sources & field check</span></div>
-<p class="source-types">The 2 sources below note what each checks and does not cover; experience is not a substitute for the standard.</p>
-<h2 id="section-13">References and further reading</h2>
+<p class="source-types">The 2 sources below lists what each one checks; the current page is authoritative for its terms.</p>
+<h2 id="section-13">Sources and verification notes</h2>
 <ul>
-<li>[S12] <a href="https://www.britannica.com/art/animation" target="_blank" rel="noopener">Britannica: Animation</a>. Accessed 2026-11-26 (purpose mapping reviewed 2026-11-28). Checks animation as a frame-by-frame technique and its conceptual background. It does not support this page's weight judgements, hold lengths or physical parameters. · <a href="https://web.archive.org/web/20261118021235/https://www.britannica.com/art/animation" target="_blank" rel="noopener">Archived snapshot</a></li>
+<li>[S12] <a href="https://www.britannica.com/art/animation" target="_blank" rel="noopener">Britannica: Animation</a>. Accessed 2026-11-26 (purpose mapping reviewed 2026-11-28). Checks animation as a frame-by-frame technique and its conceptual background. · <a href="https://web.archive.org/web/20261118021235/https://www.britannica.com/art/animation" target="_blank" rel="noopener">Archived snapshot</a></li>
 <li>[S62] <a href="https://docs.blender.org/manual/en/latest/" target="_blank" rel="noopener">Blender Official Manual</a>. Accessed 2026-11-26 (purpose mapping reviewed 2026-11-28). Checks keyframe, interpolation, curve and timeline terminology. Default software curves are not treated as material models, and the documentation does not prove the constructed action's aesthetic result. · <a href="https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/" target="_blank" rel="noopener">Archived snapshot</a></li>
 </ul>
 </aside>
 
 <div class="related"><a href="../../../en/article/animation-walk/">The Walk Cycle: The Foot Plant</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../../en/article/anticipation/">Anticipation: Show the Next Move</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../../en/article/documentary-template/">Documentary Template: One Person, One Thing, One Change</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></div>
-<section class="v5-section v5-next-steps" aria-label="Next steps" data-next-steps>
-  <div class="v5-section-head"><div><p class="v5-eyebrow">NEXT STEPS</p><h2>Next steps</h2></div></div>
-  <div class="v5-next-grid">
-<a class="v5-next-card" href="https://tvcn.org/en/formats/animation-comic/">
-  <span class="v5-next-tag">Portal · Format guide</span>
-  <h3>Animation &amp; Motion Comic: format guide</h3>
-  <p>Format guide: sample, lineage, assets and checklist.</p>
-  <span class="v5-next-go" aria-hidden="true">→</span>
-</a>
-<a class="v5-next-card" href="https://tvcn.org/en/stages/initiation/">
-  <span class="v5-next-tag">Portal · Stage guide</span>
-  <h3>Initiation: stage guide</h3>
-  <p>Goal, done criteria and common mistakes.</p>
-  <span class="v5-next-go" aria-hidden="true">→</span>
-</a>
-<a class="v5-next-card" href="https://learn.tvcn.org/en/article/2d-animation/">
-  <span class="v5-next-tag">Learn Video · Lesson</span>
-  <h3>2D Animation: Keyframes, Breakdowns, Loops</h3>
-  <p>Do the companion lesson.</p>
-  <span class="v5-next-go" aria-hidden="true">→</span>
-</a>
-<a class="v5-next-card" href="https://his.tvcn.org/en/article/animation-history/">
-  <span class="v5-next-tag">Image History · Lineage</span>
-  <h3>Animation History: From Cels to 3D</h3>
-  <p>Trace this format’s roots.</p>
-  <span class="v5-next-go" aria-hidden="true">→</span>
-</a>
-  </div>
-</section>
+
 <nav class="article-pager" aria-label="Previous and next">
     <a href="../../../en/article/stop-motion-set/">← Previous</a>
     <button type="button" class="copy-link" data-copy-link>Copy link</button>

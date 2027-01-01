@@ -80,7 +80,7 @@
 <h2 id="section-1">图解</h2>
 <figure class="article-diagram" data-media-id="buy-nas-raid-core" data-image-nature="editorial-illustration">
 <img src="../../assets/notes/buy-nas-raid.svg" width="1280" height="720" alt="购买 NAS/RAID：吞吐、重建与噪声 检查图：条件、通过线与记录" loading="lazy" decoding="async">
-<figcaption>「购买 NAS/RAID」检查图从左侧条件向右看：先锁定真实配置，再逐项检查并留下记录；任一项不过就不要下单。图中为 TVCN 原创流程示意，不是实拍。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+<figcaption>「购买 NAS/RAID」检查图从左侧条件向右看：先锁定真实配置，再逐项检查并留下记录；任一项不过就不要下单。图中为 TVCN 原创流程示意，不是实拍。<span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <h2 id="section-2">先看结论</h2>
@@ -122,50 +122,22 @@
 <h2 id="section-7">先判断：你缺的是哪一环</h2><p>先算并发：几个人同时剪 4K？10GbE 是底线，1GbE 只能做归档。RAID 5 适合 4 盘以上但重建慢，RAID 6 更稳；RAID 不是备份，必须再有一份异地/离线。硬盘噪声和散热要按工作室环境算。</p><p><strong>适合：</strong></p><ul><li>多机位/多编辑协作</li><li>长期项目归档</li><li>需要集中备份</li></ul><p><strong>不适合：</strong></p><ul><li>单机位轻量</li><li>把 RAID 当唯一备份</li><li>没有 UPS/运维</li></ul><h2 id="section-8">测试口径：可复现，不写假跑分</h2><p>用 10GbE 拷 100GB 大文件，记录持续速度；拔一块盘看重建时间与性能下降；在工作室 1 米处听噪声；断电一次看 UPS 是否撑住。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>检查项</th><th>通过线</th><th>参考/记录</th></tr></thead><tbody><tr><td>吞吐</td><td>10GbE 持续 500MB/s+</td><td>100GB 拷贝</td></tr><tr><td>重建</td><td>重建时间可接受，期间可工作</td><td>拔盘测试</td></tr><tr><td>RAID</td><td>RAID5/6 + 热备</td><td>配置检查</td></tr><tr><td>噪声</td><td>1 米不影响录音/工作</td><td>实测</td></tr><tr><td>供电</td><td>UPS 撑过短断电</td><td>断电测试</td></tr></tbody></table></div><h2 id="section-9">价格带：先看总拥有成本</h2><p>不只看标价，还要看卡、电池、转接、云台、灯架、软件订阅和维修。下列“购买 NAS/RAID：吞吐、重建与噪声”配置是真实项目可用的门槛，而非入门玩具的价位。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>档位</th><th>参考价</th><th>包含</th><th>注意</th></tr></thead><tbody><tr><td>入门</td><td>3,000–8,000</td><td>2 盘位 NAS + 2×8TB</td><td>吞吐/冗余有限</td></tr><tr><td>主力</td><td>8,000–20,000</td><td>4–6 盘位 + 10GbE + RAID5</td><td>硬盘另算</td></tr><tr><td>进阶</td><td>20,000–60,000</td><td>8+ 盘位、RAID6、UPS、异地</td><td>运维/电费</td></tr></tbody></table></div><p>价格为 2026 年 11 月中国大陆渠道参考，含税与否以实际报价为准；不构成购买建议。</p><h2 id="section-10">替代与升级：别在错误的轴上加钱</h2><ul><li>DAS + 双备份</li><li>云备份 + 本地盘</li><li>租后期存储</li></ul><h2 id="section-11">购买执行：带片子去，不带参数去</h2><p>下单前按顺序做一遍；“购买 NAS/RAID：吞吐、重建与噪声”任一步不通过就重来，“后期能修”不是继续向前的理由。</p><ol><li>算并发编辑人数</li><li>10GbE 拷 100GB</li><li>拔盘测重建</li><li>1 米听噪声</li><li>断电测 UPS</li></ol>
 <figure data-media-id="tools-buy-nas-raid-deep-check" class="article-diagram" data-image-nature="editorial-illustration">
 <img src="../../assets/notes/tools-buy-nas-raid-check-zh.svg" width="1280" height="720" alt="购买 NAS/RAID：吞吐、重建与噪声 开工前三步现场核对示意图" loading="lazy" decoding="async">
-<figcaption><span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption></figure></article>
+<figcaption><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption></figure></article>
 
-<aside class="article-credit"><div class="article-credit-head"><p class="eyebrow">作者与编写说明</p><span class="mono">2026-11-29</span></div><div class="article-credit-grid"><div><b>作者</b><p>TVCN 工具组</p></div><div><b>性质</b><p>归入「工具与模板」栏目；术语与方法边界对照文末 3 条公开来源，条款与价格以来源现行版本为准。</p></div></div></aside>
+<aside class="article-credit"><div class="article-credit-head"><p class="eyebrow">关于本文</p><span class="mono">2026-11-29</span></div><div class="article-credit-grid"><div><b>作者</b><p>TVCN 工具组</p></div><div><b>栏目与范围</b><p>归入「工具与模板」栏目，文末列出 3 条公开来源。</p></div></div></aside>
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源说明 / Sources</p><span class="mono">公开来源与现场复核</span></div>
-<p class="source-types">文末 3 条来源逐条注明核对主题与不覆盖范围；经验结论不替代标准条款。</p>
+<p class="source-types">文末 3 条来源标出各自核对的主题，条款以来源现行版本为准。</p>
 <h2 id="section-12">参考与延伸阅读</h2>
 <ul>
-<li>[S70] <a href="https://ffmpeg.org/documentation.html" target="_blank" rel="noopener">FFmpeg：文档</a> — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（FFmpeg 编解码/封装文档，不是交付规范）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · <a href="https://web.archive.org/web/20261210112517/https://ffmpeg.org/documentation.html" target="_blank" rel="noopener">存档快照</a></li>
-<li>[S29] <a href="https://support.google.com/youtube/answer/1722171?hl=en" target="_blank" rel="noopener">YouTube：上传编码建议</a> — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · <a href="https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171" target="_blank" rel="noopener">存档快照</a></li>
-<li>[S57] <a href="https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs" target="_blank" rel="noopener">Blackmagic：URSA Mini Pro 12K 规格</a> — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（URSA Mini Pro 12K 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · <a href="https://web.archive.org/web/20260924205730/https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs" target="_blank" rel="noopener">存档快照</a></li>
+<li>[S70] <a href="https://ffmpeg.org/documentation.html" target="_blank" rel="noopener">FFmpeg：文档</a> — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（FFmpeg 编解码/封装文档）。 · <a href="https://web.archive.org/web/20261210112517/https://ffmpeg.org/documentation.html" target="_blank" rel="noopener">存档快照</a></li>
+<li>[S29] <a href="https://support.google.com/youtube/answer/1722171?hl=en" target="_blank" rel="noopener">YouTube：上传编码建议</a> — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（YouTube 上传编码建议）。 · <a href="https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171" target="_blank" rel="noopener">存档快照</a></li>
+<li>[S57] <a href="https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs" target="_blank" rel="noopener">Blackmagic：URSA Mini Pro 12K 规格</a> — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（URSA Mini Pro 12K 官方规格）。 · <a href="https://web.archive.org/web/20260924205730/https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs" target="_blank" rel="noopener">存档快照</a></li>
 </ul>
 </aside>
 
 <div class="related"><a href="../../article/buy-post-software/">后期软件与交付：先定流程，再买工具</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../article/buy-storage/">购买项目存储：速度、容量与备份</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../article/axis-line/">轴线记录表：先锁左右，再决定跨轴</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></div>
-<section class="v5-section v5-next-steps" aria-label="下一步" data-next-steps>
-  <div class="v5-section-head"><div><p class="v5-eyebrow">NEXT STEPS</p><h2>下一步</h2></div></div>
-  <div class="v5-next-grid">
-<a class="v5-next-card" href="https://tvcn.org/stages/initiation/">
-  <span class="v5-next-tag">主站 · 工位页</span>
-  <h3>立项：工位页</h3>
-  <p>按工位补课与完成标准。</p>
-  <span class="v5-next-go" aria-hidden="true">→</span>
-</a>
-<a class="v5-next-card" href="https://tvcn.org/formats/narrative-short/">
-  <span class="v5-next-tag">主站 · 片型策展页</span>
-  <h3>叙事短片：片型策展页</h3>
-  <p>看这种通用方法在成片里怎么用。</p>
-  <span class="v5-next-go" aria-hidden="true">→</span>
-</a>
-<a class="v5-next-card" href="https://learn.tvcn.org/article/logline/">
-  <span class="v5-next-tag">学视频 · 课程</span>
-  <h3>一句话故事：谁想要什么，被什么挡住</h3>
-  <p>补这门配套操作课。</p>
-  <span class="v5-next-go" aria-hidden="true">→</span>
-</a>
-<a class="v5-next-card" href="https://his.tvcn.org/article/lumiere/">
-  <span class="v5-next-tag">影像史 · 来路</span>
-  <h3>卢米埃尔：火车进站吓到观众</h3>
-  <p>补齐这个片型的来路。</p>
-  <span class="v5-next-go" aria-hidden="true">→</span>
-</a>
-  </div>
-</section>
+
 <nav class="article-pager" aria-label="上一篇下一篇">
     <a href="../../article/buy-monitor-hdr/">← 上一篇</a>
     <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
