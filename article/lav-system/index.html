@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="../../assets/tokens.css?v=ecf8f52a">
 <link rel="stylesheet" href="../../assets/article.css?v=42ce0323">
 <link rel="stylesheet" href="../../assets/reading.css?v=6e1519ad">
-<link rel="stylesheet" href="../../assets/v5.css?v=da3a574a">
+<link rel="stylesheet" href="../../assets/v5.css?v=215b3e3f">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0E0F1C':'#F7F9F4');}catch(e){}})();</script>
 
 <link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://learn.tvcn.org/feed.xml">
@@ -58,7 +58,7 @@
     </a>
     <nav class="v5-nav" aria-label="全站导航"><a class="v5-nav-link" href="https://tvcn.org/"><span class="v5-nav-ico" aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-main"/></svg></span>首页</a><a class="v5-nav-link" href="https://watch.tvcn.org/"><span class="v5-nav-ico" aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-watch"/></svg></span>看视频</a><a class="v5-nav-link" href="https://learn.tvcn.org/" aria-current="page"><span class="v5-nav-ico" aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-learn"/></svg></span>学视频</a><a class="v5-nav-link" href="https://ai.tvcn.org/"><span class="v5-nav-ico" aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-ai"/></svg></span>AI 做视频</a><a class="v5-nav-link" href="https://his.tvcn.org/"><span class="v5-nav-ico" aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-his"/></svg></span>影像史</a><a class="v5-nav-link" href="https://res.tvcn.org/"><span class="v5-nav-ico" aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-res"/></svg></span>素材</a></nav>
     <div class="v5-actions">
-      <a class="v5-pill-btn search-btn" href="https://tvcn.org/search/" aria-label="搜索全站"><span aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-search"/></svg></span><span class="v5-pill-label">搜索</span></a>
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/search/?site=learn" aria-label="搜索全站"><span aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-search"/></svg></span><span class="v5-pill-label">搜索</span></a>
       <a class="v5-pill-btn lang-btn" href="../../en/article/lav-system/" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
       <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="切换明暗"><span class="v5-theme-icon" aria-hidden="true"><svg class="v5-ico ic-moon" aria-hidden="true"><use href="#v5-i-moon"/></svg><svg class="v5-ico ic-sun" aria-hidden="true"><use href="#v5-i-main"/></svg></span><span class="v5-pill-label">明暗</span></button>
     </div>
@@ -74,8 +74,10 @@
   <span class="v5-small v5-muted">约 5 分钟 · 工具</span>
   <span class="v5-lesson-tools"><a href="https://learn.tvcn.org/article/tool-card-ai-kit/">AI 工作流</a><a href="https://learn.tvcn.org/article/method-ai-consistency/">AI 角色与镜头一致性</a><a href="https://his.tvcn.org/article/tool-release-check/">发布前版权与授权自检表：12 项逐条过</a></span>
 </div>
+<div class="v5-note" data-editorial-status="downgraded" style="margin:14px 0 0"><strong>工具卡</strong> · 本页按速查卡保留：适合查参数、下载记录表或对照检查，不再作为需要从头读到尾的长文。系统做法请从同栏目路径或主稿进入。</div>
 <header class="article-hero"><p class="eyebrow">工具与模板 / 工具</p><h1>无线领夹系统：频段与备份</h1><p class="article-deck">无线领夹先查频段和干扰，再录一条备用轨；现场没有第二次机会。</p><div class="article-meta"><span class="v5-tag v5-ct" data-content-type="practical-guide">实操指南</span><span>工具 · 入门友好</span><span>TVCN 工具组</span><span>最后核对 2026-11-29</span></div></header>
 <nav class="article-toc" aria-label="本文目录" data-collapsed="false"><div class="toc-head"><span class="toc-label">本文目录</span><div class="toc-tools" role="group" aria-label="阅读设置"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="缩小字号">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="默认字号">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="放大字号">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">收起目录</button></div></div><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用范围与边界</a></li><li><a href="#section-4">操作步骤</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">失败与修复</a></li><li><a href="#section-7">为什么备份不是多买一套</a></li><li><a href="#section-8">什么时候不用无线领夹</a></li><li><a href="#section-9">验收</a></li><li><a href="#section-10">可复用产出</a></li><li><a href="#section-11">边界</a></li></ol></nav>
+
 <article class="article-body"><p>强干扰、超远距离或多人同时使用时，无线领夹不是唯一方案；加枪麦、录音机或有线备份，别把一条无线当保险。本页把「无线稳不稳」拆成扫频、藏麦和备份三件可核对的事。</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">图解</h2>
